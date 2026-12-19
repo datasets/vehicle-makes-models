@@ -205,9 +205,7 @@
         "height": 300,
         "marginLeft": 250,
         "x": {
-          "label": "Makes registered",
-          "grid": true,
-          "tickFormat": ","
+          "axis": null
         },
         "y": {
           "label": null
