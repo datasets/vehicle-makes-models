@@ -1,0 +1,29 @@
+More than three in four of the 12,500 vehicle makes in the US government's vehicle database build trailers; fewer than 200 build passenger cars. This dataset has every make in the National Highway Traffic Safety Administration's vPIC database with the vehicle types it builds, and every model of the passenger-car, multipurpose (SUV and minivan) and truck makes: a ready-made list for car forms, VIN tools and lookups.
+
+## What stands out
+
+- **Mostly trailers.** 9,657 of the 12,491 makes are registered for trailers, and 9,585 build nothing else. Motorcycles come next, with 1,722 makes.
+- **Few carmakers.** 195 makes are registered for passenger cars, 111 for SUVs and minivans (multipurpose passenger vehicles) and 208 for trucks.
+
+## Data
+
+- `data/makes.csv`: every make in vPIC, with the vehicle types registered for it.
+- `data/make-vehicle-types.csv`: one row per make and vehicle type.
+- `data/models.csv`: every model of the passenger-car, multipurpose-vehicle and truck makes, by vehicle type.
+- `data/vehicle-types.csv`: the number of makes for each vehicle type.
+
+## Caveats
+
+- **Models are as manufacturers name them.** Some list trims or engine versions as separate models (BMW lists 142 passenger-car models), so model counts do not compare across makes.
+- **Trucks include heavy trucks.** vPIC's Truck type covers pickups as well as tractor units (Freightliner, Peterbilt).
+- **124 makes have no vehicle type** in vPIC.
+
+## Source and licence
+
+National Highway Traffic Safety Administration, [Product Information Catalog and Vehicle Listing (vPIC) API](https://vpic.nhtsa.dot.gov/api/), retrieved 19 December 2026 and archived in `archive/`. Public domain: a work of the US federal government (17 U.S.C. 105); credit NHTSA.
+
+Changes made here: makes joined to their vehicle types, models combined across makes and sorted, and makes counted by type.
+
+## Upkeep
+
+Living: updated monthly. A GitHub Actions workflow re-downloads the makes and models from the vPIC API on the 8th of each month (about 520 small requests), rebuilds `data/`, checks it with the DataPressr data gate and commits any change.

@@ -1,0 +1,4093 @@
+make_id,make_name,model_id,model_name,vehicle_type
+12948,1955 CUSTOM BELAIR,34020,1955 Custom Belair,Passenger Car
+13972,A & O,37414,Patton,Multipurpose Passenger Vehicle (MPV)
+13972,A & O,37413,Scout,Multipurpose Passenger Vehicle (MPV)
+1288,AAS,4617,Euro Edition,Passenger Car
+1288,AAS,4618,Gt Malan,Passenger Car
+1288,AAS,4615,Performance Edition,Passenger Car
+1288,AAS,4616,Race Edition,Passenger Car
+1288,AAS,4614,Sport Edition,Passenger Car
+1288,AAS,4613,Trophy Edition,Passenger Car
+771,AC PROPULSION,3937,eBox,Passenger Car
+771,AC PROPULSION,3938,tZero,Passenger Car
+11211,"ACELA, INC",38255,Monterra II,Truck
+475,ACURA,35664,ADX,Multipurpose Passenger Vehicle (MPV)
+475,ACURA,5145,CL,Passenger Car
+475,ACURA,2150,ILX,Passenger Car
+475,ACURA,5063,Integra,Passenger Car
+475,ACURA,5339,Legend,Passenger Car
+475,ACURA,2147,MDX,Multipurpose Passenger Vehicle (MPV)
+475,ACURA,5168,NSX,Passenger Car
+475,ACURA,1871,RDX,Multipurpose Passenger Vehicle (MPV)
+475,ACURA,1872,RL,Passenger Car
+475,ACURA,2149,RLX,Passenger Car
+475,ACURA,3183,RSX,Passenger Car
+475,ACURA,6004,SLX,Multipurpose Passenger Vehicle (MPV)
+475,ACURA,1873,TL,Passenger Car
+475,ACURA,5354,TLX,Passenger Car
+475,ACURA,1874,TSX,Passenger Car
+475,ACURA,11495,Vigor,Passenger Car
+475,ACURA,1867,ZDX,Multipurpose Passenger Vehicle (MPV)
+493,ALFA ROMEO,9953,164,Passenger Car
+493,ALFA ROMEO,2035,4C,Passenger Car
+493,ALFA ROMEO,2344,8C Competizione Spider,Passenger Car
+493,ALFA ROMEO,10326,Giulia (952),Passenger Car
+493,ALFA ROMEO,14330,GTV6,Passenger Car
+493,ALFA ROMEO,14328,Milano,Passenger Car
+493,ALFA ROMEO,14326,Spider,Passenger Car
+493,ALFA ROMEO,18005,Stelvio,Multipurpose Passenger Vehicle (MPV)
+493,ALFA ROMEO,31666,Tonale,Multipurpose Passenger Vehicle (MPV)
+493,ALFA ROMEO,31666,Tonale,Passenger Car
+6493,ALKANE,17807,Class 7 Cab Over Truck,Truck
+11792,ALLARD MOTOR WORKS,30467,J2X,Passenger Car
+1470,ALLIANZ SWEEPER COMPANY,4807,Vanguard,Truck
+606,AM GENERAL,3667,MV-1,Passenger Car
+4709,AMD,26567,F350A,Truck
+4709,AMD,9977,Ranger X,Truck
+1979,AMERICAN LAFRANCE,5546,Alpha,Truck
+1979,AMERICAN LAFRANCE,5529,American LaFrance Condor,Truck
+1979,AMERICAN LAFRANCE,5544,Argus,Truck
+1979,AMERICAN LAFRANCE,5545,Beast,Truck
+1979,AMERICAN LAFRANCE,5541,Condor Crew Cab,Truck
+1979,AMERICAN LAFRANCE,5525,Eagle,Truck
+1979,AMERICAN LAFRANCE,5527,Eagle Mid Engine,Truck
+1979,AMERICAN LAFRANCE,5530,Freightliner Condor,Truck
+1979,AMERICAN LAFRANCE,5543,Golan,Truck
+1979,AMERICAN LAFRANCE,5528,Liberty,Truck
+1979,AMERICAN LAFRANCE,5539,Loadstar,Truck
+1979,AMERICAN LAFRANCE,5526,Metropolitan,Truck
+1979,AMERICAN LAFRANCE,5540,Pioneer,Truck
+1979,AMERICAN LAFRANCE,5542,Protector,Truck
+1979,AMERICAN LAFRANCE,5569,Sentron,Truck
+1979,AMERICAN LAFRANCE,5531,Sterling Condor,Truck
+1124,AMERICAN MOTORS,17406,Concord,Multipurpose Passenger Vehicle (MPV)
+1124,AMERICAN MOTORS,17406,Concord,Passenger Car
+1124,AMERICAN MOTORS,17403,Eagle 30,Multipurpose Passenger Vehicle (MPV)
+1124,AMERICAN MOTORS,17403,Eagle 30,Passenger Car
+1124,AMERICAN MOTORS,17404,Eagle 50,Multipurpose Passenger Vehicle (MPV)
+1124,AMERICAN MOTORS,17404,Eagle 50,Passenger Car
+1124,AMERICAN MOTORS,17407,Spirit,Multipurpose Passenger Vehicle (MPV)
+1124,AMERICAN MOTORS,17407,Spirit,Passenger Car
+8853,AMERICAN TRUCK COMPANY,22957,Crew Cab,Truck
+8853,AMERICAN TRUCK COMPANY,26584,Extended Cab,Truck
+8853,AMERICAN TRUCK COMPANY,26585,Standard Cab,Truck
+6759,AMERITECH CORPORATION,18177,F1,Passenger Car
+6081,AMPHI-RANGER,16108,AMPHI-RANGER,Multipurpose Passenger Vehicle (MPV)
+5367,ARMBRUSTER STAGEWAY,13770,Buick First Call,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13769,Buick Funeral Car,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13771,Buick Limousine,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13772,Buick Ski Cruiser,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13766,Cadillac First Call,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13765,Cadillac Funeral Car,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13767,Cadillac Limousine,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13768,Cadillac Ski Cruiser,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13783,Lincoln First Call,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13782,Lincoln Funeral Car,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13784,Lincoln Limousine,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13781,Lincoln Ski Cruiser,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13780,Mercedes First Call,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13779,Mercedes Funeral Car,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13775,Mercedes Limousine,Passenger Car
+5367,ARMBRUSTER STAGEWAY,13778,Mercedes Ski Cruiser,Passenger Car
+440,ASTON MARTIN,13751,DB11,Passenger Car
+440,ASTON MARTIN,32082,DB12,Passenger Car
+440,ASTON MARTIN,35163,DB7,Passenger Car
+440,ASTON MARTIN,1687,DB9,Passenger Car
+440,ASTON MARTIN,1686,DBS,Passenger Car
+440,ASTON MARTIN,27591,DBX,Multipurpose Passenger Vehicle (MPV)
+440,ASTON MARTIN,27591,DBX,Passenger Car
+440,ASTON MARTIN,14157,Lagonda,Passenger Car
+440,ASTON MARTIN,1688,Rapide,Passenger Car
+440,ASTON MARTIN,1695,V12 Vantage,Passenger Car
+440,ASTON MARTIN,14164,V8,Passenger Car
+440,ASTON MARTIN,1684,V8 Vantage,Passenger Car
+440,ASTON MARTIN,36621,Valhalla,Passenger Car
+440,ASTON MARTIN,35216,Valiant,Passenger Car
+440,ASTON MARTIN,33264,Valour,Passenger Car
+440,ASTON MARTIN,1701,Vanquish,Passenger Car
+440,ASTON MARTIN,19610,Vanquish Zagato,Passenger Car
+440,ASTON MARTIN,14162,Vantage,Passenger Car
+440,ASTON MARTIN,1697,Virage,Passenger Car
+5464,ASUNA,14194,Sunfire,Passenger Car
+5993,ATLANTA FABRICATING & EQUIPMENT CO,15737,Atlanta Fabricating & Equipment Co,Truck
+582,AUDI,8057,100,Passenger Car
+582,AUDI,14343,200,Passenger Car
+582,AUDI,14337,4000,Passenger Car
+582,AUDI,14336,5000,Passenger Car
+582,AUDI,14342,80,Passenger Car
+582,AUDI,8056,90,Passenger Car
+582,AUDI,3676,A3,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3676,A3,Passenger Car
+582,AUDI,3146,A4,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3146,A4,Passenger Car
+582,AUDI,13759,A4 allroad,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3787,A5,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3787,A5,Passenger Car
+582,AUDI,3148,A6,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3148,A6,Passenger Car
+582,AUDI,27028,A6 allroad,Passenger Car
+582,AUDI,4015,A7,Passenger Car
+582,AUDI,34061,A7 e,Passenger Car
+582,AUDI,3151,A8,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3151,A8,Passenger Car
+582,AUDI,27122,A8 e,Passenger Car
+582,AUDI,29708,A8 L,Passenger Car
+582,AUDI,34062,A8 L e,Passenger Car
+582,AUDI,3150,allroad,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3150,allroad,Passenger Car
+582,AUDI,8059,Cabriolet,Passenger Car
+582,AUDI,14348,Coupe,Passenger Car
+582,AUDI,25874,e-tron,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,29994,e-tron GT,Passenger Car
+582,AUDI,27819,e-tron Sportback,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,4051,Q3,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,29351,Q4,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3862,Q5,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,27029,Q5 e,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,34850,Q6,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3679,Q7,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3679,Q7,Passenger Car
+582,AUDI,25317,Q8,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,38523,Q9,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3789,R8,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3789,R8,Passenger Car
+582,AUDI,16783,RS 3,Passenger Car
+582,AUDI,3675,RS 4,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3675,RS 4,Passenger Car
+582,AUDI,4014,RS 5,Passenger Car
+582,AUDI,3149,RS 6,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3149,RS 6,Passenger Car
+582,AUDI,35165,RS 6 Avant,Passenger Car
+582,AUDI,8685,RS 7,Passenger Car
+582,AUDI,28998,RS e-tron GT,Passenger Car
+582,AUDI,27403,RS Q8,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,35659,S e-tron GT,Passenger Car
+582,AUDI,8173,S3,Passenger Car
+582,AUDI,3147,S4,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3147,S4,Passenger Car
+582,AUDI,3788,S5,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3788,S5,Passenger Car
+582,AUDI,3677,S6,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3677,S6,Passenger Car
+582,AUDI,8258,S7,Passenger Car
+582,AUDI,3678,S8,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3678,S8,Passenger Car
+582,AUDI,4052,SQ5,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,34851,SQ6,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,27401,SQ7,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,27402,SQ8,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,38403,SQ9,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3145,TT,Multipurpose Passenger Vehicle (MPV)
+582,AUDI,3145,TT,Passenger Car
+582,AUDI,4016,TT RS,Passenger Car
+582,AUDI,3861,TTS,Passenger Car
+582,AUDI,8058,V8,Passenger Car
+1297,AUTOCAR,32470,ACMD Xpert,Truck
+1297,AUTOCAR,32469,ACTT Xspotter,Truck
+1297,AUTOCAR,32471,ACX Xpeditor,Truck
+1297,AUTOCAR,13943,AT,Truck
+1297,AUTOCAR,13941,C & DC,Truck
+1297,AUTOCAR,4670,Conventional,Truck
+1297,AUTOCAR,32468,DC Legend Conventional,Truck
+1297,AUTOCAR,13944,DK,Truck
+1297,AUTOCAR,13940,K Long,Truck
+1297,AUTOCAR,13939,K Medium,Truck
+1297,AUTOCAR,13938,K Short,Truck
+1297,AUTOCAR,26797,Legend Conventional,Truck
+1297,AUTOCAR,13942,S,Truck
+1297,AUTOCAR,4632,WX,Truck
+1297,AUTOCAR,4634,WXLL,Truck
+1297,AUTOCAR,4633,WXR,Truck
+1297,AUTOCAR,4669,Xpeditor,Truck
+1297,AUTOCAR,26796,Xpert Medium Duty,Truck
+1297,AUTOCAR,26798,Xspotter Off-Hwy,Truck
+1297,AUTOCAR,26799,Xspotter On-Hwy,Truck
+1331,AUTOCAR INDUSTRIES,4682,Conventional,Truck
+1331,AUTOCAR INDUSTRIES,4683,Medium Duty On-Highway (XPERT),Truck
+1331,AUTOCAR INDUSTRIES,4680,Terminal Tractor (XSPOTTER) Off-Highway,Truck
+1331,AUTOCAR INDUSTRIES,4681,Terminal Tractor (XSPOTTER) On-Highway,Truck
+8395,AUTOCAR LTD,22279,Autocar Ltd,Passenger Car
+7836,AUTODELTA USA INC,21014,Autodelta USA Inc,Passenger Car
+1483,AUTOKAD,4848,Kombat,Multipurpose Passenger Vehicle (MPV)
+11346,AUTOMOBILI PININFARINA,29433,Battista,Passenger Car
+5552,AVANTI,14331,Avanti,Passenger Car
+1498,AVERA MOTORS,26609,Coupe,Passenger Car
+1498,AVERA MOTORS,26608,Crossover,Passenger Car
+1498,AVERA MOTORS,4881,Open Top,Passenger Car
+1498,AVERA MOTORS,26610,Roadster,Passenger Car
+10206,AZURE DYNAMIC INC.,4949,Parallel hybrid,Truck
+10206,AZURE DYNAMIC INC.,4948,Series Hybrid,Truck
+1533,AZURE DYNAMICS,4923,Transit Connect Electric,Truck
+13380,BACKDRAFT,35444,Roadster,Passenger Car
+1657,BADGER EQUIPMENT,5074,Cab Down,Truck
+1657,BADGER EQUIPMENT,5075,Little Giant,Truck
+1683,BAKKURA MOBILITY,5091,Bakkura Mobility,Passenger Car
+12783,BALLISTIC,33659,FR1,Passenger Car
+12783,BALLISTIC,33660,FR2,Passenger Car
+8605,BBC,22608,BBC Passenger Car,Passenger Car
+583,BENTLEY,13081,ARMOURED ARNAGE,Passenger Car
+583,BENTLEY,9829,Arnage,Passenger Car
+583,BENTLEY,9789,Azure,Passenger Car
+583,BENTLEY,14006,Bentayga,Multipurpose Passenger Vehicle (MPV)
+583,BENTLEY,9788,Brooklands,Passenger Car
+583,BENTLEY,33783,Continental,Passenger Car
+583,BENTLEY,9824,Eight,Passenger Car
+583,BENTLEY,9823,Flying Spur,Passenger Car
+583,BENTLEY,9822,Mulsanne,Passenger Car
+583,BENTLEY,13192,Roll Royce Silver Seraph,Passenger Car
+583,BENTLEY,13193,Rolls-Royce Park Ward,Passenger Car
+583,BENTLEY,39306,Supersports,Passenger Car
+583,BENTLEY,9791,Turbo,Passenger Car
+13026,BERTONE,34307,X 1/9,Passenger Car
+1014,BEYOND ROADS,25781,Maverick BR1000,Multipurpose Passenger Vehicle (MPV)
+1014,BEYOND ROADS,25782,Maverick BR2000,Multipurpose Passenger Vehicle (MPV)
+13501,BISON MOTORS,36003,BM860,Truck
+6473,BLACKWATER,17781,Classic,Passenger Car
+6473,BLACKWATER,17780,Cordova,Passenger Car
+6473,BLACKWATER,17779,Malibu,Passenger Car
+12007,BLUE ARC,31119,BA-2 - 170,Truck
+12007,BLUE ARC,31120,BA-3 - 178,Truck
+12007,BLUE ARC,33723,BA-600,Truck
+12007,BLUE ARC,33724,BA-700,Truck
+12007,BLUE ARC,33725,BA-800,Truck
+12007,BLUE ARC,33731,BA4-1000,Truck
+12007,BLUE ARC,33729,BA4-700,Truck
+12007,BLUE ARC,33730,BA4-800,Truck
+12007,BLUE ARC,33726,BA4L-600,Truck
+12007,BLUE ARC,33727,BA4L-700,Truck
+12007,BLUE ARC,33728,BA4L-800,Truck
+12007,BLUE ARC,33733,BA5-1000,Truck
+12007,BLUE ARC,33734,BA5-1200,Truck
+12007,BLUE ARC,33732,BA5-800,Truck
+505,BLUE BIRD,2088,All American / All Canada,Truck
+505,BLUE BIRD,38355,All American/TX4 (Canada),Multipurpose Passenger Vehicle (MPV)
+505,BLUE BIRD,38355,All American/TX4 (Canada),Truck
+505,BLUE BIRD,19292,B3 Conventional,Multipurpose Passenger Vehicle (MPV)
+505,BLUE BIRD,19292,B3 Conventional,Truck
+505,BLUE BIRD,27155,BB,Truck
+505,BLUE BIRD,2091,BB Conventional,Multipurpose Passenger Vehicle (MPV)
+505,BLUE BIRD,2091,BB Conventional,Truck
+505,BLUE BIRD,2093,Chassis Only,Truck
+505,BLUE BIRD,26952,Commercial Bus,Truck
+505,BLUE BIRD,19290,Commercial Type C,Truck
+505,BLUE BIRD,19291,Commercial Type D,Truck
+505,BLUE BIRD,2089,Shell All American,Multipurpose Passenger Vehicle (MPV)
+505,BLUE BIRD,2089,Shell All American,Truck
+505,BLUE BIRD,2092,Shell BB Conventional,Truck
+505,BLUE BIRD,2090,Shell Commercial Series,Truck
+505,BLUE BIRD,26951,Shell TC2000,Truck
+505,BLUE BIRD,26950,Shell Wanderlodge,Truck
+505,BLUE BIRD,26953,TC1000,Truck
+505,BLUE BIRD,26949,TC2000,Truck
+505,BLUE BIRD,10785,Wanderlodge,Multipurpose Passenger Vehicle (MPV)
+505,BLUE BIRD,10785,Wanderlodge,Truck
+4644,BLUECAR,9841,"Bluecar, SAS",Passenger Car
+452,BMW,1707,128i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1707,128i,Passenger Car
+452,BMW,1708,135i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1708,135i,Passenger Car
+452,BMW,1970,1M,Passenger Car
+452,BMW,35528,228,Passenger Car
+452,BMW,2170,228i,Passenger Car
+452,BMW,13825,230i,Passenger Car
+452,BMW,5178,318i,Passenger Car
+452,BMW,5186,318iC,Passenger Car
+452,BMW,5185,318iS,Passenger Car
+452,BMW,5217,318ti,Passenger Car
+452,BMW,2172,320i,Passenger Car
+452,BMW,5253,323i,Passenger Car
+452,BMW,5255,323iC,Passenger Car
+452,BMW,5254,323is,Passenger Car
+452,BMW,13431,325/325e,Passenger Car
+452,BMW,33706,325/325eS,Passenger Car
+452,BMW,2762,325Ci,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2762,325Ci,Passenger Car
+452,BMW,2764,325i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2764,325i,Passenger Car
+452,BMW,13459,325i/325is,Passenger Car
+452,BMW,5190,325iC,Passenger Car
+452,BMW,5187,325iS,Passenger Car
+452,BMW,13429,325ix,Passenger Car
+452,BMW,2765,325xi,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2765,325xi,Passenger Car
+452,BMW,10587,328Ci,Passenger Car
+452,BMW,2173,328d,Passenger Car
+452,BMW,1709,328i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1709,328i,Passenger Car
+452,BMW,5237,328iC,Passenger Car
+452,BMW,5238,328iS,Passenger Car
+452,BMW,2377,328xi,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2377,328xi,Passenger Car
+452,BMW,2763,330Ci,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2763,330Ci,Passenger Car
+452,BMW,9569,330e,Passenger Car
+452,BMW,2777,330i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2777,330i,Passenger Car
+452,BMW,2778,330xi,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2778,330xi,Passenger Car
+452,BMW,9253,335,Passenger Car
+452,BMW,1713,335d,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1713,335d,Passenger Car
+452,BMW,1711,335i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1711,335i,Passenger Car
+452,BMW,1712,335is,Passenger Car
+452,BMW,2378,335xi,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2378,335xi,Passenger Car
+452,BMW,9568,340i,Passenger Car
+452,BMW,2220,428i,Passenger Car
+452,BMW,13827,430i,Passenger Car
+452,BMW,2230,435i,Passenger Car
+452,BMW,13828,440i,Passenger Car
+452,BMW,13442,524td,Passenger Car
+452,BMW,2584,525i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2584,525i,Passenger Car
+452,BMW,5343,525iA,Passenger Car
+452,BMW,2587,525xi,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2587,525xi,Passenger Car
+452,BMW,13448,528e,Passenger Car
+452,BMW,1715,528i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1715,528i,Passenger Car
+452,BMW,1730,528xi,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1730,528xi,Passenger Car
+452,BMW,20813,530e,Passenger Car
+452,BMW,2585,530i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2585,530i,Passenger Car
+452,BMW,5347,530iA,Passenger Car
+452,BMW,2586,530xi,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2586,530xi,Passenger Car
+452,BMW,14503,533i,Passenger Car
+452,BMW,2231,535d,Passenger Car
+452,BMW,1716,535i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1716,535i,Passenger Car
+452,BMW,13438,535i/535is,Passenger Car
+452,BMW,2376,535xi,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2376,535xi,Passenger Car
+452,BMW,20811,540d,Passenger Car
+452,BMW,5195,540i,Passenger Car
+452,BMW,5348,540iA,Passenger Car
+452,BMW,3051,545i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,3051,545i,Passenger Car
+452,BMW,34628,550e,Passenger Car
+452,BMW,1718,550i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1718,550i,Passenger Car
+452,BMW,14504,633 csi,Passenger Car
+452,BMW,13437,635CSi,Passenger Car
+452,BMW,1731,640i,Passenger Car
+452,BMW,24944,640xi,Passenger Car
+452,BMW,3052,645Ci,Multipurpose Passenger Vehicle (MPV)
+452,BMW,3052,645Ci,Passenger Car
+452,BMW,5384,645i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,5384,645i,Passenger Car
+452,BMW,1732,650i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1732,650i,Passenger Car
+452,BMW,21787,"650i, Alpina B6",Passenger Car
+452,BMW,21793,"650i, B6",Passenger Car
+452,BMW,1733,650xi,Passenger Car
+452,BMW,19172,730i,Passenger Car
+452,BMW,14505,733i,Passenger Car
+452,BMW,13425,735i,Passenger Car
+452,BMW,13426,735iL,Passenger Car
+452,BMW,38647,740,Passenger Car
+452,BMW,13835,740e,Passenger Car
+452,BMW,1720,740i,Passenger Car
+452,BMW,9452,740iL,Passenger Car
+452,BMW,1721,740Li,Passenger Car
+452,BMW,26482,745e,Passenger Car
+452,BMW,3054,745i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,3054,745i,Passenger Car
+452,BMW,29051,745Le,Passenger Car
+452,BMW,3055,745Li,Multipurpose Passenger Vehicle (MPV)
+452,BMW,3055,745Li,Passenger Car
+452,BMW,32327,750e,Passenger Car
+452,BMW,1722,750i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1722,750i,Passenger Car
+452,BMW,13868,"750i, Alpina B7",Passenger Car
+452,BMW,21792,"750i, B7",Passenger Car
+452,BMW,9453,750iL,Passenger Car
+452,BMW,1723,750Li,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1723,750Li,Passenger Car
+452,BMW,21788,"750Li, Alpina B7",Passenger Car
+452,BMW,1728,750Lxi,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1728,750Lxi,Passenger Car
+452,BMW,21790,"750Lxi, Alpina B7",Passenger Car
+452,BMW,1727,750xi,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1727,750xi,Passenger Car
+452,BMW,21791,"750xi, Alpina B7",Passenger Car
+452,BMW,2804,760i,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2804,760i,Passenger Car
+452,BMW,1724,760Li,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1724,760Li,Passenger Car
+452,BMW,5198,840Ci,Passenger Car
+452,BMW,26483,840i,Passenger Car
+452,BMW,5199,850Ci,Passenger Car
+452,BMW,5200,850CSi,Passenger Car
+452,BMW,13427,850i,Passenger Car
+452,BMW,1971,ActiveE,Passenger Car
+452,BMW,2219,ActiveHybrid 3,Passenger Car
+452,BMW,2240,ActiveHybrid 5,Passenger Car
+452,BMW,31534,ActiveHybrid 7,Passenger Car
+452,BMW,5355,Alpina,Passenger Car
+452,BMW,31653,Alpina B8,Passenger Car
+452,BMW,13834,B7,Passenger Car
+452,BMW,2178,i3,Passenger Car
+452,BMW,29579,i4,Passenger Car
+452,BMW,32328,i5,Passenger Car
+452,BMW,30512,i7,Passenger Car
+452,BMW,2179,i8,Passenger Car
+452,BMW,29578,iX,Multipurpose Passenger Vehicle (MPV)
+452,BMW,38648,iX3,Multipurpose Passenger Vehicle (MPV)
+452,BMW,38649,iX4,Multipurpose Passenger Vehicle (MPV)
+452,BMW,38650,iX5,Multipurpose Passenger Vehicle (MPV)
+452,BMW,13439,L7,Passenger Car
+452,BMW,9567,M2,Passenger Car
+452,BMW,36379,M235,Passenger Car
+452,BMW,2171,M235i,Passenger Car
+452,BMW,13826,M240i,Passenger Car
+452,BMW,1710,M3,Passenger Car
+452,BMW,26481,M340i,Passenger Car
+452,BMW,38651,M350,Passenger Car
+452,BMW,9459,M3Ci,Passenger Car
+452,BMW,9570,M4,Passenger Car
+452,BMW,28100,M440i,Passenger Car
+452,BMW,2024,M5,Passenger Car
+452,BMW,20814,M550i,Passenger Car
+452,BMW,1729,M6,Passenger Car
+452,BMW,20815,M760i,Passenger Car
+452,BMW,29050,M760Li,Passenger Car
+452,BMW,26485,M8,Passenger Car
+452,BMW,26484,M850i,Passenger Car
+452,BMW,2300,X1,Multipurpose Passenger Vehicle (MPV)
+452,BMW,2300,X1,Passenger Car
+452,BMW,24940,X2,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1719,X3,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1719,X3,Passenger Car
+452,BMW,5992,X4,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1717,X5,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1717,X5,Passenger Car
+452,BMW,1714,X6,Multipurpose Passenger Vehicle (MPV)
+452,BMW,25884,X7,Multipurpose Passenger Vehicle (MPV)
+452,BMW,30516,XM,Multipurpose Passenger Vehicle (MPV)
+452,BMW,5239,Z3,Passenger Car
+452,BMW,1725,Z4,Multipurpose Passenger Vehicle (MPV)
+452,BMW,1725,Z4,Passenger Car
+452,BMW,5324,Z8,Passenger Car
+13118,BORAH,34768,DRT,Truck
+3952,BOULDER ELECTRIC VEHICLE,8582,Cargo Truck,Truck
+1583,BRAIN UNLIMITED,26735,Multipurpose Passenger Vehicle,Truck
+1583,BRAIN UNLIMITED,26736,Truck,Truck
+10918,BREMACH,28590,BERTAN,Multipurpose Passenger Vehicle (MPV)
+10918,BREMACH,28588,BRIO,Multipurpose Passenger Vehicle (MPV)
+10918,BREMACH,28592,Other,Multipurpose Passenger Vehicle (MPV)
+10918,BREMACH,28591,PROFI,Multipurpose Passenger Vehicle (MPV)
+10918,BREMACH,28589,TAOS,Multipurpose Passenger Vehicle (MPV)
+11949,BRIGHTDROP,29458,Zevo,Truck
+12125,BTL,31528,C3100,Truck
+12125,BTL,31527,COE4,Truck
+12125,BTL,31522,DR,Truck
+12125,BTL,31518,LDT2,Truck
+12125,BTL,31519,LDT2CC,Truck
+12125,BTL,31512,LDT3,Truck
+12125,BTL,31515,LDT3CC,Truck
+12125,BTL,31516,LET2,Truck
+12125,BTL,31517,LET2CC,Truck
+12125,BTL,31511,LET3,Truck
+12125,BTL,31514,LET3CC,Truck
+12125,BTL,31526,LETOE,Truck
+12125,BTL,31525,LNT,Truck
+12125,BTL,31513,LNT2,Truck
+12125,BTL,31524,OEM,Truck
+12125,BTL,36704,Raider,Truck
+12125,BTL,39049,RaiderN,Truck
+12125,BTL,39048,RaiderXC,Truck
+12125,BTL,31523,WS,Truck
+7425,BUG MOTORS,19812,Bug,Passenger Car
+454,BUGATTI,19517,Chiron,Passenger Car
+454,BUGATTI,32270,Chiron Pur Sport,Passenger Car
+454,BUGATTI,32271,Chiron Supersport,Passenger Car
+454,BUGATTI,23703,EB110,Passenger Car
+454,BUGATTI,35729,Mistral,Passenger Car
+454,BUGATTI,1734,Veyron,Passenger Car
+468,BUICK,4287,Allure,Passenger Car
+468,BUICK,10290,Cascada,Passenger Car
+468,BUICK,8843,Century,Passenger Car
+468,BUICK,9119,Coachbuilder,Passenger Car
+468,BUICK,14422,Electra,Passenger Car
+468,BUICK,1841,Enclave,Multipurpose Passenger Vehicle (MPV)
+468,BUICK,1842,Encore,Multipurpose Passenger Vehicle (MPV)
+468,BUICK,26604,Encore GX,Multipurpose Passenger Vehicle (MPV)
+468,BUICK,11438,Envision,Multipurpose Passenger Vehicle (MPV)
+468,BUICK,32036,Envista,Multipurpose Passenger Vehicle (MPV)
+468,BUICK,9026,Incomplete,Multipurpose Passenger Vehicle (MPV)
+468,BUICK,1821,LaCrosse,Passenger Car
+468,BUICK,8842,LeSabre,Passenger Car
+468,BUICK,4267,Lucerne,Passenger Car
+468,BUICK,8841,Park Avenue,Passenger Car
+468,BUICK,4954,Rainier,Multipurpose Passenger Vehicle (MPV)
+468,BUICK,14362,Reatta,Passenger Car
+468,BUICK,1822,Regal,Passenger Car
+468,BUICK,17844,Regal TourX,Passenger Car
+468,BUICK,4955,Rendezvous,Multipurpose Passenger Vehicle (MPV)
+468,BUICK,9069,Riviera,Passenger Car
+468,BUICK,9120,Roadmaster,Passenger Car
+468,BUICK,14466,Skyhawk,Passenger Car
+468,BUICK,9090,Skylark,Passenger Car
+468,BUICK,14486,Somerset,Passenger Car
+468,BUICK,4953,Terraza,Multipurpose Passenger Vehicle (MPV)
+468,BUICK,1823,Verano,Passenger Car
+4596,BXR,9759,Blade,Passenger Car
+1991,BYD,33131,6F/6R,Truck
+1991,BYD,33132,8TT,Truck
+1991,BYD,33133,8Y,Truck
+1991,BYD,4394,e6,Passenger Car
+1991,BYD,12271,Electric Truck,Truck
+1991,BYD,25204,Electric Truck Chassis,Truck
+1991,BYD,27760,Electric Truck Tractor,Truck
+1991,BYD,25205,Fuel Cell Truck,Truck
+1991,BYD,25206,Fuel Cell Truck Chassis,Truck
+1991,BYD,27761,Fuel Cell Truck Tractor,Truck
+7207,C-R CHEETAH RACE CARS,19394,CHEETAH,Passenger Car
+7207,C-R CHEETAH RACE CARS,19396,SUPER CHEETAH,Passenger Car
+469,CADILLAC,14182,60 Special,Passenger Car
+469,CADILLAC,14183,Allante,Passenger Car
+469,CADILLAC,1824,ATS,Passenger Car
+469,CADILLAC,14185,Brougham,Passenger Car
+469,CADILLAC,9023,Catera,Passenger Car
+469,CADILLAC,34303,Celestiq,Passenger Car
+469,CADILLAC,14487,Cimarron,Passenger Car
+469,CADILLAC,9121,Commercial Chassis,Passenger Car
+469,CADILLAC,26602,CT4,Passenger Car
+469,CADILLAC,26603,CT5,Passenger Car
+469,CADILLAC,10297,CT6,Passenger Car
+469,CADILLAC,1825,CTS,Passenger Car
+469,CADILLAC,8844,Deville,Passenger Car
+469,CADILLAC,4308,DTS,Passenger Car
+469,CADILLAC,8989,Eldorado,Passenger Car
+469,CADILLAC,1826,ELR,Passenger Car
+469,CADILLAC,1843,Escalade,Multipurpose Passenger Vehicle (MPV)
+469,CADILLAC,1843,Escalade,Truck
+469,CADILLAC,4935,Escalade ESV,Multipurpose Passenger Vehicle (MPV)
+469,CADILLAC,34058,Escalade IQ,Multipurpose Passenger Vehicle (MPV)
+469,CADILLAC,35680,Escalade IQL,Multipurpose Passenger Vehicle (MPV)
+469,CADILLAC,9122,Fleetwood,Passenger Car
+469,CADILLAC,4593,Hearse,Multipurpose Passenger Vehicle (MPV)
+469,CADILLAC,4593,Hearse,Passenger Car
+469,CADILLAC,4592,Limousine,Multipurpose Passenger Vehicle (MPV)
+469,CADILLAC,4592,Limousine,Passenger Car
+469,CADILLAC,30011,Lyriq,Multipurpose Passenger Vehicle (MPV)
+469,CADILLAC,34854,Optiq,Multipurpose Passenger Vehicle (MPV)
+469,CADILLAC,9091,Seville,Passenger Car
+469,CADILLAC,1844,SRX,Multipurpose Passenger Vehicle (MPV)
+469,CADILLAC,1844,SRX,Truck
+469,CADILLAC,4300,STS,Passenger Car
+469,CADILLAC,35294,Vistiq,Multipurpose Passenger Vehicle (MPV)
+469,CADILLAC,4311,XLR,Passenger Car
+469,CADILLAC,24948,XT4,Multipurpose Passenger Vehicle (MPV)
+469,CADILLAC,11442,XT5,Multipurpose Passenger Vehicle (MPV)
+469,CADILLAC,25856,XT6,Multipurpose Passenger Vehicle (MPV)
+469,CADILLAC,1827,XTS,Passenger Car
+6347,CALAVERAS MFG. INC.,17576,HAY SQUEEZE,Truck
+2940,CALIFORNIA,6895,FD,Multipurpose Passenger Vehicle (MPV)
+2940,CALIFORNIA,6890,LR,Multipurpose Passenger Vehicle (MPV)
+2940,CALIFORNIA,6889,MB,Multipurpose Passenger Vehicle (MPV)
+2940,CALIFORNIA,6894,QX,Multipurpose Passenger Vehicle (MPV)
+2940,CALIFORNIA,6891,SA,Multipurpose Passenger Vehicle (MPV)
+2940,CALIFORNIA,6893,SQ,Multipurpose Passenger Vehicle (MPV)
+2940,CALIFORNIA,6892,TR,Multipurpose Passenger Vehicle (MPV)
+11076,CALMOTORS,28987,CA1,Passenger Car
+13028,CAMELOT,34312,Model A,Passenger Car
+1885,CAMI,5399,Hydra Gator,Multipurpose Passenger Vehicle (MPV)
+1885,CAMI,5398,Hydra Spyder,Multipurpose Passenger Vehicle (MPV)
+12144,CANOO,33211,LDV 130,Truck
+12144,CANOO,33212,LDV 190,Truck
+12144,CANOO,33218,LTV - Q,Truck
+12144,CANOO,33217,LTV - S,Truck
+12144,CANOO,31558,LV,Multipurpose Passenger Vehicle (MPV)
+811,CAPACITY TRUCKS,28706,FJ,Truck
+811,CAPACITY TRUCKS,4012,Glider Kit,Truck
+811,CAPACITY TRUCKS,4536,PHETT (HYBRID),Truck
+811,CAPACITY TRUCKS,3974,RE-185D,Truck
+811,CAPACITY TRUCKS,3975,RE-185G,Truck
+811,CAPACITY TRUCKS,3976,RE-200D,Truck
+811,CAPACITY TRUCKS,3977,RE-200G,Truck
+811,CAPACITY TRUCKS,20456,Sabre Tandem,Truck
+811,CAPACITY TRUCKS,20455,Sabre5,Truck
+811,CAPACITY TRUCKS,20457,Sabre9,Truck
+811,CAPACITY TRUCKS,3964,TJ4000,Truck
+811,CAPACITY TRUCKS,3965,TJ5000,Truck
+811,CAPACITY TRUCKS,3968,TJ513HL,Truck
+811,CAPACITY TRUCKS,3969,TJ5158HL,Truck
+811,CAPACITY TRUCKS,3967,TJ6500T,Truck
+811,CAPACITY TRUCKS,3966,TJ7000,Truck
+811,CAPACITY TRUCKS,3971,TJ7134HL,Truck
+811,CAPACITY TRUCKS,3972,TJ7158HL,Truck
+811,CAPACITY TRUCKS,3978,TJ9000,Truck
+811,CAPACITY TRUCKS,3979,TJ9500T,Truck
+811,CAPACITY TRUCKS,3973,YM5000,Truck
+9326,CARBODIES,23563,London Taxi,Passenger Car
+8726,CARE INDUSTRIES LTD,22794,Double,Truck
+8726,CARE INDUSTRIES LTD,22792,Single,Truck
+8726,CARE INDUSTRIES LTD,22793,Slant,Truck
+522,CATERPILLAR,2626,CF6AA,Truck
+522,CATERPILLAR,2629,CF6AB,Truck
+522,CATERPILLAR,11471,CF6AR,Truck
+522,CATERPILLAR,2611,CF7AA,Truck
+522,CATERPILLAR,2614,CF7AB,Truck
+522,CATERPILLAR,9472,CF7AR,Truck
+522,CATERPILLAR,2631,CR6AA,Truck
+522,CATERPILLAR,2618,CR7AA,Truck
+522,CATERPILLAR,2633,CX6AA,Truck
+522,CATERPILLAR,2620,CX7AA,Truck
+522,CATERPILLAR,2634,CZ6AA,Truck
+522,CATERPILLAR,2635,CZ6AB,Truck
+522,CATERPILLAR,11468,CZ6AR,Truck
+522,CATERPILLAR,2612,CZ7AA,Truck
+522,CATERPILLAR,2616,CZ7AB,Truck
+522,CATERPILLAR,9471,CZ7AR,Truck
+522,CATERPILLAR,2622,NF1AA,Truck
+522,CATERPILLAR,9475,NF1AD,Truck
+2693,CCC,6614,AG,Truck
+2693,CCC,6610,COE2,Truck
+2693,CCC,6611,COE3,Truck
+2693,CCC,6612,DR,Truck
+2693,CCC,6608,LDT2,Truck
+2693,CCC,6609,LDT2CC,Truck
+2693,CCC,6606,LET2,Truck
+2693,CCC,6613,WS,Truck
+11551,CENNTRO,34856,Deepstar,Truck
+11551,CENNTRO,29842,Logistar,Truck
+8365,CHANJE,25379,Chanje MPV,Multipurpose Passenger Vehicle (MPV)
+8365,CHANJE,25379,Chanje MPV,Truck
+8365,CHANJE,22208,Chanje Truck,Multipurpose Passenger Vehicle (MPV)
+8365,CHANJE,22208,Chanje Truck,Truck
+13025,CHECKER,34305,A-11,Passenger Car
+13025,CHECKER,34306,A-12,Passenger Car
+467,CHEVROLET,8881,3 ton,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,8881,3 ton,Truck
+467,CHEVROLET,9088,Alero,Passenger Car
+467,CHEVROLET,14619,Aluminum Tilt,Truck
+467,CHEVROLET,8882,Astro Van,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,8882,Astro Van,Truck
+467,CHEVROLET,3876,Avalanche,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,3876,Avalanche,Truck
+467,CHEVROLET,1828,Aveo,Passenger Car
+467,CHEVROLET,9016,B7,Truck
+467,CHEVROLET,9117,Beretta,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,9117,Beretta,Passenger Car
+467,CHEVROLET,11502,Blazer,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,11502,Blazer,Truck
+467,CHEVROLET,36838,Bolt,Passenger Car
+467,CHEVROLET,30005,Bolt EUV,Passenger Car
+467,CHEVROLET,13672,Bolt EV,Passenger Car
+467,CHEVROLET,34740,BrightDrop,Truck
+467,CHEVROLET,14616,Bus Chassis,Truck
+467,CHEVROLET,11489,C/K Pickup,Truck
+467,CHEVROLET,14034,C5,Truck
+467,CHEVROLET,14035,C6,Truck
+467,CHEVROLET,14036,C7,Truck
+467,CHEVROLET,1829,Camaro,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,1829,Camaro,Passenger Car
+467,CHEVROLET,9115,Caprice,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,9115,Caprice,Passenger Car
+467,CHEVROLET,1830,Caprice Police Vehicle,Passenger Car
+467,CHEVROLET,1846,Captiva Sport,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,8834,Cavalier,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,8834,Cavalier,Passenger Car
+467,CHEVROLET,14460,Celebrity,Passenger Car
+467,CHEVROLET,14475,Chevette,Passenger Car
+467,CHEVROLET,14547,Citation,Passenger Car
+467,CHEVROLET,1921,City Express,Truck
+467,CHEVROLET,4234,Cobalt,Passenger Car
+467,CHEVROLET,4086,Colorado,Truck
+467,CHEVROLET,9116,Corsica,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,9116,Corsica,Passenger Car
+467,CHEVROLET,1831,Corvette,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,1831,Corvette,Passenger Car
+467,CHEVROLET,1832,Cruze,Passenger Car
+467,CHEVROLET,34069,Cruze Limited,Passenger Car
+467,CHEVROLET,14464,Cutaway Chassis,Truck
+467,CHEVROLET,14637,El Camino,Truck
+467,CHEVROLET,4992,Epica,Passenger Car
+467,CHEVROLET,1847,Equinox,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,1847,Equinox,Truck
+467,CHEVROLET,1848,Express,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,1848,Express,Truck
+467,CHEVROLET,10983,Forward Control,Truck
+467,CHEVROLET,14462,G-Series,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,14462,G-Series,Truck
+467,CHEVROLET,3531,Geo Prizm,Passenger Car
+467,CHEVROLET,14461,Geo Spectrum,Passenger Car
+467,CHEVROLET,14513,Geo Sprint,Passenger Car
+467,CHEVROLET,10978,GMT-400,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,10978,GMT-400,Truck
+467,CHEVROLET,9139,Hearse/Limo,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,9139,Hearse/Limo,Passenger Car
+467,CHEVROLET,14166,Hearse/Limo Commercial Chassis,Passenger Car
+467,CHEVROLET,14617,Heavy Conventional,Truck
+467,CHEVROLET,4586,HHR,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,4586,HHR,Truck
+467,CHEVROLET,14501,Hi-Cube,Truck
+467,CHEVROLET,1833,Impala,Passenger Car
+467,CHEVROLET,13634,Impala Limited,Passenger Car
+467,CHEVROLET,4255,Kalos,Passenger Car
+467,CHEVROLET,9064,Lumina,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,9064,Lumina,Passenger Car
+467,CHEVROLET,11497,Lumina APV,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,11497,Lumina APV,Truck
+467,CHEVROLET,15634,LUV,Truck
+467,CHEVROLET,1834,Malibu,Passenger Car
+467,CHEVROLET,17528,Malibu Classic,Passenger Car
+467,CHEVROLET,34272,Malibu Limited,Passenger Car
+467,CHEVROLET,4047,Matiz,Passenger Car
+467,CHEVROLET,10043,Metro,Passenger Car
+467,CHEVROLET,10979,Military Truck,Truck
+467,CHEVROLET,4773,Monte Carlo,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,4773,Monte Carlo,Passenger Car
+467,CHEVROLET,14465,Motorhome Chassis,Truck
+467,CHEVROLET,14515,Nova,Passenger Car
+467,CHEVROLET,27445,Onix,Passenger Car
+467,CHEVROLET,4251,Optra,Passenger Car
+467,CHEVROLET,1849,Orlando,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,11491,P - Series,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,11491,P - Series,Truck
+467,CHEVROLET,14452,P6S,Truck
+467,CHEVROLET,14545,R Conventional,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,14545,R Conventional,Truck
+467,CHEVROLET,14457,S-10 Blazer,Truck
+467,CHEVROLET,11483,S-10 Pickup,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,11483,S-10 Pickup,Truck
+467,CHEVROLET,14544,S6,Truck
+467,CHEVROLET,14506,S7,Truck
+467,CHEVROLET,1850,Silverado,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,1850,Silverado,Truck
+467,CHEVROLET,24906,Silverado HD,Truck
+467,CHEVROLET,25279,Silverado LD,Truck
+467,CHEVROLET,29076,Silverado LTD,Truck
+467,CHEVROLET,1835,Sonic,Passenger Car
+467,CHEVROLET,1836,Spark,Passenger Car
+467,CHEVROLET,1837,SS,Passenger Car
+467,CHEVROLET,4889,SSR,Truck
+467,CHEVROLET,1851,Suburban,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,1851,Suburban,Truck
+467,CHEVROLET,35053,Suburban HD,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,1852,Tahoe,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,1852,Tahoe,Truck
+467,CHEVROLET,1854,Tracker,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,4548,Trailblazer,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,1853,Traverse,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,33684,Traverse Limited,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,10988,Trax,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,8835,U100,Passenger Car
+467,CHEVROLET,4588,Uplander,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,14546,V Conventional,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,14546,V Conventional,Truck
+467,CHEVROLET,8883,Venture,Multipurpose Passenger Vehicle (MPV)
+467,CHEVROLET,8883,Venture,Truck
+467,CHEVROLET,1838,Volt,Passenger Car
+477,CHRYSLER,2053,200,Passenger Car
+477,CHRYSLER,1878,300,Passenger Car
+477,CHRYSLER,25754,300C,Passenger Car
+477,CHRYSLER,3629,Aspen,Multipurpose Passenger Vehicle (MPV)
+477,CHRYSLER,1876,Cirrus,Passenger Car
+477,CHRYSLER,5875,Concorde,Passenger Car
+477,CHRYSLER,14345,Concorde/LHS,Passenger Car
+477,CHRYSLER,14439,Conquest,Passenger Car
+477,CHRYSLER,14699,Cordoba,Passenger Car
+477,CHRYSLER,3598,Crossfire,Passenger Car
+477,CHRYSLER,14371,Daytona,Passenger Car
+477,CHRYSLER,14372,Dynasty,Passenger Car
+477,CHRYSLER,14575,E-CLASS,Passenger Car
+477,CHRYSLER,14574,EXECUTIVE,Passenger Car
+477,CHRYSLER,14413,FIFTH AVENUE,Passenger Car
+477,CHRYSLER,27830,Grand Caravan,Multipurpose Passenger Vehicle (MPV)
+477,CHRYSLER,1937,Grand Voyager,Multipurpose Passenger Vehicle (MPV)
+477,CHRYSLER,14373,Imperial,Passenger Car
+477,CHRYSLER,5876,Intrepid,Passenger Car
+477,CHRYSLER,14411,Laser,Passenger Car
+477,CHRYSLER,14344,LeBaron,Passenger Car
+477,CHRYSLER,6475,LHS,Passenger Car
+477,CHRYSLER,6485,Neon,Passenger Car
+477,CHRYSLER,6470,New Yorker,Passenger Car
+477,CHRYSLER,14412,NEWPORT,Passenger Car
+477,CHRYSLER,3628,Pacifica,Multipurpose Passenger Vehicle (MPV)
+477,CHRYSLER,6813,Prowler,Passenger Car
+477,CHRYSLER,3595,PT Cruiser,Multipurpose Passenger Vehicle (MPV)
+477,CHRYSLER,3595,PT Cruiser,Passenger Car
+477,CHRYSLER,14400,SALON,Passenger Car
+477,CHRYSLER,1877,Sebring,Passenger Car
+477,CHRYSLER,6488,Shadow,Passenger Car
+477,CHRYSLER,6480,Stratus,Passenger Car
+477,CHRYSLER,14338,TC,Passenger Car
+477,CHRYSLER,1936,Town and Country,Multipurpose Passenger Vehicle (MPV)
+477,CHRYSLER,1936,Town and Country,Truck
+477,CHRYSLER,6483,Viper,Passenger Car
+477,CHRYSLER,6476,Vision,Passenger Car
+477,CHRYSLER,15131,Voyager,Multipurpose Passenger Vehicle (MPV)
+6880,CLASSIC ROADSTERS,18389,Cobra,Passenger Car
+6880,CLASSIC ROADSTERS,18380,Duchess,Passenger Car
+6880,CLASSIC ROADSTERS,18381,Duke,Passenger Car
+6880,CLASSIC ROADSTERS,18382,Marlene,Passenger Car
+6880,CLASSIC ROADSTERS,18388,MX,Passenger Car
+6880,CLASSIC ROADSTERS,18386,Saxon,Passenger Car
+6880,CLASSIC ROADSTERS,18387,Sebring,Passenger Car
+9572,CLASSIC SPORTS CARS,23881,MIGI,Passenger Car
+9572,CLASSIC SPORTS CARS,23882,OTHER,Passenger Car
+9572,CLASSIC SPORTS CARS,23880,XC-53,Passenger Car
+9401,CLENET,23663,Chrysler Base,Passenger Car
+9401,CLENET,26983,Ford Base,Passenger Car
+9401,CLENET,26984,General Motors Base,Passenger Car
+13024,CLENET COACHWORKS,34311,Asher Series,Passenger Car
+489,COACHWORKS,2025,Bus,Multipurpose Passenger Vehicle (MPV)
+489,COACHWORKS,2027,Incomplete,Multipurpose Passenger Vehicle (MPV)
+489,COACHWORKS,2026,MPV,Multipurpose Passenger Vehicle (MPV)
+7099,COBRA CARS,18929,Cobra Daytona,Passenger Car
+7099,COBRA CARS,18928,Others,Passenger Car
+1777,CODA,5211,CODA,Passenger Car
+5777,COLLINS,26148,Cab-Chassis,Truck
+5777,COLLINS,15133,Custom Pumper,Truck
+10249,CONSULIER,16249,Vango,Multipurpose Passenger Vehicle (MPV)
+5557,CONSULIER GTP,14356,GTP,Passenger Car
+1869,CONTEMPORARY CLASSIC CARS (CCC),5365,Ravenhawk,Passenger Car
+5042,COSTIN SPORTS CAR,26991,Racing Car,Passenger Car
+5042,COSTIN SPORTS CAR,12402,Sports car,Passenger Car
+4454,CRANE CARRIER COMPANY (CCC),26311,AG,Truck
+4454,CRANE CARRIER COMPANY (CCC),26312,C3100,Truck
+4454,CRANE CARRIER COMPANY (CCC),26314,C3300,Truck
+4454,CRANE CARRIER COMPANY (CCC),26315,C6000,Truck
+4454,CRANE CARRIER COMPANY (CCC),26307,COE2,Truck
+4454,CRANE CARRIER COMPANY (CCC),26308,COE3,Truck
+4454,CRANE CARRIER COMPANY (CCC),29589,COE4,Truck
+4454,CRANE CARRIER COMPANY (CCC),26309,DR,Truck
+4454,CRANE CARRIER COMPANY (CCC),26313,KF3200C,Truck
+4454,CRANE CARRIER COMPANY (CCC),26305,LDT2,Truck
+4454,CRANE CARRIER COMPANY (CCC),26306,LDT2CC,Truck
+4454,CRANE CARRIER COMPANY (CCC),26303,LET2,Truck
+4454,CRANE CARRIER COMPANY (CCC),26304,LET2CC,Truck
+4454,CRANE CARRIER COMPANY (CCC),28057,LETOE,Truck
+4454,CRANE CARRIER COMPANY (CCC),28056,LNT,Truck
+4454,CRANE CARRIER COMPANY (CCC),28055,OEM,Truck
+4454,CRANE CARRIER COMPANY (CCC),26310,WS,Truck
+629,CREATIVE COACHWORKS,3714,Creative Coachworks,Passenger Car
+9364,CREATIVE COACHWORKS INC.,23623,Baron Automobile Line,Passenger Car
+8660,CROSS LANDER OF NORTH AMERICA INC.,22711,Cross Lander of North America Inc.,Truck
+4017,CROWN ENERGY TECHNOLOGIES,20521,PTP (Pump Truck),Truck
+4017,CROWN ENERGY TECHNOLOGIES,20523,RTT (Transport 5 Ton),Truck
+4017,CROWN ENERGY TECHNOLOGIES,20524,Special,Truck
+4017,CROWN ENERGY TECHNOLOGIES,20522,WTD (Workover Rig Carrier,Truck
+10647,CRUISE,28980,Cruise AV,Passenger Car
+9458,CX AUTOMOTIVE,23721,CX Automotive,Passenger Car
+10256,CZINGER,27053,21C,Passenger Car
+1077,DAEWOO,26519,G2X,Passenger Car
+1077,DAEWOO,23793,Laganza V-car,Passenger Car
+1077,DAEWOO,14902,LANOS,Passenger Car
+1077,DAEWOO,14904,LEGANZA,Passenger Car
+1077,DAEWOO,23794,Leganza V-200 & variants/derivatives,Passenger Car
+1077,DAEWOO,14903,NUBIRA,Passenger Car
+847,DAIHATSU,12954,Charade,Passenger Car
+847,DAIHATSU,12955,Rocky,Multipurpose Passenger Vehicle (MPV)
+10285,DAIMLER,27193,DS,Truck
+10285,DAIMLER,27192,DT,Truck
+5657,DATSUN,14563,210,Passenger Car
+5657,DATSUN,14567,280ZX,Passenger Car
+5657,DATSUN,14564,310,Passenger Car
+5657,DATSUN,14565,510,Passenger Car
+6018,DAYTONA COACH BUILDERS,15786,Daytona Midgie-2,Passenger Car
+13022,DELOREAN,34304,DMC-12,Passenger Car
+9698,DENNIS,24767,Elite,Truck
+9698,DENNIS,24769,Elite NAS1,Truck
+12982,DENNIS EAGLE,34085,Elite,Truck
+12982,DENNIS EAGLE,34086,Proview,Truck
+12049,DESERT POWER WAGON,31343,2DPW,Multipurpose Passenger Vehicle (MPV)
+12049,DESERT POWER WAGON,31343,2DPW,Truck
+12049,DESERT POWER WAGON,31344,4DPW,Multipurpose Passenger Vehicle (MPV)
+12049,DESERT POWER WAGON,31344,4DPW,Truck
+12049,DESERT POWER WAGON,37975,4DPW-LB,Truck
+12049,DESERT POWER WAGON,31346,Mega Cab,Multipurpose Passenger Vehicle (MPV)
+12049,DESERT POWER WAGON,31346,Mega Cab,Truck
+12049,DESERT POWER WAGON,31345,WC53,Multipurpose Passenger Vehicle (MPV)
+4919,DESOTO MOTORS,11999,D3,Truck
+4919,DESOTO MOTORS,12001,D3T,Truck
+4919,DESOTO MOTORS,12000,D4,Truck
+4919,DESOTO MOTORS,12002,D4T,Truck
+2026,DIAMOND HEAVY VEHICLE SOLUTIONS,5762,2300 Series,Truck
+2026,DIAMOND HEAVY VEHICLE SOLUTIONS,26996,5300 Series,Truck
+2026,DIAMOND HEAVY VEHICLE SOLUTIONS,26997,9300 Series,Truck
+7459,DIAMOND REO,19868,C11642DB,Truck
+7459,DIAMOND REO,19859,C11664DB,Truck
+7459,DIAMOND REO,19860,C11664DBT,Truck
+7459,DIAMOND REO,19862,C11664DF,Truck
+7459,DIAMOND REO,19861,C11664DFT,Truck
+7459,DIAMOND REO,19863,C11666DB,Truck
+7459,DIAMOND REO,19867,C12042DB,Truck
+7459,DIAMOND REO,19864,C12064DB,Truck
+7459,DIAMOND REO,19865,C12064DBT,Truck
+7459,DIAMOND REO,19866,C12066DB,Truck
+476,DODGE,14766,400,Passenger Car
+476,DODGE,14416,600,Passenger Car
+476,DODGE,14415,ARIES,Passenger Car
+476,DODGE,1892,Avenger,Passenger Car
+476,DODGE,1896,Caliber,Passenger Car
+476,DODGE,14831,Caravan,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,14831,Caravan,Truck
+476,DODGE,1942,Caravan/Grand Caravan,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,1942,Caravan/Grand Caravan,Truck
+476,DODGE,1893,Challenger,Passenger Car
+476,DODGE,1895,Charger,Passenger Car
+476,DODGE,6250,Colt,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,6250,Colt,Passenger Car
+476,DODGE,14419,Conquest,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,14419,Conquest,Passenger Car
+476,DODGE,14868,D-Series,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,14868,D-Series,Truck
+476,DODGE,15056,D50,Truck
+476,DODGE,1941,Dakota,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,1941,Dakota,Truck
+476,DODGE,2054,Dart,Passenger Car
+476,DODGE,14376,Daytona,Passenger Car
+476,DODGE,14417,DIPLOMAT,Passenger Car
+476,DODGE,3508,Durango,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,3508,Durango,Truck
+476,DODGE,14375,Dynasty,Passenger Car
+476,DODGE,14832,Grand Caravan,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,14832,Grand Caravan,Truck
+476,DODGE,30576,Hornet,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,5878,Intrepid,Passenger Car
+476,DODGE,1939,Journey,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,1939,Journey,Truck
+476,DODGE,14418,LANCER,Passenger Car
+476,DODGE,3680,Magnum,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,14969,Mini Ram,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,14969,Mini Ram,Truck
+476,DODGE,14767,Mirada,Passenger Car
+476,DODGE,14389,Monaco,Passenger Car
+476,DODGE,5880,Neon,Passenger Car
+476,DODGE,1940,Nitro,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,1940,Nitro,Truck
+476,DODGE,14402,OMNI,Passenger Car
+476,DODGE,14939,Raider,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,14939,Raider,Truck
+476,DODGE,1938,Ram,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,1938,Ram,Passenger Car
+476,DODGE,1938,Ram,Truck
+476,DODGE,14864,RAM 50,Truck
+476,DODGE,1958,Ram Chassis Cab,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,1958,Ram Chassis Cab,Truck
+476,DODGE,10962,Ram Van,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,10962,Ram Van,Truck
+476,DODGE,10963,Ram Wagon,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,10963,Ram Wagon,Truck
+476,DODGE,6356,Ramcharger,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,6356,Ramcharger,Truck
+476,DODGE,15083,Rampage,Truck
+476,DODGE,15124,RD200 / RD250,Truck
+476,DODGE,15003,Royal Mini Ram Van,Truck
+476,DODGE,14363,Shadow,Passenger Car
+476,DODGE,14414,Shelby Charger,Passenger Car
+476,DODGE,14351,Spirit,Passenger Car
+476,DODGE,3121,Sprinter,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,3121,Sprinter,Truck
+476,DODGE,14772,ST.REGIS,Passenger Car
+476,DODGE,6254,Stealth,Passenger Car
+476,DODGE,5879,Stratus,Passenger Car
+476,DODGE,1897,Viper,Passenger Car
+476,DODGE,14869,W-Series,Multipurpose Passenger Vehicle (MPV)
+476,DODGE,14869,W-Series,Truck
+10623,DONGFENG,27963,Front drive motor,Passenger Car
+10623,DONGFENG,27962,Rear drive motor,Passenger Car
+10623,DONGFENG,27961,Sport,Passenger Car
+511,E-ONE,2152,Incomplete,Truck
+511,E-ONE,2151,Truck,Truck
+2408,EAGLE,14384,2000 GTX,Passenger Car
+2408,EAGLE,17415,MEDALLION,Passenger Car
+2408,EAGLE,14390,PREMIER,Passenger Car
+2408,EAGLE,6268,Summit,Passenger Car
+2408,EAGLE,6269,Talon,Passenger Car
+2408,EAGLE,6494,Vision,Passenger Car
+2408,EAGLE,14391,VISTA,Passenger Car
+12074,ECOCAR,31417,X,Passenger Car
+12074,ECOCAR,31483,X2,Passenger Car
+9700,"EFFICIENT DRIVETRAINS, INC.",24781,PD6000 EV Heavy-Duty,Truck
+9700,"EFFICIENT DRIVETRAINS, INC.",24779,PD6000 EV Medium-Duty,Truck
+9700,"EFFICIENT DRIVETRAINS, INC.",24782,PD6000 PHEV Heavy-Duty,Truck
+9700,"EFFICIENT DRIVETRAINS, INC.",24780,PD6000 PHEV Medium-Duty,Truck
+9448,ELECTRIC CAR COMPANY,23710,MI-6,Passenger Car
+1393,ELECTRIC MOBILE CARS,4745,Electric Mobile Cars,Passenger Car
+1037,ELECTRIC VEHICLES INTERNATIONAL,12283,FCCC MT45,Truck
+1037,ELECTRIC VEHICLES INTERNATIONAL,12284,FCCC MT55,Truck
+1037,ELECTRIC VEHICLES INTERNATIONAL,12285,Ford F350,Truck
+1037,ELECTRIC VEHICLES INTERNATIONAL,12286,Ford F450,Truck
+1037,ELECTRIC VEHICLES INTERNATIONAL,12282,Freightliner M2,Truck
+7684,ELGIN SWEEPER CO,20681,Elgin Sweeper Co,Truck
+4675,ELITE MOTOR SALES,29649,Elite,Truck
+12980,ELKINGTON,34083,Original,Passenger Car
+11403,ELMS,29528,Urban Delivery,Truck
+5015,EMA,12281,Limo,Passenger Car
+4634,ENGINE CONNECTION,9838,1932 Ford Highboy replica,Passenger Car
+4634,ENGINE CONNECTION,9840,1934 Ford 5-Window Coupe replica,Passenger Car
+4634,ENGINE CONNECTION,9839,1934 Ford Roadster,Passenger Car
+4634,ENGINE CONNECTION,9835,Cobra 427 replica,Passenger Car
+4634,ENGINE CONNECTION,9836,Daytona Coupe replica,Passenger Car
+4634,ENGINE CONNECTION,9837,GT40 replica,Passenger Car
+11811,ENVIROTECH DRIVE SYSTEMS INCORPORATED (EVT),25010,Logistic,Truck
+11811,ENVIROTECH DRIVE SYSTEMS INCORPORATED (EVT),25009,Urban,Truck
+1292,EQUUS AUTOMOTIVE,4623,Equus Passenger Car,Passenger Car
+986,EV INNOVATIONS,4216,2 Door Inizio Sports Car,Passenger Car
+986,EV INNOVATIONS,4209,2 Door Wave,Passenger Car
+986,EV INNOVATIONS,4217,2 Door Wave Truck,Passenger Car
+986,EV INNOVATIONS,4215,4 Door Wave,Passenger Car
+986,EV INNOVATIONS,4218,4 Door Wave Truck,Passenger Car
+986,EV INNOVATIONS,4221,Chopper,Passenger Car
+986,EV INNOVATIONS,4220,Custom Vehicle,Passenger Car
+986,EV INNOVATIONS,4222,Liv Wise,Passenger Car
+986,EV INNOVATIONS,4219,Motorcycle Wave,Passenger Car
+12152,EV PORTABLE,31572,EV PORTABLE,Truck
+7477,EXCALIBUR AUTOMOBILE CORPORATION,23946,Limousine,Passenger Car
+7477,EXCALIBUR AUTOMOBILE CORPORATION,23908,Phaeton,Passenger Car
+7477,EXCALIBUR AUTOMOBILE CORPORATION,23909,Roadster,Passenger Car
+7477,EXCALIBUR AUTOMOBILE CORPORATION,23907,Sedan,Passenger Car
+5545,EXECUCOACH INC,14314,Execucoach,Multipurpose Passenger Vehicle (MPV)
+972,FALCON,4180,F-7,Passenger Car
+13391,FALCON MOTORS,35460,Model 1,Passenger Car
+13391,FALCON MOTORS,35461,Model 3,Passenger Car
+13391,FALCON MOTORS,35462,Model 6,Passenger Car
+13391,FALCON MOTORS,35463,Model 9,Passenger Car
+992,FAW JIAXING HAPPY MESSENGER,4214,Faw Jianxing Happy Messenger,Passenger Car
+6022,FEDERAL MOTORS INC,15791,Federal Motors Inc,Truck
+603,FERRARI,34095,12Cilindri,Passenger Car
+603,FERRARI,31868,296,Passenger Car
+603,FERRARI,38032,296 Speciale,Passenger Car
+603,FERRARI,38033,296 Speciale A,Passenger Car
+603,FERRARI,14049,3.2 Mondial,Passenger Car
+603,FERRARI,14056,308 Convertible,Passenger Car
+603,FERRARI,14600,308GTB,Passenger Car
+603,FERRARI,14052,308GTB Quattrovalvole,Passenger Car
+603,FERRARI,14598,308GTBi,Passenger Car
+603,FERRARI,14601,308GTS,Passenger Car
+603,FERRARI,14053,308GTS Quattrovalvole,Passenger Car
+603,FERRARI,14599,308GTSi,Passenger Car
+603,FERRARI,14050,328,Passenger Car
+603,FERRARI,14047,328 GTB,Passenger Car
+603,FERRARI,14048,328 GTS,Passenger Car
+603,FERRARI,14026,348 Spider,Passenger Car
+603,FERRARI,14016,348 tb,Passenger Car
+603,FERRARI,14017,348 ts,Passenger Car
+603,FERRARI,14024,355 Berlinetta,Passenger Car
+603,FERRARI,14025,355 GTS,Passenger Car
+603,FERRARI,14028,355 Spider,Passenger Car
+603,FERRARI,9940,360,Passenger Car
+603,FERRARI,3606,430,Passenger Car
+603,FERRARI,14027,456,Passenger Car
+603,FERRARI,9942,456M,Passenger Car
+603,FERRARI,13855,458,Passenger Car
+603,FERRARI,13852,458 Italia,Passenger Car
+603,FERRARI,26486,488,Passenger Car
+603,FERRARI,14020,512 TR,Passenger Car
+603,FERRARI,31833,550 Barchetta,Passenger Car
+603,FERRARI,9957,550 Maranello,Passenger Car
+603,FERRARI,9941,575M Maranello,Passenger Car
+603,FERRARI,3603,599,Passenger Car
+603,FERRARI,3605,599 GTB Fiorano,Passenger Car
+603,FERRARI,3601,612 Scaglietti,Passenger Car
+603,FERRARI,27823,812,Passenger Car
+603,FERRARI,38031,849 Testarossa,Passenger Car
+603,FERRARI,38116,Amalfi,Passenger Car
+603,FERRARI,13856,California,Passenger Car
+603,FERRARI,13849,California T,Passenger Car
+603,FERRARI,31617,Challenge Stradale,Passenger Car
+603,FERRARI,31866,Daytona SP3,Passenger Car
+603,FERRARI,9944,Enzo,Passenger Car
+603,FERRARI,13843,F12 Berlinetta,Passenger Car
+603,FERRARI,14113,F12 Special Series,Passenger Car
+603,FERRARI,25180,F12 tdf (Tour de France),Passenger Car
+603,FERRARI,9954,F355,Passenger Car
+603,FERRARI,14039,F40,Passenger Car
+603,FERRARI,3607,F430,Passenger Car
+603,FERRARI,31836,F50,Passenger Car
+603,FERRARI,14114,F60 America,Passenger Car
+603,FERRARI,27825,F8,Passenger Car
+603,FERRARI,38030,F80,Passenger Car
+603,FERRARI,13850,FF,Passenger Car
+603,FERRARI,25181,GTC4Lusso,Passenger Car
+603,FERRARI,13851,La Ferrari,Passenger Car
+603,FERRARI,38115,Luce,Passenger Car
+603,FERRARI,14055,Mondial 8,Passenger Car
+603,FERRARI,14031,Mondial T,Passenger Car
+603,FERRARI,31865,Monza SP1/SP2,Passenger Car
+603,FERRARI,26488,Portofino,Passenger Car
+603,FERRARI,31829,Portofino M,Passenger Car
+603,FERRARI,31864,Purosangue,Multipurpose Passenger Vehicle (MPV)
+603,FERRARI,27827,Roma,Passenger Car
+603,FERRARI,31831,SF90,Passenger Car
+603,FERRARI,14038,Testarossa,Passenger Car
+9762,FF,24981,91,Multipurpose Passenger Vehicle (MPV)
+492,FIAT,11448,124 Spider,Passenger Car
+492,FIAT,2055,500,Passenger Car
+492,FIAT,33815,500e,Passenger Car
+492,FIAT,2037,500L,Multipurpose Passenger Vehicle (MPV)
+492,FIAT,10396,500X,Multipurpose Passenger Vehicle (MPV)
+492,FIAT,14605,Brava,Passenger Car
+492,FIAT,25128,Ducato,Multipurpose Passenger Vehicle (MPV)
+492,FIAT,25128,Ducato,Truck
+492,FIAT,3490,Freemont,Multipurpose Passenger Vehicle (MPV)
+492,FIAT,3490,Freemont,Truck
+492,FIAT,14603,Spider 2000,Passenger Car
+492,FIAT,14606,Strada,Passenger Car
+492,FIAT,14604,X 1/9,Passenger Car
+11856,FISKER,4277,Karma,Passenger Car
+11856,FISKER,30788,Nina,Passenger Car
+11856,FISKER,30613,Ocean,Multipurpose Passenger Vehicle (MPV)
+460,FORD,14930,'34,Passenger Car
+460,FORD,9227,A8513,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9227,A8513,Truck
+460,FORD,9229,A9513,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9229,A9513,Truck
+460,FORD,9231,A9522,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9231,A9522,Truck
+460,FORD,6857,Aerostar,Multipurpose Passenger Vehicle (MPV)
+460,FORD,6857,Aerostar,Truck
+460,FORD,6703,Aspire,Passenger Car
+460,FORD,9228,AT8513,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9228,AT8513,Truck
+460,FORD,9230,AT9513,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9230,AT9513,Truck
+460,FORD,9232,AT9522,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9232,AT9522,Truck
+460,FORD,5346,B-750,Truck
+460,FORD,13977,B600,Multipurpose Passenger Vehicle (MPV)
+460,FORD,13977,B600,Truck
+460,FORD,15205,B6000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,13978,B700,Multipurpose Passenger Vehicle (MPV)
+460,FORD,13978,B700,Truck
+460,FORD,15194,B7000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15194,B7000,Truck
+460,FORD,9268,B800,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9268,B800,Truck
+460,FORD,6825,Bronco,Multipurpose Passenger Vehicle (MPV)
+460,FORD,6825,Bronco,Truck
+460,FORD,14150,Bronco II,Multipurpose Passenger Vehicle (MPV)
+460,FORD,14150,Bronco II,Truck
+460,FORD,27411,Bronco Sport,Multipurpose Passenger Vehicle (MPV)
+460,FORD,3462,C-Max,Passenger Car
+460,FORD,15206,C600,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15206,C600,Truck
+460,FORD,15208,C700,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15208,C700,Truck
+460,FORD,15195,C7000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15195,C7000,Truck
+460,FORD,14154,C800,Multipurpose Passenger Vehicle (MPV)
+460,FORD,14154,C800,Truck
+460,FORD,14155,C8000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,14155,C8000,Truck
+460,FORD,15160,CF6000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15160,CF6000,Truck
+460,FORD,9312,CF7000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9312,CF7000,Truck
+460,FORD,9307,CF8000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9307,CF8000,Truck
+460,FORD,9308,CFT8000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9308,CFT8000,Truck
+460,FORD,14148,CL9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,14148,CL9000,Truck
+460,FORD,14149,CLT9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,14149,CLT9000,Truck
+460,FORD,6731,Contour,Passenger Car
+460,FORD,15204,Courier,Truck
+460,FORD,1778,Crown Victoria,Passenger Car
+460,FORD,15291,CT800,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15291,CT800,Truck
+460,FORD,14153,CT8000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,14153,CT8000,Truck
+460,FORD,15273,E-100,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15273,E-100,Truck
+460,FORD,1796,E-150,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1796,E-150,Truck
+460,FORD,1817,E-250,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1817,E-250,Truck
+460,FORD,1818,E-350,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1818,E-350,Truck
+460,FORD,1819,E-450,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1819,E-450,Truck
+460,FORD,5342,E-550,Multipurpose Passenger Vehicle (MPV)
+460,FORD,5342,E-550,Truck
+460,FORD,17774,Ecosport,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1797,Edge,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1798,Escape,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1798,Escape,Truck
+460,FORD,5181,Escort,Passenger Car
+460,FORD,2370,Excursion,Multipurpose Passenger Vehicle (MPV)
+460,FORD,2370,Excursion,Truck
+460,FORD,1799,Expedition,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1799,Expedition,Truck
+460,FORD,25742,Expedition EL,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1820,Expedition MAX,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1800,Explorer,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1800,Explorer,Truck
+460,FORD,5868,Explorer Sport,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1804,Explorer Sport Trac,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1804,Explorer Sport Trac,Truck
+460,FORD,15280,F-100,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15280,F-100,Truck
+460,FORD,1801,F-150,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1801,F-150,Truck
+460,FORD,7331,F-150 Heritage,Truck
+460,FORD,1805,F-250,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1805,F-250,Truck
+460,FORD,1806,F-350,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1806,F-350,Truck
+460,FORD,1807,F-450,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1807,F-450,Truck
+460,FORD,1808,F-550,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1808,F-550,Truck
+460,FORD,13981,F-590,Multipurpose Passenger Vehicle (MPV)
+460,FORD,13981,F-590,Truck
+460,FORD,13979,F-600,Multipurpose Passenger Vehicle (MPV)
+460,FORD,13979,F-600,Truck
+460,FORD,1809,F-650,Truck
+460,FORD,9272,F-700,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9272,F-700,Truck
+460,FORD,1810,F-750,Truck
+460,FORD,5361,F-800,Multipurpose Passenger Vehicle (MPV)
+460,FORD,5361,F-800,Truck
+460,FORD,9270,F-Super Duty,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9270,F-Super Duty,Truck
+460,FORD,15209,F6000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15209,F6000,Truck
+460,FORD,15197,F7000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15197,F7000,Truck
+460,FORD,15198,F8000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15198,F8000,Truck
+460,FORD,14614,Fairmont,Passenger Car
+460,FORD,10378,Festiva,Passenger Car
+460,FORD,3267,Fiesta,Passenger Car
+460,FORD,2347,Five Hundred,Passenger Car
+460,FORD,1802,Flex,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1779,Focus,Passenger Car
+460,FORD,2384,Freestar,Multipurpose Passenger Vehicle (MPV)
+460,FORD,2384,Freestar,Truck
+460,FORD,2379,Freestyle,Multipurpose Passenger Vehicle (MPV)
+460,FORD,2379,Freestyle,Truck
+460,FORD,14152,FT800,Multipurpose Passenger Vehicle (MPV)
+460,FORD,14152,FT800,Truck
+460,FORD,15203,FT8000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15203,FT8000,Truck
+460,FORD,9284,FT900,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9284,FT900,Truck
+460,FORD,1780,Fusion,Passenger Car
+460,FORD,14618,Granada,Passenger Car
+460,FORD,2346,GT,Passenger Car
+460,FORD,31551,GT MKII,Passenger Car
+460,FORD,15251,L800,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15251,L800,Truck
+460,FORD,9285,L8000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9285,L8000,Truck
+460,FORD,9213,L8501,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9213,L8501,Truck
+460,FORD,9217,L8511,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9217,L8511,Truck
+460,FORD,9221,L8513,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9221,L8513,Truck
+460,FORD,9286,L9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9286,L9000,Truck
+460,FORD,9215,L9501,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9215,L9501,Truck
+460,FORD,9219,L9511,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9219,L9511,Truck
+460,FORD,9223,L9513,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9223,L9513,Truck
+460,FORD,9225,L9522,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9225,L9522,Truck
+460,FORD,9299,LA8000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9299,LA8000,Truck
+460,FORD,9300,LA9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9300,LA9000,Truck
+460,FORD,14196,Laser,Passenger Car
+460,FORD,9287,LL9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9287,LL9000,Truck
+460,FORD,9288,LLA9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9288,LLA9000,Truck
+460,FORD,9289,LLS9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9289,LLS9000,Truck
+460,FORD,15223,LN600,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15223,LN600,Truck
+460,FORD,15225,LN700,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15225,LN700,Truck
+460,FORD,9302,LN7000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9302,LN7000,Truck
+460,FORD,15254,LN800,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15254,LN800,Truck
+460,FORD,9303,LN8000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9303,LN8000,Truck
+460,FORD,9304,LN9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9304,LN9000,Truck
+460,FORD,15255,LNT800,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15255,LNT800,Truck
+460,FORD,9305,LNT8000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9305,LNT8000,Truck
+460,FORD,9306,LNT9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9306,LNT9000,Truck
+460,FORD,9290,LS8000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9290,LS8000,Truck
+460,FORD,9291,LS9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9291,LS9000,Truck
+460,FORD,15252,LT800,Multipurpose Passenger Vehicle (MPV)
+460,FORD,15252,LT800,Truck
+460,FORD,9292,LT8000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9292,LT8000,Truck
+460,FORD,9214,LT8501,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9214,LT8501,Truck
+460,FORD,9218,LT8511,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9218,LT8511,Truck
+460,FORD,9222,LT8513,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9222,LT8513,Truck
+460,FORD,9293,LT9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9293,LT9000,Truck
+460,FORD,9216,LT9501,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9216,LT9501,Truck
+460,FORD,9220,LT9511,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9220,LT9511,Truck
+460,FORD,9224,LT9513,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9224,LT9513,Truck
+460,FORD,9226,LT9522,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9226,LT9522,Truck
+460,FORD,9301,LTA9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9301,LTA9000,Truck
+460,FORD,14199,LTD,Passenger Car
+460,FORD,9296,LTL9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9296,LTL9000,Truck
+460,FORD,9297,LTLA9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9297,LTLA9000,Truck
+460,FORD,9298,LTLS9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9298,LTLS9000,Truck
+460,FORD,9294,LTS8000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9294,LTS8000,Truck
+460,FORD,9295,LTS9000,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9295,LTS9000,Truck
+460,FORD,28967,Maverick,Truck
+460,FORD,2737,Motorhome Chassis,Multipurpose Passenger Vehicle (MPV)
+460,FORD,2737,Motorhome Chassis,Truck
+460,FORD,1781,Mustang,Passenger Car
+460,FORD,35300,Mustang GTD,Passenger Car
+460,FORD,27440,Mustang Mach-E,Multipurpose Passenger Vehicle (MPV)
+460,FORD,13983,P600,Multipurpose Passenger Vehicle (MPV)
+460,FORD,13983,P600,Truck
+460,FORD,9282,P700,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9282,P700,Truck
+460,FORD,9283,P800,Multipurpose Passenger Vehicle (MPV)
+460,FORD,9283,P800,Truck
+460,FORD,6730,Probe,Passenger Car
+460,FORD,1803,Ranger,Multipurpose Passenger Vehicle (MPV)
+460,FORD,1803,Ranger,Truck
+460,FORD,13980,Recreational Vehicle,Multipurpose Passenger Vehicle (MPV)
+460,FORD,13980,Recreational Vehicle,Truck
+460,FORD,1782,Taurus,Passenger Car
+460,FORD,3160,Taurus X,Multipurpose Passenger Vehicle (MPV)
+460,FORD,3160,Taurus X,Truck
+460,FORD,13958,Tempo,Passenger Car
+460,FORD,2345,Thunderbird,Passenger Car
+460,FORD,3608,Transit,Multipurpose Passenger Vehicle (MPV)
+460,FORD,3608,Transit,Truck
+460,FORD,1811,Transit Connect,Truck
+460,FORD,5264,Windstar,Multipurpose Passenger Vehicle (MPV)
+460,FORD,5264,Windstar,Truck
+460,FORD,5182,ZX2,Passenger Car
+1142,FORMULA 1 STREET COM,4448,F1S,Passenger Car
+1142,FORMULA 1 STREET COM,27111,FXS,Passenger Car
+1151,FORTUNESPORT VES,4461,Rk.S,Passenger Car
+1151,FORTUNESPORT VES,4460,Rt.C,Passenger Car
+1151,FORTUNESPORT VES,4462,Rt.S,Passenger Car
+1151,FORTUNESPORT VES,4463,Rt.V,Passenger Car
+1151,FORTUNESPORT VES,4464,Rt.X,Passenger Car
+450,FREIGHTLINER,2505,108SD,Truck
+450,FREIGHTLINER,2504,114SD,Truck
+450,FREIGHTLINER,2479,Argosy,Truck
+450,FREIGHTLINER,15784,C.O.E.,Truck
+450,FREIGHTLINER,2480,C112,Truck
+450,FREIGHTLINER,2481,C120,Truck
+450,FREIGHTLINER,2501,Cascadia,Truck
+450,FREIGHTLINER,17999,CC Conventional,Truck
+450,FREIGHTLINER,2500,Classic,Truck
+450,FREIGHTLINER,2482,Columbia,Truck
+450,FREIGHTLINER,2497,Condor,Truck
+450,FREIGHTLINER,15785,Conventional,Truck
+450,FREIGHTLINER,2498,Coronado,Truck
+450,FREIGHTLINER,2483,CST112,Truck
+450,FREIGHTLINER,2742,CST120,Truck
+450,FREIGHTLINER,31366,eCascadia,Truck
+450,FREIGHTLINER,26320,"Electric 106"" Day cab",Truck
+450,FREIGHTLINER,26321,"Electric 126"" Day cab",Truck
+450,FREIGHTLINER,31365,eM2 106,Truck
+450,FREIGHTLINER,33100,eSprinter,Multipurpose Passenger Vehicle (MPV)
+450,FREIGHTLINER,33100,eSprinter,Truck
+450,FREIGHTLINER,18003,FC60,Truck
+450,FREIGHTLINER,2493,FC70,Truck
+450,FREIGHTLINER,2494,FC80,Truck
+450,FREIGHTLINER,2492,FL106,Truck
+450,FREIGHTLINER,2487,FL112,Truck
+450,FREIGHTLINER,2488,FL50,Truck
+450,FREIGHTLINER,2489,FL60,Truck
+450,FREIGHTLINER,2490,FL70,Truck
+450,FREIGHTLINER,2491,FL80,Truck
+450,FREIGHTLINER,2470,FLB,Truck
+450,FREIGHTLINER,2484,FLD112,Truck
+450,FREIGHTLINER,2485,FLD120,Truck
+450,FREIGHTLINER,2486,FLD132,Truck
+450,FREIGHTLINER,2768,FLS112 Legacy,Truck
+450,FREIGHTLINER,9589,Freightliner,Truck
+450,FREIGHTLINER,9805,High COE,Truck
+450,FREIGHTLINER,9806,Long Conv.,Truck
+450,FREIGHTLINER,9811,Low COE,Truck
+450,FREIGHTLINER,2499,M2,Truck
+450,FREIGHTLINER,18004,MB 50,Truck
+450,FREIGHTLINER,9808,MB60,Truck
+450,FREIGHTLINER,9809,MB70,Truck
+450,FREIGHTLINER,9810,MB80,Truck
+450,FREIGHTLINER,2502,MD109,Truck
+450,FREIGHTLINER,9807,Med. Conv.,Truck
+450,FREIGHTLINER,26325,NGE (956) Platform Truck COE,Truck
+450,FREIGHTLINER,31367,RA Cascadia,Truck
+450,FREIGHTLINER,2495,RIV,Truck
+450,FREIGHTLINER,13816,SD122,Truck
+450,FREIGHTLINER,2496,Sport Chassis,Truck
+450,FREIGHTLINER,1704,Sprinter,Multipurpose Passenger Vehicle (MPV)
+450,FREIGHTLINER,1704,Sprinter,Truck
+450,FREIGHTLINER,5760,Unimog,Multipurpose Passenger Vehicle (MPV)
+450,FREIGHTLINER,5760,Unimog,Truck
+450,FREIGHTLINER,9804,USF-1E,Truck
+450,FREIGHTLINER,10462,XCS Chassis,Truck
+8144,FRONTLINE,21752,Aerial,Truck
+8144,FRONTLINE,21753,Airport,Truck
+8144,FRONTLINE,21754,Ambulance,Truck
+8144,FRONTLINE,21755,Concrete,Truck
+8144,FRONTLINE,21763,Defense - Heavy,Truck
+8144,FRONTLINE,21761,Defense - Light,Truck
+8144,FRONTLINE,21762,Defense - Medium,Truck
+8144,FRONTLINE,21757,H-Series,Truck
+8144,FRONTLINE,21750,Pumper,Truck
+8144,FRONTLINE,21760,Recovery,Truck
+8144,FRONTLINE,21756,Refuse,Truck
+8144,FRONTLINE,21751,Rescue,Truck
+8144,FRONTLINE,21758,Tractor,Truck
+8144,FRONTLINE,21759,Truck,Truck
+10928,FWD,28610,Aerial,Truck
+10928,FWD,28614,Chassis Only,Truck
+10928,FWD,28602,Construction,Truck
+10928,FWD,28604,Crane Carrier,Truck
+10928,FWD,31893,Glider,Truck
+10928,FWD,28600,Highway Maintenance,Truck
+10928,FWD,31890,Ladder,Truck
+10928,FWD,28608,Pumper,Truck
+10928,FWD,28616,Refuse,Truck
+10928,FWD,28612,Truck Tractor,Truck
+10928,FWD,28606,Utility,Truck
+7525,GENERAL PURPOSE VEHICLES,20399,Ambulance(Medical Transport),Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20401,Command & Communication,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20402,Disaster Assessment,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20416,General Purpose Vehicles,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20405,Generator Vehicle,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20417,Hazmat,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20403,High Mobility Evacuation Bus Vehicle,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20404,High Mobility Fire/Rescue,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20406,Homeland Security,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20407,Logistics,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20408,Medical Treatment,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20400,NBC Response,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20410,Patrol & Security,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20411,Reconnaissance,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20412,Search & Rescue,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20413,Special Response Vehicle,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20414,Tanker Vehicle (Water or Fuel),Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20409,Transport Vehicle,Multipurpose Passenger Vehicle (MPV)
+7525,GENERAL PURPOSE VEHICLES,20415,Utility,Multipurpose Passenger Vehicle (MPV)
+5083,GENESIS,23521,G70,Passenger Car
+5083,GENESIS,12579,G80,Passenger Car
+5083,GENESIS,12580,G90,Passenger Car
+5083,GENESIS,29588,GV60,Multipurpose Passenger Vehicle (MPV)
+5083,GENESIS,37966,GV60 Magma,Multipurpose Passenger Vehicle (MPV)
+5083,GENESIS,28463,GV70,Multipurpose Passenger Vehicle (MPV)
+5083,GENESIS,27424,GV80,Multipurpose Passenger Vehicle (MPV)
+5083,GENESIS,39290,GV90,Multipurpose Passenger Vehicle (MPV)
+1146,GEO,13905,Metro,Passenger Car
+1146,GEO,14168,Prizm,Passenger Car
+1146,GEO,22098,Spectrum,Passenger Car
+1146,GEO,21535,Sprint,Passenger Car
+1146,GEO,14167,Storm,Passenger Car
+1146,GEO,14483,Tracker,Multipurpose Passenger Vehicle (MPV)
+10393,GLICKENHAUS,27978,004,Passenger Car
+10393,GLICKENHAUS,31777,007,Passenger Car
+10393,GLICKENHAUS,27427,2-Door Boot,Multipurpose Passenger Vehicle (MPV)
+10393,GLICKENHAUS,27428,2-Door Boot Baja Edition,Multipurpose Passenger Vehicle (MPV)
+10393,GLICKENHAUS,27426,4-Door Boot,Multipurpose Passenger Vehicle (MPV)
+10393,GLICKENHAUS,27425,4-Door Boot Baja Edition,Multipurpose Passenger Vehicle (MPV)
+10331,GLOBAL ENVIRONMENTAL PRODUCTS INC,27343,Global,Truck
+10331,GLOBAL ENVIRONMENTAL PRODUCTS INC,27315,Global HSD,Truck
+10331,GLOBAL ENVIRONMENTAL PRODUCTS INC,27313,Global M3,Truck
+10331,GLOBAL ENVIRONMENTAL PRODUCTS INC,27314,Global M4,Truck
+10331,GLOBAL ENVIRONMENTAL PRODUCTS INC,27318,Global M4 NYC,Truck
+10331,GLOBAL ENVIRONMENTAL PRODUCTS INC,27317,Global R3,Truck
+10331,GLOBAL ENVIRONMENTAL PRODUCTS INC,27316,Global R4,Truck
+5349,GLOBAL FABRICATORS,26541,Doubles Mast carrier,Truck
+5349,GLOBAL FABRICATORS,26540,Singles Mast carrier,Truck
+472,GMC,1855,Acadia,Multipurpose Passenger Vehicle (MPV)
+472,GMC,1855,Acadia,Truck
+472,GMC,14571,Aluminum Tilt,Truck
+472,GMC,14602,Bus Chassis,Truck
+472,GMC,11490,C/K Pickup,Multipurpose Passenger Vehicle (MPV)
+472,GMC,11490,C/K Pickup,Truck
+472,GMC,14019,C5,Truck
+472,GMC,14021,C6,Truck
+472,GMC,14022,C7,Truck
+472,GMC,14626,Caballero,Truck
+472,GMC,4093,Canyon,Multipurpose Passenger Vehicle (MPV)
+472,GMC,4093,Canyon,Truck
+472,GMC,32043,Cruise Origin AV,Multipurpose Passenger Vehicle (MPV)
+472,GMC,9044,Electric Vehicle,Passenger Car
+472,GMC,4507,Envoy,Multipurpose Passenger Vehicle (MPV)
+472,GMC,14555,Forward Control,Truck
+472,GMC,14533,Geo Tracker,Truck
+472,GMC,10985,GMT-400,Multipurpose Passenger Vehicle (MPV)
+472,GMC,10985,GMT-400,Truck
+472,GMC,14596,Heavy Conventional,Truck
+472,GMC,14500,Hi-Cube,Multipurpose Passenger Vehicle (MPV)
+472,GMC,14500,Hi-Cube,Truck
+472,GMC,32046,Hummer EV Pickup,Truck
+472,GMC,29077,Hummer EV SUV,Multipurpose Passenger Vehicle (MPV)
+472,GMC,14536,Jimmy,Multipurpose Passenger Vehicle (MPV)
+472,GMC,14536,Jimmy,Truck
+472,GMC,11503,Jimmy Utility,Multipurpose Passenger Vehicle (MPV)
+472,GMC,11503,Jimmy Utility,Truck
+472,GMC,14497,Magna Van,Truck
+472,GMC,14470,Motorhome Chassis,Multipurpose Passenger Vehicle (MPV)
+472,GMC,14470,Motorhome Chassis,Truck
+472,GMC,14469,P Truck Forward,Multipurpose Passenger Vehicle (MPV)
+472,GMC,14538,R Conventional,Multipurpose Passenger Vehicle (MPV)
+472,GMC,14538,R Conventional,Truck
+472,GMC,14481,Rally,Multipurpose Passenger Vehicle (MPV)
+472,GMC,14554,S15 Pickup,Truck
+472,GMC,14476,S15 Utility,Multipurpose Passenger Vehicle (MPV)
+472,GMC,14476,S15 Utility,Truck
+472,GMC,14535,S6,Truck
+472,GMC,8879,Safari,Multipurpose Passenger Vehicle (MPV)
+472,GMC,8879,Safari,Truck
+472,GMC,1856,Savana,Multipurpose Passenger Vehicle (MPV)
+472,GMC,1856,Savana,Truck
+472,GMC,1857,Sierra,Multipurpose Passenger Vehicle (MPV)
+472,GMC,1857,Sierra,Truck
+472,GMC,24909,Sierra HD,Truck
+472,GMC,24910,Sierra Limited,Truck
+472,GMC,11073,Sonoma,Multipurpose Passenger Vehicle (MPV)
+472,GMC,11073,Sonoma,Truck
+472,GMC,11488,Suburban,Multipurpose Passenger Vehicle (MPV)
+472,GMC,11488,Suburban,Truck
+472,GMC,1858,Terrain,Multipurpose Passenger Vehicle (MPV)
+472,GMC,1858,Terrain,Truck
+472,GMC,14539,V Conventional,Multipurpose Passenger Vehicle (MPV)
+472,GMC,14539,V Conventional,Truck
+472,GMC,14499,Value Van,Truck
+472,GMC,14479,Vandura,Truck
+472,GMC,1859,Yukon,Multipurpose Passenger Vehicle (MPV)
+472,GMC,1859,Yukon,Truck
+472,GMC,4579,Yukon XL,Multipurpose Passenger Vehicle (MPV)
+472,GMC,4579,Yukon XL,Truck
+14027,GREEN MACHINES,37635,GM955,Truck
+1513,GREENKRAFT,4907,GREENKRAFT,Truck
+4948,GREENPOWER,34038,EV Star Cargo,Truck
+4948,GREENPOWER,34039,EV Star Cargo Plus,Truck
+4948,GREENPOWER,34041,EV Star Conventional Truck,Truck
+4948,GREENPOWER,34040,EV Star Utility Plus,Truck
+4948,GREENPOWER,27405,Incomplete Vehicle,Truck
+14176,GRIDHORSEEV,38345,GH3,Truck
+14176,GRIDHORSEEV,38346,GH4,Truck
+14176,GRIDHORSEEV,38347,GH5,Truck
+14176,GRIDHORSEEV,38348,GH6,Truck
+14176,GRIDHORSEEV,38349,GH7,Truck
+14176,GRIDHORSEEV,38350,GH8,Truck
+5801,GRUMMAN,18949,Aerial,Truck
+5801,GRUMMAN,18950,Pumper,Truck
+5801,GRUMMAN,18953,Snorkel,Truck
+5801,GRUMMAN,18951,Tanker,Truck
+6264,GRUPPE B,17378,Gruppe B,Passenger Car
+6663,"GULLWING INTERNATIONAL MOTORS, LTD.",18047,GULLWING 300SL(MERCEDES REPLICA),Passenger Car
+6663,"GULLWING INTERNATIONAL MOTORS, LTD.",18048,ROADSTER 300SL(MERCEDES REPLICA),Passenger Car
+13887,HEDLEY STUDIOS,37279,Bentley Blower Jnr,Passenger Car
+6986,HERITAGE,18578,500K,Passenger Car
+6986,HERITAGE,4493,Camaro,Passenger Car
+6986,HERITAGE,4500,Chevelle,Passenger Car
+6986,HERITAGE,4492,Mustang,Passenger Car
+514,HINO,9640,Coach-Type Rear Engine Bus,Truck
+514,HINO,13870,Conventional /Conventional Low Profile Truck,Truck
+514,HINO,2168,Conventional Type Truck,Truck
+514,HINO,9639,Forward Control Type Truck,Truck
+514,HINO,27153,HS,Truck
+514,HINO,2169,Incomplete Vehicle,Truck
+514,HINO,36668,L6,Truck
+514,HINO,36670,L6/L7,Truck
+514,HINO,37349,L6e,Truck
+514,HINO,36669,L7,Truck
+514,HINO,36671,L7/L8/XL6 /XL7/XL8,Truck
+514,HINO,37350,L7e,Truck
+514,HINO,29030,Tractor,Truck
+514,HINO,2175,XJC700,Truck
+514,HINO,2174,XJC710  / XFC710,Truck
+514,HINO,2176,XJC720 / XFC720,Truck
+514,HINO,2848,XJC730/XFC730,Truck
+514,HINO,2177,XJC740 / XFC740,Truck
+514,HINO,36672,XL7/XL8,Truck
+514,HINO,36673,XL8,Truck
+5714,HMC,19846,HD120,Truck
+5714,HMC,15766,HD67MX,Truck
+5714,HMC,14934,HLD150,Truck
+5714,HMC,14935,HMD230,Truck
+5714,HMC,14936,HMD260,Truck
+5714,HMC,15767,LD15A,Truck
+5714,HMC,15768,MD23A,Truck
+5714,HMC,15769,MD23M,Truck
+5714,HMC,15771,MD26A,Truck
+5714,HMC,15770,MD26M,Truck
+470,HOLDEN,25067,Acadia,Multipurpose Passenger Vehicle (MPV)
+470,HOLDEN,15801,Equinox,Multipurpose Passenger Vehicle (MPV)
+470,HOLDEN,1839,Volt,Passenger Car
+474,HONDA,1861,Accord,Multipurpose Passenger Vehicle (MPV)
+474,HONDA,1861,Accord,Passenger Car
+474,HONDA,27165,Accord Crosstour,Multipurpose Passenger Vehicle (MPV)
+474,HONDA,1863,Civic,Passenger Car
+474,HONDA,29417,Civic Si,Passenger Car
+474,HONDA,31535,Civic Type R,Passenger Car
+474,HONDA,14249,Clarity,Passenger Car
+474,HONDA,1865,CR-V,Multipurpose Passenger Vehicle (MPV)
+474,HONDA,2128,CR-Z,Passenger Car
+474,HONDA,9173,Crosstour,Multipurpose Passenger Vehicle (MPV)
+474,HONDA,9577,del Sol,Passenger Car
+474,HONDA,1868,Element,Multipurpose Passenger Vehicle (MPV)
+474,HONDA,11517,EV Plus,Passenger Car
+474,HONDA,1875,FCX Clarity,Passenger Car
+474,HONDA,2127,Fit,Passenger Car
+474,HONDA,9212,HR-V,Multipurpose Passenger Vehicle (MPV)
+474,HONDA,1870,Insight,Passenger Car
+474,HONDA,1869,Odyssey,Multipurpose Passenger Vehicle (MPV)
+474,HONDA,1869,Odyssey,Passenger Car
+474,HONDA,1869,Odyssey,Truck
+474,HONDA,5959,Passport,Multipurpose Passenger Vehicle (MPV)
+474,HONDA,1864,Pilot,Multipurpose Passenger Vehicle (MPV)
+474,HONDA,5107,Prelude,Passenger Car
+474,HONDA,33174,Prologue,Multipurpose Passenger Vehicle (MPV)
+474,HONDA,1866,Ridgeline,Truck
+474,HONDA,3153,S2000,Passenger Car
+14286,HORIZON MOTOR,38902,HM3 BEVBX,Truck
+14286,HORIZON MOTOR,38903,HM3 BEVDD,Truck
+14286,HORIZON MOTOR,38904,HM3 BEVRD,Truck
+14286,HORIZON MOTOR,38905,HM3 BEVRF,Truck
+14286,HORIZON MOTOR,38906,HM4 BEVBX,Truck
+14286,HORIZON MOTOR,38907,HM4 BEVRF,Truck
+14286,HORIZON MOTOR,38908,HM5 BEVBX,Truck
+14286,HORIZON MOTOR,38909,HM5 BEVRF,Truck
+14286,HORIZON MOTOR,38910,HM5 BEVSW,Truck
+14286,HORIZON MOTOR,38911,HM5 BEVTR,Truck
+14286,HORIZON MOTOR,38912,HM5 BEVWT,Truck
+14286,HORIZON MOTOR,38913,HM6 BEVBX,Truck
+14286,HORIZON MOTOR,38914,HM6 BEVGT,Truck
+14286,HORIZON MOTOR,38915,HM6 BEVOB,Truck
+14286,HORIZON MOTOR,38916,HM6 BEVOT,Truck
+14286,HORIZON MOTOR,38917,HM6 BEVRF,Truck
+14286,HORIZON MOTOR,38918,HM6 BEVTR,Truck
+14286,HORIZON MOTOR,38919,HM6 BEVWT,Truck
+14286,HORIZON MOTOR,38920,HM7 BEVBX,Truck
+14286,HORIZON MOTOR,38921,HM7 BEVGT,Truck
+14286,HORIZON MOTOR,38922,HM7 BEVOG,Truck
+14286,HORIZON MOTOR,38923,HM7 BEVRF,Truck
+14286,HORIZON MOTOR,38924,HM7 BEVTR,Truck
+14286,HORIZON MOTOR,38925,HM8 BEVCM,Truck
+14286,HORIZON MOTOR,38926,HM8 BEVDT,Truck
+14286,HORIZON MOTOR,38927,HM8 BEVG3,Truck
+14286,HORIZON MOTOR,38928,HM8 BEVG4,Truck
+14286,HORIZON MOTOR,38929,HM8 BEVGT,Truck
+14286,HORIZON MOTOR,38931,HM8 BEVS3,Truck
+14286,HORIZON MOTOR,38932,HM8 BEVS4,Truck
+14286,HORIZON MOTOR,38934,HM8 BEVSM,Truck
+14286,HORIZON MOTOR,38930,HM8 BEVTR,Truck
+951,HUMMER,14474,H1,Multipurpose Passenger Vehicle (MPV)
+951,HUMMER,4598,H2,Multipurpose Passenger Vehicle (MPV)
+951,HUMMER,4598,H2,Truck
+951,HUMMER,4599,H3,Multipurpose Passenger Vehicle (MPV)
+951,HUMMER,4599,H3,Truck
+951,HUMMER,25774,H3T,Truck
+13065,HUMMINGBIRDEV,34627,HB3A-24,Truck
+13065,HUMMINGBIRDEV,34626,HUM8S,Truck
+13065,HUMMINGBIRDEV,34625,HUMEV20,Truck
+9760,HUMVEE,26551,C-Series Carry All,Multipurpose Passenger Vehicle (MPV)
+9760,HUMVEE,26552,C-Series Station Wagon,Multipurpose Passenger Vehicle (MPV)
+9760,HUMVEE,24979,Humvee C,Truck
+8380,"HUNTER AUTOMOTIVE GROUP, INC",22257,Hunter,Multipurpose Passenger Vehicle (MPV)
+6408,"HUNTER DESIGN GROUP, LLC",17661,"HUNTER DESIGN GROUP, LLC",Passenger Car
+498,HYUNDAI,2773,Accent,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,2773,Accent,Passenger Car
+498,HYUNDAI,2771,Azera,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,2771,Azera,Passenger Car
+498,HYUNDAI,2735,Elantra,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,2735,Elantra,Passenger Car
+498,HYUNDAI,11447,Elantra GT,Passenger Car
+498,HYUNDAI,29258,Elantra N,Passenger Car
+498,HYUNDAI,5871,Elantra Touring,Passenger Car
+498,HYUNDAI,2736,Entourage,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,2056,Equus,Passenger Car
+498,HYUNDAI,9242,Excel,Passenger Car
+498,HYUNDAI,2774,Genesis,Passenger Car
+498,HYUNDAI,2458,Genesis Coupe,Passenger Car
+498,HYUNDAI,21961,Ioniq,Passenger Car
+498,HYUNDAI,28983,Ioniq 5,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,33664,Ioniq 5 N,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,31360,Ioniq 6,Passenger Car
+498,HYUNDAI,36896,Ioniq 6 N,Passenger Car
+498,HYUNDAI,35749,Ioniq 9,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,22249,Kona,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,32348,Kona N,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,25183,Nexo,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,25847,Palisade,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,14192,Pony,Passenger Car
+498,HYUNDAI,28816,Santa Cruz,Truck
+498,HYUNDAI,2057,Santa Fe,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,2057,Santa Fe,Passenger Car
+498,HYUNDAI,16694,Santa Fe Sport,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,24770,Santa Fe XL,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,9252,Scoupe,Passenger Car
+498,HYUNDAI,2459,Sonata,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,2459,Sonata,Passenger Car
+498,HYUNDAI,14193,Stellar,Passenger Car
+498,HYUNDAI,5847,Tiburon,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,5847,Tiburon,Passenger Car
+498,HYUNDAI,2058,Tucson,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,2058,Tucson,Passenger Car
+498,HYUNDAI,2298,Veloster,Passenger Car
+498,HYUNDAI,28077,Veloster N,Passenger Car
+498,HYUNDAI,26441,Venue,Passenger Car
+498,HYUNDAI,2772,Veracruz,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,2772,Veracruz,Passenger Car
+498,HYUNDAI,30756,Xcient,Truck
+498,HYUNDAI,9319,XG300,Passenger Car
+498,HYUNDAI,5872,XG350,Multipurpose Passenger Vehicle (MPV)
+498,HYUNDAI,5872,XG350,Passenger Car
+524,IC BUS,3059,MR015,Truck
+524,IC BUS,2260,PB105,Truck
+524,IC BUS,2261,PB205,Truck
+524,IC BUS,3056,PB215,Truck
+524,IC BUS,2262,PB305,Truck
+524,IC BUS,2250,PB405,Truck
+524,IC BUS,2269,PB905,Truck
+524,IC BUS,2259,PC015,Truck
+524,IC BUS,2265,PC025,Truck
+524,IC BUS,2257,PC035,Truck
+524,IC BUS,2255,PC045,Truck
+524,IC BUS,2256,PC055,Truck
+524,IC BUS,2267,PC065,Truck
+524,IC BUS,2268,PC075,Truck
+524,IC BUS,2248,PC105,Truck
+524,IC BUS,2249,PC205,Truck
+524,IC BUS,3057,PC215,Truck
+524,IC BUS,2263,PC305,Truck
+524,IC BUS,2251,PC405,Truck
+524,IC BUS,2252,PC505,Truck
+524,IC BUS,2253,PC605,Truck
+524,IC BUS,3058,PC615,Truck
+524,IC BUS,2266,PC625,Truck
+524,IC BUS,2254,PC705,Truck
+524,IC BUS,2270,PC805,Truck
+524,IC BUS,2258,RE300,Truck
+524,IC BUS,3060,XH015,Truck
+524,IC BUS,3062,XR015,Truck
+524,IC BUS,3061,XR025,Truck
+11512,IEV,29741,Model 5,Truck
+11512,IEV,29742,Model 6,Truck
+12068,IEV CORPORATION / IEV,31378,Model 5,Truck
+12068,IEV CORPORATION / IEV,31379,Model 6,Truck
+8219,INDIANA PHOENIX INC,21898,Mixer,Truck
+12360,INEOS,32257,Grenadier,Multipurpose Passenger Vehicle (MPV)
+12360,INEOS,32257,Grenadier,Truck
+480,INFINITI,2338,EX35,Passenger Car
+480,INFINITI,2324,FX35,Multipurpose Passenger Vehicle (MPV)
+480,INFINITI,2373,FX37,Multipurpose Passenger Vehicle (MPV)
+480,INFINITI,2325,FX45,Multipurpose Passenger Vehicle (MPV)
+480,INFINITI,2343,FX50,Multipurpose Passenger Vehicle (MPV)
+480,INFINITI,5573,G20,Passenger Car
+480,INFINITI,2358,G25,Passenger Car
+480,INFINITI,2305,G35,Passenger Car
+480,INFINITI,2337,G37,Passenger Car
+480,INFINITI,8702,I30,Passenger Car
+480,INFINITI,5813,I35,Passenger Car
+480,INFINITI,5572,J30,Passenger Car
+480,INFINITI,2374,JX35,Multipurpose Passenger Vehicle (MPV)
+480,INFINITI,11510,M30,Passenger Car
+480,INFINITI,2306,M35,Passenger Car
+480,INFINITI,2368,M35h,Passenger Car
+480,INFINITI,2357,M37,Passenger Car
+480,INFINITI,2307,M45,Passenger Car
+480,INFINITI,2356,M56,Passenger Car
+480,INFINITI,1900,Q40,Passenger Car
+480,INFINITI,2304,Q45,Passenger Car
+480,INFINITI,1901,Q50,Passenger Car
+480,INFINITI,1902,Q60,Passenger Car
+480,INFINITI,1903,Q70,Passenger Car
+480,INFINITI,2038,Q70L,Passenger Car
+480,INFINITI,13820,QX30,Passenger Car
+480,INFINITI,8717,QX4,Multipurpose Passenger Vehicle (MPV)
+480,INFINITI,1899,QX50,Multipurpose Passenger Vehicle (MPV)
+480,INFINITI,1899,QX50,Passenger Car
+480,INFINITI,28424,QX55,Multipurpose Passenger Vehicle (MPV)
+480,INFINITI,2326,QX56,Multipurpose Passenger Vehicle (MPV)
+480,INFINITI,1910,QX60,Multipurpose Passenger Vehicle (MPV)
+480,INFINITI,37657,QX65,Multipurpose Passenger Vehicle (MPV)
+480,INFINITI,1908,QX70,Multipurpose Passenger Vehicle (MPV)
+480,INFINITI,1909,QX80,Multipurpose Passenger Vehicle (MPV)
+526,INTERNATIONAL,9561,1452-SC,Truck
+526,INTERNATIONAL,9524,1552-SC,Truck
+526,INTERNATIONAL,9522,1652-SC,Truck
+526,INTERNATIONAL,9523,1652-UPS,Truck
+526,INTERNATIONAL,16525,1654LP,Truck
+526,INTERNATIONAL,16413,1854RHD,Truck
+526,INTERNATIONAL,9503,2554,Truck
+526,INTERNATIONAL,9505,2574,Truck
+526,INTERNATIONAL,9509,2654,Truck
+526,INTERNATIONAL,9510,2674,Truck
+526,INTERNATIONAL,9549,3600 Vista,Truck
+526,INTERNATIONAL,9548,3700,Truck
+526,INTERNATIONAL,9512,3800,Truck
+526,INTERNATIONAL,16101,3900FC,Truck
+526,INTERNATIONAL,9562,400,Truck
+526,INTERNATIONAL,29193,4200,Truck
+526,INTERNATIONAL,16453,4270,Truck
+526,INTERNATIONAL,9529,4300,Truck
+526,INTERNATIONAL,16454,4370,Truck
+526,INTERNATIONAL,29124,4400,Truck
+526,INTERNATIONAL,9515,4500/4700 LPX,Truck
+526,INTERNATIONAL,9551,4600,Truck
+526,INTERNATIONAL,9526,4700,Truck
+526,INTERNATIONAL,9516,4700 Low Profile,Truck
+526,INTERNATIONAL,9519,4800,Truck
+526,INTERNATIONAL,9517,4900,Truck
+526,INTERNATIONAL,9563,500,Truck
+526,INTERNATIONAL,9545,5000,Truck
+526,INTERNATIONAL,16214,5050,Truck
+526,INTERNATIONAL,9541,5070,Truck
+526,INTERNATIONAL,29081,5500i,Truck
+526,INTERNATIONAL,9496,5600i,Truck
+526,INTERNATIONAL,17211,5900i,Truck
+526,INTERNATIONAL,9564,600,Truck
+526,INTERNATIONAL,9565,700,Truck
+526,INTERNATIONAL,9552,7100,Truck
+526,INTERNATIONAL,24555,7300,Truck
+526,INTERNATIONAL,24554,7400,Truck
+526,INTERNATIONAL,24558,7500,Truck
+526,INTERNATIONAL,24557,7600,Truck
+526,INTERNATIONAL,29182,7700,Truck
+526,INTERNATIONAL,9520,8100,Truck
+526,INTERNATIONAL,9553,8200,Truck
+526,INTERNATIONAL,9557,8300,Truck
+526,INTERNATIONAL,29082,8500,Truck
+526,INTERNATIONAL,24559,8600,Truck
+526,INTERNATIONAL,9566,900,Truck
+526,INTERNATIONAL,9537,9100,Truck
+526,INTERNATIONAL,9497,9100i,Truck
+526,INTERNATIONAL,9527,9200,Truck
+526,INTERNATIONAL,9498,9200i,Truck
+526,INTERNATIONAL,9535,9300,Truck
+526,INTERNATIONAL,16213,9370,Truck
+526,INTERNATIONAL,9528,9400,Truck
+526,INTERNATIONAL,9499,9400i,Truck
+526,INTERNATIONAL,9530,9600,Truck
+526,INTERNATIONAL,9533,9700,Truck
+526,INTERNATIONAL,9534,9800,Truck
+526,INTERNATIONAL,9538,9900,Truck
+526,INTERNATIONAL,9501,9900i,Truck
+526,INTERNATIONAL,9500,9900ix,Truck
+526,INTERNATIONAL,12298,9920i,Truck
+526,INTERNATIONAL,12299,9940i,Truck
+526,INTERNATIONAL,9474,9M003,Truck
+526,INTERNATIONAL,2645,9M005,Truck
+526,INTERNATIONAL,2646,9M006,Truck
+526,INTERNATIONAL,2647,9M007,Truck
+526,INTERNATIONAL,2710,9M008,Truck
+526,INTERNATIONAL,16398,CO-1610B,Truck
+526,INTERNATIONAL,16405,CO-1650B,Truck
+526,INTERNATIONAL,16399,CO-1710B,Truck
+526,INTERNATIONAL,16400,CO-1750B,Truck
+526,INTERNATIONAL,16401,CO-1810B,Truck
+526,INTERNATIONAL,16402,CO-1850B,Truck
+526,INTERNATIONAL,16403,CO-1950B,Truck
+526,INTERNATIONAL,9539,CO-5870-OH,Truck
+526,INTERNATIONAL,9531,CO-9670,Truck
+526,INTERNATIONAL,16404,COF-1950B,Truck
+526,INTERNATIONAL,16204,COF-5870,Truck
+526,INTERNATIONAL,9540,COF-5870-OH,Truck
+526,INTERNATIONAL,16904,COF-9600,Truck
+526,INTERNATIONAL,9532,COF-9670,Truck
+526,INTERNATIONAL,16809,COF-9700,Truck
+526,INTERNATIONAL,20957,CV515,Truck
+526,INTERNATIONAL,2707,DA597,Truck
+526,INTERNATIONAL,2703,DF557,Truck
+526,INTERNATIONAL,2700,DF567,Truck
+526,INTERNATIONAL,2666,DF577,Truck
+526,INTERNATIONAL,2704,DF597,Truck
+526,INTERNATIONAL,2667,DF677,Truck
+526,INTERNATIONAL,2709,DF697,Truck
+526,INTERNATIONAL,2701,DR557,Truck
+526,INTERNATIONAL,2698,DR567,Truck
+526,INTERNATIONAL,2663,DW577,Truck
+526,INTERNATIONAL,2665,DW597,Truck
+526,INTERNATIONAL,2664,DW697,Truck
+526,INTERNATIONAL,2702,DX557,Truck
+526,INTERNATIONAL,2699,DX567,Truck
+526,INTERNATIONAL,2705,DZ567,Truck
+526,INTERNATIONAL,2668,DZ577,Truck
+526,INTERNATIONAL,2706,DZ597,Truck
+526,INTERNATIONAL,2715,DZ677,Truck
+526,INTERNATIONAL,2708,DZ697,Truck
+526,INTERNATIONAL,25412,F-2375,Truck
+526,INTERNATIONAL,9504,F-2554,Truck
+526,INTERNATIONAL,9506,F-2574,Truck
+526,INTERNATIONAL,9507,F-2654,Truck
+526,INTERNATIONAL,9511,F-2674,Truck
+526,INTERNATIONAL,16455,F-4270,Truck
+526,INTERNATIONAL,16456,F-4370,Truck
+526,INTERNATIONAL,9518,F-4900,Truck
+526,INTERNATIONAL,9544,F-5050,Truck
+526,INTERNATIONAL,9542,F-5070,Truck
+526,INTERNATIONAL,9502,F-7100,Truck
+526,INTERNATIONAL,9521,F-8100,Truck
+526,INTERNATIONAL,9554,F-8200,Truck
+526,INTERNATIONAL,9558,F-8300,Truck
+526,INTERNATIONAL,9536,F-9300,Truck
+526,INTERNATIONAL,16203,F-9370,Truck
+526,INTERNATIONAL,9476,FF517,Truck
+526,INTERNATIONAL,9477,FF527,Truck
+526,INTERNATIONAL,9479,FF617,Truck
+526,INTERNATIONAL,9480,FF627,Truck
+526,INTERNATIONAL,16324,FH185,Truck
+526,INTERNATIONAL,9478,FZ527,Truck
+526,INTERNATIONAL,9482,FZ617,Truck
+526,INTERNATIONAL,9481,FZ627,Truck
+526,INTERNATIONAL,9555,G-8200,Truck
+526,INTERNATIONAL,9556,G-8300,Truck
+526,INTERNATIONAL,2636,GA107,Truck
+526,INTERNATIONAL,9550,Genesis,Truck
+526,INTERNATIONAL,2637,GF107,Truck
+526,INTERNATIONAL,16325,GR015,Truck
+526,INTERNATIONAL,2674,GR025,Truck
+526,INTERNATIONAL,2675,GR035,Truck
+526,INTERNATIONAL,2638,GW107,Truck
+526,INTERNATIONAL,2639,GZ107,Truck
+526,INTERNATIONAL,20853,HV507,Truck
+526,INTERNATIONAL,31226,HV509,Truck
+526,INTERNATIONAL,39287,HV50B,Truck
+526,INTERNATIONAL,20854,HV513,Truck
+526,INTERNATIONAL,31228,HV515,Truck
+526,INTERNATIONAL,20860,HV607,Truck
+526,INTERNATIONAL,31227,HV609,Truck
+526,INTERNATIONAL,28827,HV60G,Truck
+526,INTERNATIONAL,39286,HV60G+,Truck
+526,INTERNATIONAL,20855,HV613,Truck
+526,INTERNATIONAL,31229,HV615,Truck
+526,INTERNATIONAL,20847,HX515,Truck
+526,INTERNATIONAL,11457,HX51F,Truck
+526,INTERNATIONAL,20849,HX520,Truck
+526,INTERNATIONAL,11458,HX52F,Truck
+526,INTERNATIONAL,34288,HX52X,Truck
+526,INTERNATIONAL,11459,HX52Z,Truck
+526,INTERNATIONAL,20850,HX615,Truck
+526,INTERNATIONAL,11460,HX61F,Truck
+526,INTERNATIONAL,11462,HX61Z,Truck
+526,INTERNATIONAL,20851,HX620,Truck
+526,INTERNATIONAL,11461,HX62F,Truck
+526,INTERNATIONAL,34289,HX62X,Truck
+526,INTERNATIONAL,11463,HX62Z,Truck
+526,INTERNATIONAL,2607,KL045,Truck
+526,INTERNATIONAL,2610,KL055,Truck
+526,INTERNATIONAL,2672,L3307,Truck
+526,INTERNATIONAL,2515,L3337,Truck
+526,INTERNATIONAL,2671,L3377,Truck
+526,INTERNATIONAL,2660,L3407,Truck
+526,INTERNATIONAL,2661,L3417,Truck
+526,INTERNATIONAL,2662,L3427,Truck
+526,INTERNATIONAL,2669,L3437,Truck
+526,INTERNATIONAL,2670,L3447,Truck
+526,INTERNATIONAL,2543,L9217,Truck
+526,INTERNATIONAL,2544,L9227,Truck
+526,INTERNATIONAL,2546,L9327,Truck
+526,INTERNATIONAL,2547,L9357,Truck
+526,INTERNATIONAL,2567,L9377,Truck
+526,INTERNATIONAL,2548,L9427,Truck
+526,INTERNATIONAL,2549,LA617,Truck
+526,INTERNATIONAL,2550,LA627,Truck
+526,INTERNATIONAL,2553,LA637,Truck
+526,INTERNATIONAL,2557,LA647,Truck
+526,INTERNATIONAL,2558,LA657,Truck
+526,INTERNATIONAL,2559,LA667,Truck
+526,INTERNATIONAL,2712,LA677,Truck
+526,INTERNATIONAL,2563,LA687,Truck
+526,INTERNATIONAL,2566,LA697,Truck
+526,INTERNATIONAL,9484,LA707,Truck
+526,INTERNATIONAL,9485,LA717,Truck
+526,INTERNATIONAL,2556,LF517,Truck
+526,INTERNATIONAL,2551,LF617,Truck
+526,INTERNATIONAL,2552,LF627,Truck
+526,INTERNATIONAL,2554,LF637,Truck
+526,INTERNATIONAL,2560,LF647,Truck
+526,INTERNATIONAL,2561,LF657,Truck
+526,INTERNATIONAL,2562,LF667,Truck
+526,INTERNATIONAL,2713,LF677,Truck
+526,INTERNATIONAL,2564,LF687,Truck
+526,INTERNATIONAL,2565,LF697,Truck
+526,INTERNATIONAL,9483,LF707,Truck
+526,INTERNATIONAL,9486,LF717,Truck
+526,INTERNATIONAL,20960,LS532,Truck
+526,INTERNATIONAL,9489,LT517,Truck
+526,INTERNATIONAL,32258,LT616,Truck
+526,INTERNATIONAL,29519,LT61E,Truck
+526,INTERNATIONAL,20852,LT625,Truck
+526,INTERNATIONAL,11466,LT62A,Truck
+526,INTERNATIONAL,11467,LT62F,Truck
+526,INTERNATIONAL,11470,LT62T,Truck
+526,INTERNATIONAL,9488,LT707,Truck
+526,INTERNATIONAL,9490,LT717,Truck
+526,INTERNATIONAL,9559,M-1400,Truck
+526,INTERNATIONAL,9560,M-1600,Truck
+526,INTERNATIONAL,2651,MA015,Truck
+526,INTERNATIONAL,2649,MA025,Truck
+526,INTERNATIONAL,2648,MA035,Truck
+526,INTERNATIONAL,2655,MA045,Truck
+526,INTERNATIONAL,2714,MA055,Truck
+526,INTERNATIONAL,2624,MA065,Truck
+526,INTERNATIONAL,17209,MD107,Truck
+526,INTERNATIONAL,2654,MF035,Truck
+526,INTERNATIONAL,2650,MH025,Truck
+526,INTERNATIONAL,2652,MH035,Truck
+526,INTERNATIONAL,2656,MH045,Truck
+526,INTERNATIONAL,2657,MH065,Truck
+526,INTERNATIONAL,2658,MR065,Truck
+526,INTERNATIONAL,2659,MT035,Truck
+526,INTERNATIONAL,20856,MV607,Truck
+526,INTERNATIONAL,29518,MV60C,Truck
+526,INTERNATIONAL,28826,MV60E,Truck
+526,INTERNATIONAL,39285,MV60H,Truck
+526,INTERNATIONAL,2643,NF2AA,Truck
+526,INTERNATIONAL,9487,NF2AD,Truck
+526,INTERNATIONAL,9473,NFIAC,Truck
+526,INTERNATIONAL,2644,NW2AA,Truck
+526,INTERNATIONAL,2579,RA017,Truck
+526,INTERNATIONAL,2581,RA027,Truck
+526,INTERNATIONAL,9514,RE3000,Truck
+526,INTERNATIONAL,2580,RF017,Truck
+526,INTERNATIONAL,2582,RF027,Truck
+526,INTERNATIONAL,21201,RH107,Truck
+526,INTERNATIONAL,20848,RH613,Truck
+526,INTERNATIONAL,37224,RH61A,Truck
+526,INTERNATIONAL,30281,RH61E,Truck
+526,INTERNATIONAL,11464,RH61F,Truck
+526,INTERNATIONAL,11469,RH61T,Truck
+526,INTERNATIONAL,2577,SA025,Truck
+526,INTERNATIONAL,2576,SA035,Truck
+526,INTERNATIONAL,2681,SA515,Truck
+526,INTERNATIONAL,2684,SA525,Truck
+526,INTERNATIONAL,2690,SA537,Truck
+526,INTERNATIONAL,2697,SA547,Truck
+526,INTERNATIONAL,2680,SA557,Truck
+526,INTERNATIONAL,2569,SA567,Truck
+526,INTERNATIONAL,2711,SA615,Truck
+526,INTERNATIONAL,2683,SA625,Truck
+526,INTERNATIONAL,2689,SA637,Truck
+526,INTERNATIONAL,2677,SA647,Truck
+526,INTERNATIONAL,2568,SA667,Truck
+526,INTERNATIONAL,2578,SF035,Truck
+526,INTERNATIONAL,2687,SF525,Truck
+526,INTERNATIONAL,2693,SF537,Truck
+526,INTERNATIONAL,20958,SF539,Truck
+526,INTERNATIONAL,2695,SF547,Truck
+526,INTERNATIONAL,2676,SF557,Truck
+526,INTERNATIONAL,2570,SF567,Truck
+526,INTERNATIONAL,2686,SF625,Truck
+526,INTERNATIONAL,2692,SF637,Truck
+526,INTERNATIONAL,2696,SF647,Truck
+526,INTERNATIONAL,2679,SF657,Truck
+526,INTERNATIONAL,2571,SF667,Truck
+526,INTERNATIONAL,2682,SR515,Truck
+526,INTERNATIONAL,2685,SR525,Truck
+526,INTERNATIONAL,2691,SR537,Truck
+526,INTERNATIONAL,2574,SR667,Truck
+526,INTERNATIONAL,2688,SX525,Truck
+526,INTERNATIONAL,2694,SX537,Truck
+526,INTERNATIONAL,2673,SX567,Truck
+526,INTERNATIONAL,2575,SX667,Truck
+526,INTERNATIONAL,2573,SZ507,Truck
+526,INTERNATIONAL,2572,SZ607,Truck
+526,INTERNATIONAL,2623,TA005,Truck
+526,INTERNATIONAL,2640,TR005,Truck
+526,INTERNATIONAL,26555,XR025,Truck
+5472,INZURO,14210,Ensei,Multipurpose Passenger Vehicle (MPV)
+5472,INZURO,14211,Maruchi,Multipurpose Passenger Vehicle (MPV)
+9739,IRON GURU CUSTOMS,24947,Custom MPV,Multipurpose Passenger Vehicle (MPV)
+542,ISUZU,14576,Amigo,Multipurpose Passenger Vehicle (MPV)
+542,ISUZU,14576,Amigo,Truck
+542,ISUZU,4601,Ascender,Multipurpose Passenger Vehicle (MPV)
+542,ISUZU,6009,Axiom,Multipurpose Passenger Vehicle (MPV)
+542,ISUZU,14291,F6,Truck
+542,ISUZU,14292,F7,Truck
+542,ISUZU,14132,FRR,Truck
+542,ISUZU,14437,FSR,Truck
+542,ISUZU,14438,FTR/FVR,Truck
+542,ISUZU,14453,FTR/FVR/EVR,Truck
+542,ISUZU,14204,H-Series,Truck
+542,ISUZU,11484,Hombre,Truck
+542,ISUZU,11474,i-280,Truck
+542,ISUZU,25827,i-290,Truck
+542,ISUZU,25826,i-350,Truck
+542,ISUZU,25828,i-370,Truck
+542,ISUZU,14355,I-Mark,Passenger Car
+542,ISUZU,14354,IMPULSE,Passenger Car
+542,ISUZU,14203,NPR,Truck
+542,ISUZU,3641,NPR/NPR-HD,Truck
+542,ISUZU,14133,NQR,Truck
+542,ISUZU,3642,NQR/NRR,Truck
+542,ISUZU,14582,NRR,Truck
+542,ISUZU,5351,Oasis,Multipurpose Passenger Vehicle (MPV)
+542,ISUZU,5950,Pickup,Multipurpose Passenger Vehicle (MPV)
+542,ISUZU,5950,Pickup,Truck
+542,ISUZU,2818,Rodeo,Multipurpose Passenger Vehicle (MPV)
+542,ISUZU,2818,Rodeo,Truck
+542,ISUZU,9429,Rodeo/Amigo,Multipurpose Passenger Vehicle (MPV)
+542,ISUZU,14459,Stylus,Passenger Car
+542,ISUZU,14041,T6F,Truck
+542,ISUZU,14042,T7F,Truck
+542,ISUZU,14043,T8F,Truck
+542,ISUZU,2817,Trooper,Multipurpose Passenger Vehicle (MPV)
+542,ISUZU,2817,Trooper,Truck
+542,ISUZU,14508,Trooper II,Multipurpose Passenger Vehicle (MPV)
+542,ISUZU,14508,Trooper II,Truck
+542,ISUZU,2819,VehiCross,Multipurpose Passenger Vehicle (MPV)
+7765,IVES MOTORS CORPORATION (IMC),20822,Calypso,Passenger Car
+7765,IVES MOTORS CORPORATION (IMC),20823,M151,Passenger Car
+7765,IVES MOTORS CORPORATION (IMC),20824,M2000,Passenger Car
+7765,IVES MOTORS CORPORATION (IMC),20825,Super Hunter,Passenger Car
+7765,IVES MOTORS CORPORATION (IMC),20821,The Hunter/El Cazador,Passenger Car
+6364,JAC 427,17595,Cobra,Passenger Car
+442,JAGUAR,22434,E-PACE,Multipurpose Passenger Vehicle (MPV)
+442,JAGUAR,11441,F-PACE,Multipurpose Passenger Vehicle (MPV)
+442,JAGUAR,2375,F-TYPE,Passenger Car
+442,JAGUAR,24904,I-PACE,Multipurpose Passenger Vehicle (MPV)
+442,JAGUAR,2314,S-Type,Passenger Car
+442,JAGUAR,38642,Type 01,Passenger Car
+442,JAGUAR,6437,Vanden Plas,Passenger Car
+442,JAGUAR,2313,X-Type,Passenger Car
+442,JAGUAR,11440,XE,Passenger Car
+442,JAGUAR,2285,XF,Passenger Car
+442,JAGUAR,2242,XJ,Passenger Car
+442,JAGUAR,25776,XJ12,Passenger Car
+442,JAGUAR,14145,XJ6,Passenger Car
+442,JAGUAR,13578,XJ8,Passenger Car
+442,JAGUAR,9340,XJR,Passenger Car
+442,JAGUAR,14615,XJS,Passenger Car
+442,JAGUAR,2286,XK,Passenger Car
+442,JAGUAR,9339,XK8,Passenger Car
+2671,JASPER'S HOT RODS LLC,6556,Jasper's Hot Rods LLC,Truck
+483,JEEP,1945,Cherokee,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,1945,Cherokee,Truck
+483,JEEP,15086,CJ-5,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,15090,CJ-6,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,15073,CJ-7,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,15074,CJ-8 Scrambler,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,14905,Comanche,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,14905,Comanche,Truck
+483,JEEP,1948,Commander,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,1948,Commander,Truck
+483,JEEP,1946,Compass,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,1946,Compass,Truck
+483,JEEP,25919,Gladiator,Truck
+483,JEEP,1949,Grand Cherokee,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,1949,Grand Cherokee,Truck
+483,JEEP,32375,Grand Cherokee L,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,14871,Grand Wagoneer,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,32378,Grand Wagoneer L,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,14978,J-10,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,14978,J-10,Truck
+483,JEEP,14979,J-20,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,14979,J-20,Truck
+483,JEEP,1944,Liberty,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,1944,Liberty,Truck
+483,JEEP,1947,Patriot,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,1947,Patriot,Truck
+483,JEEP,37249,Recon,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,6160,Renegade,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,14927,Wagoneer,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,32377,Wagoneer L,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,34270,Wagoneer S,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,1943,Wrangler,Multipurpose Passenger Vehicle (MPV)
+483,JEEP,1943,Wrangler,Truck
+483,JEEP,25197,Wrangler JK,Multipurpose Passenger Vehicle (MPV)
+8142,JERR-DAN,21725,Aerial,Truck
+8142,JERR-DAN,21724,Airport,Truck
+8142,JERR-DAN,21726,Ambulance,Truck
+8142,JERR-DAN,21727,Concrete,Truck
+8142,JERR-DAN,21735,Defense - Heavy,Truck
+8142,JERR-DAN,21733,Defense - Light,Truck
+8142,JERR-DAN,21734,Defense - Medium,Truck
+8142,JERR-DAN,21729,H-Series,Truck
+8142,JERR-DAN,21722,Pumper,Truck
+8142,JERR-DAN,21732,Recovery,Truck
+8142,JERR-DAN,21728,Refuse,Truck
+8142,JERR-DAN,21723,Rescue,Truck
+8142,JERR-DAN,21730,Tractor,Truck
+8142,JERR-DAN,21731,Truck,Truck
+12181,JINMAYI,31685,CANDY,Truck
+12181,JINMAYI,31681,KYLL330,Truck
+12181,JINMAYI,31688,M2,Truck
+12181,JINMAYI,31690,M30,Truck
+12181,JINMAYI,31683,PICKUP,Truck
+12181,JINMAYI,31677,Q1,Truck
+12181,JINMAYI,31679,Q2,Truck
+3772,JLG,21766,Aerial,Truck
+3772,JLG,8268,Airport,Truck
+3772,JLG,21767,Ambulance,Truck
+3772,JLG,8269,Concrete,Truck
+3772,JLG,8275,Defense - Heavy,Truck
+3772,JLG,8273,Defense - Light,Truck
+3772,JLG,8274,Defense - Medium,Truck
+3772,JLG,8270,H-Series,Truck
+3772,JLG,21764,Pumper,Truck
+3772,JLG,21769,Recovery,Truck
+3772,JLG,21765,Rescue,Truck
+3772,JLG,8271,Tractor,Truck
+3772,JLG,8272,Truck,Truck
+904,KALMAR,31910,Commando 30,Truck
+904,KALMAR,4080,CYT 150,Truck
+904,KALMAR,4077,CYT 30,Truck
+904,KALMAR,4081,CYT 300,Truck
+904,KALMAR,4078,CYT 50,Truck
+904,KALMAR,4079,CYT 60T,Truck
+904,KALMAR,37320,KALMAR T2,Truck
+904,KALMAR,31908,Model 30,Truck
+904,KALMAR,31909,Model 50,Truck
+904,KALMAR,4082,OTTAWA,Truck
+904,KALMAR,12026,OTTAWA T2,Truck
+904,KALMAR,25318,OTTAWA T2E,Truck
+904,KALMAR,31911,OX,Truck
+904,KALMAR,31912,Rogue,Truck
+904,KALMAR,19809,RT110,Truck
+904,KALMAR,19810,RT120,Truck
+904,KALMAR,19806,TT100,Truck
+904,KALMAR,19807,TT120,Truck
+904,KALMAR,19808,TT120 RoRo,Truck
+904,KALMAR,31907,YT,Truck
+2018,KANDI,25597,K10 Roadster,Passenger Car
+2018,KANDI,25598,K11 Panda,Passenger Car
+2018,KANDI,25599,K12 City Beauty,Passenger Car
+2018,KANDI,25600,K13 Urban Cowboy,Passenger Car
+2018,KANDI,25601,K17A,Passenger Car
+2018,KANDI,26500,K22,Passenger Car
+2018,KANDI,25603,K23-300,Passenger Car
+2018,KANDI,25604,K27-300,Passenger Car
+2018,KANDI,25602,K28,Passenger Car
+2018,KANDI,25605,K28-300,Passenger Car
+2018,KANDI,25606,K30,Passenger Car
+5122,KARMA,12823,Atlantic,Passenger Car
+5122,KARMA,29210,GS-6,Passenger Car
+5122,KARMA,34581,Gyesera,Passenger Car
+5122,KARMA,12822,Karma,Passenger Car
+5122,KARMA,34580,Kaveya,Passenger Car
+5122,KARMA,13577,Revero,Passenger Car
+5122,KARMA,27981,Revero GT,Passenger Car
+532,KENWORTH,9707,540,Truck
+532,KENWORTH,9708,542,Truck
+532,KENWORTH,9709,548CH,Truck
+532,KENWORTH,2718,C5 Series,Truck
+532,KENWORTH,9705,C500,Truck
+532,KENWORTH,25365,C540,Truck
+532,KENWORTH,9710,C550,Truck
+532,KENWORTH,2720,K 100E,Truck
+532,KENWORTH,2724,K100,Truck
+532,KENWORTH,2811,K260/K360,Truck
+532,KENWORTH,2723,K270/K370,Truck
+532,KENWORTH,2731,K3 Series,Truck
+532,KENWORTH,2727,K300,Truck
+532,KENWORTH,27148,KS,Truck
+532,KENWORTH,27147,KT,Truck
+532,KENWORTH,2815,KW45/KW55,Truck
+532,KENWORTH,2725,L7 Series,Truck
+532,KENWORTH,9711,L700,Truck
+532,KENWORTH,30710,L770,Truck
+532,KENWORTH,2728,Other Off-Highway,Truck
+532,KENWORTH,2729,S10/A3,Truck
+532,KENWORTH,9714,S106R4,Truck
+532,KENWORTH,30711,T180,Truck
+532,KENWORTH,2730,T2 Series,Truck
+532,KENWORTH,9715,T2000,Truck
+532,KENWORTH,30712,T280,Truck
+532,KENWORTH,2722,T3 Series,Truck
+532,KENWORTH,2726,T300,Truck
+532,KENWORTH,30713,T380,Truck
+532,KENWORTH,2717,T4 Series,Truck
+532,KENWORTH,9704,T400,Truck
+532,KENWORTH,9713,T450,Truck
+532,KENWORTH,30714,T480,Truck
+532,KENWORTH,2716,T6 Series,Truck
+532,KENWORTH,9703,T600,Truck
+532,KENWORTH,2733,T680,Truck
+532,KENWORTH,2721,T7 Series,Truck
+532,KENWORTH,2719,T8 Series,Truck
+532,KENWORTH,9706,T800,Truck
+532,KENWORTH,2734,T880,Truck
+532,KENWORTH,35734,W300,Truck
+532,KENWORTH,2732,W9 Series,Truck
+532,KENWORTH,9716,W900,Truck
+532,KENWORTH,30335,W990,Truck
+2049,KEPLER MOTORS,5802,Motion,Passenger Car
+12180,KEYU,31684,CANDY,Truck
+12180,KEYU,31680,KYLL330,Truck
+12180,KEYU,31686,M1,Truck
+12180,KEYU,31687,M2,Truck
+12180,KEYU,31692,M3,Truck
+12180,KEYU,31689,M30,Truck
+12180,KEYU,31682,PICKUP,Truck
+12180,KEYU,31676,Q1,Truck
+12180,KEYU,31678,Q2,Truck
+499,KIA,5500,Amanti,Multipurpose Passenger Vehicle (MPV)
+499,KIA,5500,Amanti,Passenger Car
+499,KIA,2461,Borrego,Multipurpose Passenger Vehicle (MPV)
+499,KIA,2461,Borrego,Passenger Car
+499,KIA,3071,Cadenza,Passenger Car
+499,KIA,28294,Carnival,Multipurpose Passenger Vehicle (MPV)
+499,KIA,38038,EV3,Multipurpose Passenger Vehicle (MPV)
+499,KIA,29462,EV6,Multipurpose Passenger Vehicle (MPV)
+499,KIA,32587,EV9,Multipurpose Passenger Vehicle (MPV)
+499,KIA,2462,Forte,Passenger Car
+499,KIA,12815,Forte Koup,Passenger Car
+499,KIA,34783,K4,Passenger Car
+499,KIA,27527,K5,Passenger Car
+499,KIA,3184,K900,Passenger Car
+499,KIA,15705,Niro,Multipurpose Passenger Vehicle (MPV)
+499,KIA,2739,Optima,Multipurpose Passenger Vehicle (MPV)
+499,KIA,2739,Optima,Passenger Car
+499,KIA,2299,Rio,Multipurpose Passenger Vehicle (MPV)
+499,KIA,2299,Rio,Passenger Car
+499,KIA,2738,Rondo,Multipurpose Passenger Vehicle (MPV)
+499,KIA,2738,Rondo,Passenger Car
+499,KIA,2740,Sedona,Multipurpose Passenger Vehicle (MPV)
+499,KIA,2740,Sedona,Passenger Car
+499,KIA,26900,Seltos,Multipurpose Passenger Vehicle (MPV)
+499,KIA,5498,Sephia,Multipurpose Passenger Vehicle (MPV)
+499,KIA,5498,Sephia,Passenger Car
+499,KIA,2769,Sorento,Multipurpose Passenger Vehicle (MPV)
+499,KIA,2769,Sorento,Passenger Car
+499,KIA,2460,Soul,Multipurpose Passenger Vehicle (MPV)
+499,KIA,5499,Spectra,Multipurpose Passenger Vehicle (MPV)
+499,KIA,5499,Spectra,Passenger Car
+499,KIA,2770,Sportage,Multipurpose Passenger Vehicle (MPV)
+499,KIA,2770,Sportage,Passenger Car
+499,KIA,21370,Stinger,Passenger Car
+499,KIA,25756,Telluride,Multipurpose Passenger Vehicle (MPV)
+2692,KIMBLE,6615,C3100,Truck
+2692,KIMBLE,6617,C3300,Truck
+2692,KIMBLE,6618,C6000,Truck
+2692,KIMBLE,6616,KF3200C,Truck
+2089,KIMBLE CHASSIS,5864,Kimble Chassis,Truck
+12706,KINDIG,33326,CF1,Passenger Car
+11344,KME,29679,Panther,Truck
+11344,KME,29678,Predator,Truck
+1896,KOENIGSEGG,13792,Agera,Passenger Car
+1896,KOENIGSEGG,35684,CC850,Passenger Car
+1896,KOENIGSEGG,35683,Jesko,Passenger Car
+1896,KOENIGSEGG,5427,Koenigsegg Automotive,Passenger Car
+1896,KOENIGSEGG,13791,One:1,Passenger Car
+1896,KOENIGSEGG,13793,Regera,Passenger Car
+7860,KORANDO,21053,Korando Family LHD,Multipurpose Passenger Vehicle (MPV)
+7860,KORANDO,21055,Korando Family RHD,Multipurpose Passenger Vehicle (MPV)
+7860,KORANDO,21052,Korando LHD,Multipurpose Passenger Vehicle (MPV)
+7860,KORANDO,21054,Korando RHD,Multipurpose Passenger Vehicle (MPV)
+5363,KOVATCH MOBILE EQUIPMENT,13750,Kovatch Mobile Equipment,Truck
+10837,KSM INC.,28378,Pump Truck,Truck
+10837,KSM INC.,28376,Service Rig,Truck
+10837,KSM INC.,28377,Utility Truck,Truck
+5087,KUBVAN,12648,Model 100,Truck
+5087,KUBVAN,12649,Model 120,Truck
+5087,KUBVAN,12644,Model 70,Truck
+12804,KUNKE,33678,KUNKE,Truck
+9533,LA EXOTICS,23830,LA Exotics,Passenger Car
+6307,LAFORZA,17428,Prima,Multipurpose Passenger Vehicle (MPV)
+502,LAMBORGHINI,8621,147,Passenger Car
+502,LAMBORGHINI,9927,Aventador,Passenger Car
+502,LAMBORGHINI,8619,Diablo,Passenger Car
+502,LAMBORGHINI,2067,Gallardo,Passenger Car
+502,LAMBORGHINI,9928,Huracan,Passenger Car
+502,LAMBORGHINI,2066,Murcielago,Passenger Car
+502,LAMBORGHINI,32362,Revuelto,Passenger Car
+502,LAMBORGHINI,27375,Roadster,Passenger Car
+502,LAMBORGHINI,37318,Temerario,Passenger Car
+502,LAMBORGHINI,25121,URUS,Multipurpose Passenger Vehicle (MPV)
+497,LANCIA,2052,Flavia,Passenger Car
+497,LANCIA,3486,RTL53,Multipurpose Passenger Vehicle (MPV)
+497,LANCIA,3486,RTL53,Truck
+497,LANCIA,2051,Thema,Passenger Car
+444,LAND ROVER,9345,Defender,Multipurpose Passenger Vehicle (MPV)
+444,LAND ROVER,9337,Discovery,Multipurpose Passenger Vehicle (MPV)
+444,LAND ROVER,2241,Discovery Sport,Multipurpose Passenger Vehicle (MPV)
+444,LAND ROVER,9338,Freelander,Multipurpose Passenger Vehicle (MPV)
+444,LAND ROVER,2243,LR2,Multipurpose Passenger Vehicle (MPV)
+444,LAND ROVER,2301,LR3,Multipurpose Passenger Vehicle (MPV)
+444,LAND ROVER,2245,LR4,Multipurpose Passenger Vehicle (MPV)
+444,LAND ROVER,29480,New Range Rover,Multipurpose Passenger Vehicle (MPV)
+444,LAND ROVER,2247,Range Rover,Multipurpose Passenger Vehicle (MPV)
+444,LAND ROVER,2244,Range Rover Evoque,Multipurpose Passenger Vehicle (MPV)
+444,LAND ROVER,2246,Range Rover Sport,Multipurpose Passenger Vehicle (MPV)
+444,LAND ROVER,19055,Range Rover Velar,Multipurpose Passenger Vehicle (MPV)
+13766,LAND ROVER SANTANA,36864,"110"" WB",Multipurpose Passenger Vehicle (MPV)
+13766,LAND ROVER SANTANA,37552,88” WB,Multipurpose Passenger Vehicle (MPV)
+13766,LAND ROVER SANTANA,36866,"90"" WB",Multipurpose Passenger Vehicle (MPV)
+515,LEXUS,3154,CT,Passenger Car
+515,LEXUS,2475,ES,Passenger Car
+515,LEXUS,2180,GS,Passenger Car
+515,LEXUS,2215,GX,Multipurpose Passenger Vehicle (MPV)
+515,LEXUS,3185,HS,Passenger Car
+515,LEXUS,2184,IS,Passenger Car
+515,LEXUS,24941,LC,Passenger Car
+515,LEXUS,3652,LFA,Passenger Car
+515,LEXUS,2182,LS,Passenger Car
+515,LEXUS,2212,LX,Multipurpose Passenger Vehicle (MPV)
+515,LEXUS,3653,NX,Multipurpose Passenger Vehicle (MPV)
+515,LEXUS,3406,RC,Passenger Car
+515,LEXUS,2214,RX,Multipurpose Passenger Vehicle (MPV)
+515,LEXUS,31443,RZ,Multipurpose Passenger Vehicle (MPV)
+515,LEXUS,2183,SC,Passenger Car
+515,LEXUS,32636,TX,Multipurpose Passenger Vehicle (MPV)
+515,LEXUS,38853,TZ,Multipurpose Passenger Vehicle (MPV)
+515,LEXUS,24984,UX,Passenger Car
+464,LINCOLN,2653,Aviator,Multipurpose Passenger Vehicle (MPV)
+464,LINCOLN,5273,Blackwood,Truck
+464,LINCOLN,5192,Continental,Passenger Car
+464,LINCOLN,25596,Corsair,Multipurpose Passenger Vehicle (MPV)
+464,LINCOLN,2367,LS,Passenger Car
+464,LINCOLN,6794,Mark,Passenger Car
+464,LINCOLN,2808,Mark LT,Truck
+464,LINCOLN,3599,MKC,Multipurpose Passenger Vehicle (MPV)
+464,LINCOLN,1794,MKS,Passenger Car
+464,LINCOLN,1812,MKT,Multipurpose Passenger Vehicle (MPV)
+464,LINCOLN,1813,MKX,Multipurpose Passenger Vehicle (MPV)
+464,LINCOLN,1790,MKZ,Passenger Car
+464,LINCOLN,24892,Nautilus,Multipurpose Passenger Vehicle (MPV)
+464,LINCOLN,1814,Navigator,Multipurpose Passenger Vehicle (MPV)
+464,LINCOLN,25741,Navigator L,Multipurpose Passenger Vehicle (MPV)
+464,LINCOLN,1791,Town Car,Passenger Car
+464,LINCOLN,2776,Zephyr,Passenger Car
+11601,LION ELECTRIC MANUFACTURING USA INC.,30020,Lion8T,Truck
+10047,LITE CAR,25935,Lite Car,Passenger Car
+7026,LODAL,18666,ECO,Truck
+7026,LODAL,18662,EVO,Truck
+7026,LODAL,18664,EVO -D,Truck
+7026,LODAL,18663,EVO II,Truck
+7026,LODAL,18665,EVO-DS,Truck
+8143,LONDON,21738,Aerial,Truck
+8143,LONDON,21739,Airport,Truck
+8143,LONDON,21740,Ambulance,Truck
+8143,LONDON,21741,Concrete,Truck
+8143,LONDON,21749,Defense - Heavy,Truck
+8143,LONDON,21747,Defense - Light,Truck
+8143,LONDON,21748,Defense - Medium,Truck
+8143,LONDON,21743,H-Series,Truck
+8143,LONDON,21746,Recovery,Truck
+8143,LONDON,21742,Refuse,Truck
+8143,LONDON,21737,Rescue,Truck
+8143,LONDON,21744,Tractor,Truck
+8143,LONDON,21745,Truck,Truck
+5767,LONDONCOACH INC,15079,London Taxi,Passenger Car
+12413,LONESTAR SPECIALTY VEHICLES,32355,S12,Truck
+12413,LONESTAR SPECIALTY VEHICLES,32361,S22,Truck
+12413,LONESTAR SPECIALTY VEHICLES,32452,TX12,Truck
+12413,LONESTAR SPECIALTY VEHICLES,32453,TX22,Truck
+10768,LORDSTOWN,28258,Endurance,Truck
+466,LOTUS,3421,2-Eleven,Passenger Car
+466,LOTUS,3124,340R,Passenger Car
+466,LOTUS,3113,Eagle,Passenger Car
+466,LOTUS,3118,Eclat,Passenger Car
+466,LOTUS,3119,Elan,Passenger Car
+466,LOTUS,33994,ELETRE,Multipurpose Passenger Vehicle (MPV)
+466,LOTUS,3107,Eleven,Passenger Car
+466,LOTUS,3106,Elise,Passenger Car
+466,LOTUS,3117,Elite,Passenger Car
+466,LOTUS,33271,Emira,Passenger Car
+466,LOTUS,3112,Esprit,Passenger Car
+466,LOTUS,3114,Europa,Passenger Car
+466,LOTUS,1795,Evora,Passenger Car
+466,LOTUS,3122,Exige,Passenger Car
+466,LOTUS,3116,MEL,Passenger Car
+466,LOTUS,3115,Monaco,Passenger Car
+466,LOTUS,3125,Monza,Passenger Car
+466,LOTUS,3123,Spa,Passenger Car
+466,LOTUS,12434,Turbo Esprit,Passenger Car
+10919,LUCID,28593,Air,Passenger Car
+10919,LUCID,35254,Gravity,Multipurpose Passenger Vehicle (MPV)
+5381,LUMEN,13892,Impero,Passenger Car
+13807,"M-B COMPANIES, INC.",36986,MB2,Truck
+13807,"M-B COMPANIES, INC.",36987,MB3,Truck
+13807,"M-B COMPANIES, INC.",36988,MB4,Truck
+13807,"M-B COMPANIES, INC.",36989,MB5,Truck
+13807,"M-B COMPANIES, INC.",36991,MB6P,Truck
+13807,"M-B COMPANIES, INC.",36990,SINGLE ENGINE BLOWER,Truck
+490,MACK,20842,Anthem,Truck
+490,MACK,15301,CF,Truck
+490,MACK,9456,CH,Truck
+490,MACK,9430,CHN,Truck
+490,MACK,2028,CHU (Pinnacle),Truck
+490,MACK,9458,CL,Truck
+490,MACK,15325,Cowl-Chassis,Truck
+490,MACK,24394,CS,Truck
+490,MACK,9448,CT (Granite),Truck
+490,MACK,10967,CTP (Granite),Truck
+490,MACK,9455,CV (Granite),Truck
+490,MACK,9450,CX (Vision),Truck
+490,MACK,9454,CXN (Vision),Truck
+490,MACK,10974,CXP (Pinnacle),Truck
+490,MACK,2029,CXU (Pinnacle),Truck
+490,MACK,10970,DM,Truck
+490,MACK,15260,DMC,Truck
+490,MACK,15263,DML,Truck
+490,MACK,9457,DMM,Truck
+490,MACK,34015,F,Truck
+490,MACK,15399,FDM,Truck
+490,MACK,34016,FM,Truck
+490,MACK,15323,FR1,Truck
+490,MACK,20843,Granite,Truck
+490,MACK,2030,GU (Granite),Truck
+490,MACK,37922,Keystone,Truck
+490,MACK,15400,LC,Truck
+490,MACK,9432,LE,Truck
+490,MACK,2031,LEU (TerraPro),Truck
+490,MACK,2034,LR,Truck
+490,MACK,15267,MC,Truck
+490,MACK,15303,MCE,Truck
+490,MACK,27407,MD,Truck
+490,MACK,15293,MH,Truck
+490,MACK,9431,MR,Truck
+490,MACK,15304,MRE,Truck
+490,MACK,2032,MRU (TerraPro),Truck
+490,MACK,15317,MS,Truck
+490,MACK,34066,MV (Freedom),Truck
+490,MACK,20844,Pinnacle,Truck
+490,MACK,36042,Pioneer,Truck
+490,MACK,15277,R,Truck
+490,MACK,9451,RB,Truck
+490,MACK,9449,RD,Truck
+490,MACK,15283,RL,Truck
+490,MACK,15285,RM,Truck
+490,MACK,15286,RS,Truck
+490,MACK,15302,RW,Truck
+490,MACK,15288,RWL,Truck
+490,MACK,15289,RWS,Truck
+490,MACK,2033,TD (Titan),Truck
+490,MACK,20845,Terrapro,Truck
+490,MACK,34032,U,Truck
+490,MACK,34047,WL,Truck
+490,MACK,34048,WS,Truck
+2146,MAHINDRA,5905,Mahindra MPV,Multipurpose Passenger Vehicle (MPV)
+2146,MAHINDRA,5905,Mahindra MPV,Truck
+2146,MAHINDRA,5904,Mahindra TR20,Multipurpose Passenger Vehicle (MPV)
+2146,MAHINDRA,5904,Mahindra TR20,Truck
+2146,MAHINDRA,5902,Mahindra TR40,Multipurpose Passenger Vehicle (MPV)
+2146,MAHINDRA,5902,Mahindra TR40,Truck
+2131,MAKING YOU MOBILE,5917,Mizer G4,Passenger Car
+6770,MANA,18194,NGDV Prototype 2WD,Truck
+6770,MANA,18198,NGDV Prototype 2WD(Mild Hybrid),Truck
+6770,MANA,18197,NGDV Prototype 2WD(Start/Stop Engine),Truck
+6770,MANA,18195,NGDV Prototype 4WD,Truck
+6770,MANA,18199,NGDV Prototype 4WD(Mild Hybrid),Truck
+5056,MARMON MOTOR CO,12443,Marmon Motor Co,Truck
+443,MASERATI,23169,228,Passenger Car
+443,MASERATI,23168,430,Passenger Car
+443,MASERATI,14623,Biturbo,Passenger Car
+443,MASERATI,9746,Coupe,Passenger Car
+443,MASERATI,11445,Ghibli,Passenger Car
+443,MASERATI,31539,Grancabrio,Passenger Car
+443,MASERATI,1700,Granturismo,Passenger Car
+443,MASERATI,30381,Grecale,Multipurpose Passenger Vehicle (MPV)
+443,MASERATI,11446,Levante,Multipurpose Passenger Vehicle (MPV)
+443,MASERATI,28982,MC20,Passenger Car
+443,MASERATI,38002,MCPura,Passenger Car
+443,MASERATI,14622,Merak,Passenger Car
+443,MASERATI,1699,Quattroporte,Passenger Car
+443,MASERATI,9747,Spyder,Passenger Car
+443,MASERATI,23167,TC,Passenger Car
+5208,MATRIX MOTOR COMPANY,13135,Matrix Motor Company,Passenger Car
+9357,MAXIM INC.,23598,Brush Breaker,Truck
+9357,MAXIM INC.,23596,Midship Aerial,Truck
+9357,MAXIM INC.,23594,Pumper,Truck
+9357,MAXIM INC.,23597,Rear Mount Aerial,Truck
+9357,MAXIM INC.,23599,Tanker,Truck
+9357,MAXIM INC.,23595,Tractor Drawn Aerial,Truck
+533,MAYBACH,31584,57,Passenger Car
+533,MAYBACH,2775,62,Passenger Car
+13585,MAYHEM AUTOWORKZ,36254,Alter-C,Passenger Car
+13585,MAYHEM AUTOWORKZ,36255,Alter-S,Passenger Car
+13585,MAYHEM AUTOWORKZ,36138,Bullet,Passenger Car
+13585,MAYHEM AUTOWORKZ,36135,Chaos,Passenger Car
+13585,MAYHEM AUTOWORKZ,36139,Comet,Passenger Car
+13585,MAYHEM AUTOWORKZ,36136,Fury,Passenger Car
+13585,MAYHEM AUTOWORKZ,36137,Lynx,Passenger Car
+13585,MAYHEM AUTOWORKZ,36140,Pegasus,Passenger Car
+13585,MAYHEM AUTOWORKZ,36134,Phantom,Passenger Car
+13585,MAYHEM AUTOWORKZ,36133,Prowler,Passenger Car
+13585,MAYHEM AUTOWORKZ,36131,Rogue,Passenger Car
+13585,MAYHEM AUTOWORKZ,36141,Stallion,Passenger Car
+13585,MAYHEM AUTOWORKZ,36132,Wraith,Passenger Car
+473,MAZDA,5494,323,Passenger Car
+473,MAZDA,5471,626,Passenger Car
+473,MAZDA,5496,929,Passenger Car
+473,MAZDA,2741,B-Series,Multipurpose Passenger Vehicle (MPV)
+473,MAZDA,2741,B-Series,Truck
+473,MAZDA,10202,CX-3,Passenger Car
+473,MAZDA,26914,CX-30,Multipurpose Passenger Vehicle (MPV)
+473,MAZDA,2369,CX-5,Multipurpose Passenger Vehicle (MPV)
+473,MAZDA,30046,CX-50,Multipurpose Passenger Vehicle (MPV)
+473,MAZDA,2076,CX-7,Multipurpose Passenger Vehicle (MPV)
+473,MAZDA,33867,CX-70,Multipurpose Passenger Vehicle (MPV)
+473,MAZDA,2077,CX-9,Multipurpose Passenger Vehicle (MPV)
+473,MAZDA,31832,CX-90,Multipurpose Passenger Vehicle (MPV)
+473,MAZDA,13839,GLC,Passenger Car
+473,MAZDA,2153,Mazda2,Passenger Car
+473,MAZDA,2074,Mazda3,Multipurpose Passenger Vehicle (MPV)
+473,MAZDA,2074,Mazda3,Passenger Car
+473,MAZDA,2075,Mazda5,Passenger Car
+473,MAZDA,2078,Mazda6,Multipurpose Passenger Vehicle (MPV)
+473,MAZDA,2078,Mazda6,Passenger Car
+473,MAZDA,5470,Millenia,Passenger Car
+473,MAZDA,2322,MPV,Multipurpose Passenger Vehicle (MPV)
+473,MAZDA,2322,MPV,Passenger Car
+473,MAZDA,2322,MPV,Truck
+473,MAZDA,5495,MX-3,Passenger Car
+473,MAZDA,29125,MX-30,Passenger Car
+473,MAZDA,2072,MX-5,Multipurpose Passenger Vehicle (MPV)
+473,MAZDA,2072,MX-5,Passenger Car
+473,MAZDA,7791,MX-6,Passenger Car
+473,MAZDA,13901,Navajo,Multipurpose Passenger Vehicle (MPV)
+473,MAZDA,13901,Navajo,Truck
+473,MAZDA,5410,Protege,Passenger Car
+473,MAZDA,5497,RX-7,Passenger Car
+473,MAZDA,2073,RX-8,Multipurpose Passenger Vehicle (MPV)
+473,MAZDA,2073,RX-8,Passenger Car
+473,MAZDA,1860,Tribute,Multipurpose Passenger Vehicle (MPV)
+2236,MCLAREN,26672,540C,Passenger Car
+2236,MCLAREN,26674,570GT,Passenger Car
+2236,MCLAREN,26673,570S,Passenger Car
+2236,MCLAREN,26675,600LT,Passenger Car
+2236,MCLAREN,27471,620R,Passenger Car
+2236,MCLAREN,26669,625C,Passenger Car
+2236,MCLAREN,26670,650S,Passenger Car
+2236,MCLAREN,26671,675LT,Passenger Car
+2236,MCLAREN,26676,720S,Passenger Car
+2236,MCLAREN,33635,750S,Passenger Car
+2236,MCLAREN,29623,765LT,Passenger Car
+2236,MCLAREN,32272,Artura,Passenger Car
+2236,MCLAREN,29624,ELVA,Passenger Car
+2236,MCLAREN,26679,GT,Passenger Car
+2236,MCLAREN,34579,GTS,Passenger Car
+2236,MCLAREN,6029,MP4-12C,Passenger Car
+2236,MCLAREN,10239,P1,Passenger Car
+2236,MCLAREN,26677,SENNA,Passenger Car
+2236,MCLAREN,26678,SENNA GTR,Passenger Car
+8141,MCNEILUS,21710,Aerial,Truck
+8141,MCNEILUS,21711,Airport,Truck
+8141,MCNEILUS,21712,Ambulance,Truck
+8141,MCNEILUS,21713,Concrete,Truck
+8141,MCNEILUS,21721,Defense - Heavy,Truck
+8141,MCNEILUS,21719,Defense - Light,Truck
+8141,MCNEILUS,21720,Defense - Medium,Truck
+8141,MCNEILUS,21715,H-Series,Truck
+8141,MCNEILUS,21708,Pumper,Truck
+8141,MCNEILUS,21718,Recovery,Truck
+8141,MCNEILUS,21709,Rescue,Truck
+8141,MCNEILUS,21716,Tractor,Truck
+8141,MCNEILUS,21717,Truck,Truck
+8141,MCNEILUS,35161,Volterra ZSL,Truck
+449,MERCEDES-BENZ,14013,190,Passenger Car
+449,MERCEDES-BENZ,14774,240,Passenger Car
+449,MERCEDES-BENZ,17602,260,Passenger Car
+449,MERCEDES-BENZ,14773,280,Passenger Car
+449,MERCEDES-BENZ,14014,300,Passenger Car
+449,MERCEDES-BENZ,17599,350,Passenger Car
+449,MERCEDES-BENZ,14775,380,Passenger Car
+449,MERCEDES-BENZ,17597,400,Passenger Car
+449,MERCEDES-BENZ,17600,420,Passenger Car
+449,MERCEDES-BENZ,14015,500,Passenger Car
+449,MERCEDES-BENZ,17601,560,Passenger Car
+449,MERCEDES-BENZ,17598,600,Passenger Car
+449,MERCEDES-BENZ,24879,A-Class,Passenger Car
+449,MERCEDES-BENZ,5881,AMG GT,Passenger Car
+449,MERCEDES-BENZ,2113,B-Class,Passenger Car
+449,MERCEDES-BENZ,2085,C-Class,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,2085,C-Class,Passenger Car
+449,MERCEDES-BENZ,2678,CL-Class,Passenger Car
+449,MERCEDES-BENZ,2083,CLA-Class,Passenger Car
+449,MERCEDES-BENZ,33769,CLE,Passenger Car
+449,MERCEDES-BENZ,2822,CLK-Class,Passenger Car
+449,MERCEDES-BENZ,2082,CLS-Class,Passenger Car
+449,MERCEDES-BENZ,2081,E-Class,Passenger Car
+449,MERCEDES-BENZ,30230,EQB-Class,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,30229,EQE-Class Sedan,Passenger Car
+449,MERCEDES-BENZ,31097,EQE-Class SUV,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,29045,EQS-Class Sedan,Passenger Car
+449,MERCEDES-BENZ,30265,EQS-Class SUV,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,33099,eSprinter,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,33099,eSprinter,Truck
+449,MERCEDES-BENZ,2131,G-Class,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,2131,G-Class,Passenger Car
+449,MERCEDES-BENZ,2130,GL-Class,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,2084,GLA-Class,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,2084,GLA-Class,Passenger Car
+449,MERCEDES-BENZ,26498,GLB-Class,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,5885,GLC-Class,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,5886,GLE-Class,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,2132,GLK-Class,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,14005,GLS-Class,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,14081,L1013,Truck
+449,MERCEDES-BENZ,14082,L1113,Truck
+449,MERCEDES-BENZ,14083,L1116,Truck
+449,MERCEDES-BENZ,14087,L1117,Truck
+449,MERCEDES-BENZ,14084,L1316,Truck
+449,MERCEDES-BENZ,14088,L1317,Truck
+449,MERCEDES-BENZ,14093,L1319,Truck
+449,MERCEDES-BENZ,14085,L1418,Truck
+449,MERCEDES-BENZ,14089,L1419,Truck
+449,MERCEDES-BENZ,14092,LP1219,Truck
+449,MERCEDES-BENZ,14090,LP1419,Truck
+449,MERCEDES-BENZ,14091,LPS1525,Truck
+449,MERCEDES-BENZ,2129,M-Class,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,11451,Metris,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,11451,Metris,Truck
+449,MERCEDES-BENZ,13819,ML-Class,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,2939,R-Class,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,2086,S-Class,Passenger Car
+449,MERCEDES-BENZ,2079,SL-Class,Passenger Car
+449,MERCEDES-BENZ,11452,SLC-Class,Passenger Car
+449,MERCEDES-BENZ,2080,SLK-Class,Passenger Car
+449,MERCEDES-BENZ,2936,SLR McLaren,Passenger Car
+449,MERCEDES-BENZ,2087,SLS-Class,Passenger Car
+449,MERCEDES-BENZ,1703,Sprinter,Multipurpose Passenger Vehicle (MPV)
+449,MERCEDES-BENZ,1703,Sprinter,Truck
+465,MERCURY,13962,Capri,Passenger Car
+465,MERCURY,5191,Cougar,Passenger Car
+465,MERCURY,1792,Grand Marquis,Passenger Car
+465,MERCURY,14195,Lynx,Passenger Car
+465,MERCURY,25134,Marauder,Passenger Car
+465,MERCURY,1815,Mariner,Multipurpose Passenger Vehicle (MPV)
+465,MERCURY,14201,MARQUIS,Passenger Car
+465,MERCURY,1793,Milan,Passenger Car
+465,MERCURY,2366,Montego,Passenger Car
+465,MERCURY,2555,Monterey,Multipurpose Passenger Vehicle (MPV)
+465,MERCURY,1816,Mountaineer,Multipurpose Passenger Vehicle (MPV)
+465,MERCURY,6733,Mystique,Passenger Car
+465,MERCURY,2365,Sable,Passenger Car
+465,MERCURY,13963,Topaz,Passenger Car
+465,MERCURY,6732,Tracer,Passenger Car
+465,MERCURY,5258,Villager,Multipurpose Passenger Vehicle (MPV)
+465,MERCURY,5258,Villager,Truck
+465,MERCURY,14620,Zephyr,Passenger Car
+5468,MERKUR,14347,Scorpio,Passenger Car
+5468,MERKUR,14202,XR4Ti,Passenger Car
+12894,MEYERS MANX,33870,Manx 2.0,Passenger Car
+12894,MEYERS MANX,35432,Resorter,Passenger Car
+5848,MGS GRAND SPORT (MARDIKIAN),15271,Miami,Passenger Car
+456,MINI,1765,Clubman,Passenger Car
+456,MINI,1761,Cooper,Passenger Car
+456,MINI,1767,Cooper Convertible,Passenger Car
+456,MINI,1886,Cooper Coupe,Passenger Car
+456,MINI,1925,Cooper Roadster,Passenger Car
+456,MINI,1880,Countryman,Multipurpose Passenger Vehicle (MPV)
+456,MINI,1880,Countryman,Passenger Car
+456,MINI,1862,Hardtop,Passenger Car
+456,MINI,1928,Paceman,Passenger Car
+5850,MINI BIG TRUCKS,15278,FL,Truck
+5850,MINI BIG TRUCKS,15275,KW,Truck
+5850,MINI BIG TRUCKS,15279,Mack,Truck
+5850,MINI BIG TRUCKS,15274,Pete,Truck
+481,MITSUBISHI,5423,3000GT,Passenger Car
+481,MITSUBISHI,14455,Cordia,Passenger Car
+481,MITSUBISHI,5425,Diamante,Passenger Car
+481,MITSUBISHI,2166,Eclipse,Passenger Car
+481,MITSUBISHI,17617,Eclipse Cross,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,2167,Endeavor,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,5422,Expo,Passenger Car
+481,MITSUBISHI,2165,Galant,Passenger Car
+481,MITSUBISHI,2339,i-MiEV,Passenger Car
+481,MITSUBISHI,2164,Lancer,Passenger Car
+481,MITSUBISHI,5809,Lancer Evolution,Passenger Car
+481,MITSUBISHI,5808,Lancer SportBack,Passenger Car
+481,MITSUBISHI,14572,Mighty Max,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,14572,Mighty Max,Truck
+481,MITSUBISHI,2342,Mirage,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,2342,Mirage,Passenger Car
+481,MITSUBISHI,13842,Mirage G4,Passenger Car
+481,MITSUBISHI,2318,Montero,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,2318,Montero,Truck
+481,MITSUBISHI,5755,Montero Sport,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,5755,Montero Sport,Truck
+481,MITSUBISHI,2163,Outlander,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,13867,Outlander Sport,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,14423,Precis,Passenger Car
+481,MITSUBISHI,1950,Raider,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,1950,Raider,Truck
+481,MITSUBISHI,2336,RVR,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,14445,Sigma,Passenger Car
+481,MITSUBISHI,14577,SP,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,14577,SP,Truck
+481,MITSUBISHI,14442,Space Wagon,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,14442,Space Wagon,Passenger Car
+481,MITSUBISHI,14573,SPX,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,14573,SPX,Truck
+481,MITSUBISHI,14446,Starion,Passenger Car
+481,MITSUBISHI,14454,Tredia,Passenger Car
+481,MITSUBISHI,14449,Van,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,14449,Van,Truck
+481,MITSUBISHI,14443,Wagon,Multipurpose Passenger Vehicle (MPV)
+481,MITSUBISHI,14443,Wagon,Truck
+528,MITSUBISHI FUSO,5415,FE639,Truck
+528,MITSUBISHI FUSO,5753,FE640,Truck
+528,MITSUBISHI FUSO,5845,FE640DW,Truck
+528,MITSUBISHI FUSO,5416,FE649,Truck
+528,MITSUBISHI FUSO,22426,FEC7US / eCanter,Truck
+528,MITSUBISHI FUSO,5752,FG639,Truck
+528,MITSUBISHI FUSO,5757,FG649,Truck
+528,MITSUBISHI FUSO,5417,FH211,Truck
+528,MITSUBISHI FUSO,5418,FK617,Truck
+528,MITSUBISHI FUSO,5419,FM617,Truck
+528,MITSUBISHI FUSO,5420,FM657,Truck
+12991,MK SPORTSCARS,34131,RX5,Passenger Car
+12991,MK SPORTSCARS,34132,Sport,Passenger Car
+1987,MOBILE ARMOURED VEHICLE,5568,HPTC,Truck
+1987,MOBILE ARMOURED VEHICLE,5567,Protector II,Truck
+8549,MOKE,32529,Gen 1 EV,Passenger Car
+8549,MOKE,22510,Moke,Passenger Car
+539,MORGAN,2810,Aero 8,Passenger Car
+539,MORGAN,36114,Aero Supersports,Passenger Car
+539,MORGAN,23941,Plus 8,Passenger Car
+539,MORGAN,35113,Plus Four,Passenger Car
+539,MORGAN,2809,Roadster,Passenger Car
+539,MORGAN,38354,SuperSport,Passenger Car
+4764,MOSLER,10265,MT900s,Passenger Car
+4764,MOSLER,10266,Raptor,Passenger Car
+12154,MULLEN AUTOMOTIVE INC.,31578,ONE,Truck
+2376,MYCAR,6159,CV .2,Passenger Car
+12530,NAFFCO,32657,FALCON,Truck
+2542,NATIONAL OILWELL VARCO,23885,100,Truck
+2542,NATIONAL OILWELL VARCO,23886,200,Truck
+2542,NATIONAL OILWELL VARCO,23887,300/3000,Truck
+2542,NATIONAL OILWELL VARCO,27175,338,Truck
+2542,NATIONAL OILWELL VARCO,27174,345,Truck
+2542,NATIONAL OILWELL VARCO,27169,3C,Truck
+2542,NATIONAL OILWELL VARCO,23888,400/4000,Truck
+2542,NATIONAL OILWELL VARCO,27170,4C,Truck
+2542,NATIONAL OILWELL VARCO,23889,500/5000,Truck
+2542,NATIONAL OILWELL VARCO,27171,5C,Truck
+2542,NATIONAL OILWELL VARCO,23890,600/6000,Truck
+2542,NATIONAL OILWELL VARCO,27172,6C,Truck
+2542,NATIONAL OILWELL VARCO,23891,700/7000,Truck
+2542,NATIONAL OILWELL VARCO,27173,7C,Truck
+2542,NATIONAL OILWELL VARCO,23892,8000,Truck
+2542,NATIONAL OILWELL VARCO,23893,900,Truck
+2542,NATIONAL OILWELL VARCO,27176,Drawworks Trailer,Truck
+2542,NATIONAL OILWELL VARCO,27177,Equipment Trailer,Truck
+2542,NATIONAL OILWELL VARCO,23894,T-4,Truck
+491,NAVISTAR,16039,1654,Truck
+491,NAVISTAR,16050,1723,Truck
+491,NAVISTAR,16040,1724,Truck
+491,NAVISTAR,16077,1724RHD,Truck
+491,NAVISTAR,16094,1753,Truck
+491,NAVISTAR,16041,1754,Truck
+491,NAVISTAR,16078,1754RHD,Truck
+491,NAVISTAR,16043,1824,Truck
+491,NAVISTAR,16051,1853,Truck
+491,NAVISTAR,16053,1853FC,Truck
+491,NAVISTAR,16044,1854,Truck
+491,NAVISTAR,16042,1954,Truck
+491,NAVISTAR,16054,1955,Truck
+491,NAVISTAR,16055,2155,Truck
+491,NAVISTAR,16058,2275,Truck
+491,NAVISTAR,16096,2276,Truck
+491,NAVISTAR,16061,2375,Truck
+491,NAVISTAR,16066,2554,Truck
+491,NAVISTAR,16067,2574,Truck
+491,NAVISTAR,16098,2575,Truck
+491,NAVISTAR,16072,2654,Truck
+491,NAVISTAR,16073,2674,Truck
+491,NAVISTAR,16064,2675,Truck
+491,NAVISTAR,16036,CO,Truck
+491,NAVISTAR,16037,COF,Truck
+491,NAVISTAR,16056,F- 2155,Truck
+491,NAVISTAR,16047,F-1924,Truck
+491,NAVISTAR,16049,F-1954,Truck
+491,NAVISTAR,16079,F-1954 RHD,Truck
+491,NAVISTAR,16059,F-2275,Truck
+491,NAVISTAR,16097,F-2276,Truck
+491,NAVISTAR,16062,F-2375,Truck
+491,NAVISTAR,16068,F-2554,Truck
+491,NAVISTAR,16069,F-2574,Truck
+491,NAVISTAR,16099,F-2575,Truck
+491,NAVISTAR,16074,F-2654,Truck
+491,NAVISTAR,16075,F-2674,Truck
+491,NAVISTAR,16088,F-5050,Truck
+491,NAVISTAR,16065,F2675,Truck
+491,NAVISTAR,16052,G-1723,Truck
+491,NAVISTAR,16045,G-1904,Truck
+491,NAVISTAR,16046,G-1954,Truck
+491,NAVISTAR,16057,G-2105,Truck
+491,NAVISTAR,16095,G-2155,Truck
+491,NAVISTAR,16060,G-2275,Truck
+491,NAVISTAR,16063,G-2375,Truck
+491,NAVISTAR,16070,G-2504,Truck
+491,NAVISTAR,16100,G-2575,Truck
+491,NAVISTAR,16076,G-2604,Truck
+491,NAVISTAR,27157,NB,Truck
+491,NAVISTAR,27150,NS,Truck
+491,NAVISTAR,27149,NT,Truck
+11016,ND,28788,Maxxpro,Truck
+11016,ND,28787,SOTV,Truck
+10697,NIKOLA,28128,ONE,Truck
+10697,NIKOLA,28127,TRE,Truck
+10697,NIKOLA,29307,TWO,Truck
+478,NISSAN,14385,200SX,Passenger Car
+478,NISSAN,5565,240SX,Passenger Car
+478,NISSAN,5566,300ZX,Passenger Car
+478,NISSAN,2303,350Z,Passenger Car
+478,NISSAN,1906,370Z,Passenger Car
+478,NISSAN,1904,Altima,Passenger Car
+478,NISSAN,17616,Altra,Passenger Car
+478,NISSAN,5756,Altra-EV,Passenger Car
+478,NISSAN,30884,Ariya Hatchback,Passenger Car
+478,NISSAN,36667,Ariya MPV,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,1915,Armada,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,1915,Armada,Truck
+478,NISSAN,11509,Axxess,Passenger Car
+478,NISSAN,2341,Cube,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,2341,Cube,Truck
+478,NISSAN,1919,Frontier,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,1919,Frontier,Truck
+478,NISSAN,1890,GT-R,Passenger Car
+478,NISSAN,1912,Juke,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,22791,Kicks,Passenger Car
+478,NISSAN,35389,Kicks MPV,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,35324,Kicks Play,Passenger Car
+478,NISSAN,1905,Leaf,Passenger Car
+478,NISSAN,2302,Maxima,Passenger Car
+478,NISSAN,17817,Micra,Passenger Car
+478,NISSAN,1914,Murano,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,1914,Murano,Truck
+478,NISSAN,30039,Nissan Z,Passenger Car
+478,NISSAN,1922,NV,Truck
+478,NISSAN,1918,NV200,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,1918,NV200,Truck
+478,NISSAN,11506,NX,Passenger Car
+478,NISSAN,1911,Pathfinder,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,1911,Pathfinder,Truck
+478,NISSAN,5748,Pickup,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,5748,Pickup,Truck
+478,NISSAN,13524,PULSAR,Passenger Car
+478,NISSAN,1917,Quest,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,1917,Quest,Truck
+478,NISSAN,1913,Rogue,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,18137,Rogue Select,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,17214,Rogue Sport,Passenger Car
+478,NISSAN,1907,Sentra,Passenger Car
+478,NISSAN,17615,Sentra Classic,Passenger Car
+478,NISSAN,11508,Stanza,Passenger Car
+478,NISSAN,14329,Stanza Wagon,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,14329,Stanza Wagon,Passenger Car
+478,NISSAN,1920,Titan,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,1920,Titan,Truck
+478,NISSAN,14272,Van,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,14272,Van,Truck
+478,NISSAN,1894,Versa,Passenger Car
+478,NISSAN,1898,Versa Note,Passenger Car
+478,NISSAN,2323,X-Trail,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,1916,Xterra,Multipurpose Passenger Vehicle (MPV)
+478,NISSAN,1916,Xterra,Truck
+2665,NJD AUTOMOTIVE LLC,6550,R32,Passenger Car
+4162,OLDSMOBILE,9089,Achieva,Passenger Car
+4162,OLDSMOBILE,8955,Alero,Passenger Car
+4162,OLDSMOBILE,8957,Aurora,Passenger Car
+4162,OLDSMOBILE,8920,Bravada,Multipurpose Passenger Vehicle (MPV)
+4162,OLDSMOBILE,14176,Custom Cruiser,Passenger Car
+4162,OLDSMOBILE,9068,Cutlass,Passenger Car
+4162,OLDSMOBILE,14341,Cutlass Calais,Passenger Car
+4162,OLDSMOBILE,14552,Cutlass Ciera,Passenger Car
+4162,OLDSMOBILE,14561,Cutlass Cruiser,Passenger Car
+4162,OLDSMOBILE,22444,Cutlass Salon,Passenger Car
+4162,OLDSMOBILE,9096,Cutlass Supreme,Passenger Car
+4162,OLDSMOBILE,14553,Delta 88,Passenger Car
+4162,OLDSMOBILE,9066,Eighty Eight (88),Passenger Car
+4162,OLDSMOBILE,14473,Firenza,Passenger Car
+4162,OLDSMOBILE,8988,Intrigue,Passenger Car
+4162,OLDSMOBILE,9067,LSS,Passenger Car
+4162,OLDSMOBILE,14175,Ninety Eight (98),Passenger Car
+4162,OLDSMOBILE,14550,Omega,Passenger Car
+4162,OLDSMOBILE,9065,Regency,Passenger Car
+4162,OLDSMOBILE,8921,Silhouette,Multipurpose Passenger Vehicle (MPV)
+4162,OLDSMOBILE,14181,Toronado,Passenger Car
+471,OPEL,1840,Ampera,Passenger Car
+471,OPEL,13975,Ampera-e,Passenger Car
+471,OPEL,18979,Ampera-e EV,Passenger Car
+471,OPEL,8719,Opel,Passenger Car
+471,OPEL,4784,Roadster,Passenger Car
+471,OPEL,11486,Sintra,Multipurpose Passenger Vehicle (MPV)
+5817,ORANGE EV LLC,32295,E-Series Pure Electric Terminal Truck,Truck
+5817,ORANGE EV LLC,34707,e-Triever,Truck
+5817,ORANGE EV LLC,32655,Husk-e,Truck
+5817,ORANGE EV LLC,15219,T-Series Pure Electric Terminal Truck,Truck
+6005,ORION BUS,4735,Hybrid Electric,Multipurpose Passenger Vehicle (MPV)
+6005,ORION BUS,15756,Orion I,Multipurpose Passenger Vehicle (MPV)
+6005,ORION BUS,4731,Orion II,Multipurpose Passenger Vehicle (MPV)
+6005,ORION BUS,15758,Orion III (Ikarus),Multipurpose Passenger Vehicle (MPV)
+6005,ORION BUS,4732,Orion V,Multipurpose Passenger Vehicle (MPV)
+6005,ORION BUS,4733,Orion VI,Multipurpose Passenger Vehicle (MPV)
+6005,ORION BUS,4734,Orion VII,Multipurpose Passenger Vehicle (MPV)
+6005,ORION BUS,18478,PeopleMover,Multipurpose Passenger Vehicle (MPV)
+517,OSHKOSH,21693,Aerial,Truck
+517,OSHKOSH,8260,Airport,Truck
+517,OSHKOSH,21694,Ambulance,Truck
+517,OSHKOSH,15742,Articulated,Truck
+517,OSHKOSH,2196,"Commercial (HEMTT, HET, PLS, LVS) Series",Truck
+517,OSHKOSH,2198,Commercial Phoenix Series,Truck
+517,OSHKOSH,8261,Concrete,Truck
+517,OSHKOSH,2201,D.E. - Refuse (Deisel-electric),Truck
+517,OSHKOSH,8267,Defense - Heavy,Truck
+517,OSHKOSH,8265,Defense - Light,Truck
+517,OSHKOSH,8266,Defense - Medium,Truck
+517,OSHKOSH,2189,F / M911 Series,Truck
+517,OSHKOSH,2188,FF Series,Truck
+517,OSHKOSH,2199,Front Concrete Mack (FCM),Truck
+517,OSHKOSH,2191,H Series,Truck
+517,OSHKOSH,21696,H-Series,Truck
+517,OSHKOSH,2203,"Hulled (Apha, Bushmaster) Series",Truck
+517,OSHKOSH,2187,J Series,Truck
+517,OSHKOSH,2205,Light (Class 5) Sandcat Series,Truck
+517,OSHKOSH,2204,Light (Class 6) Series,Truck
+517,OSHKOSH,2197,"Medium (Class 7) (New and Reman, MTVR, 5TTR, MTT, FMTV) Series",Truck
+517,OSHKOSH,21690,Military,Truck
+517,OSHKOSH,2194,"Military (HEMTT, HET, PLS, LVS, FMTV) Series",Truck
+517,OSHKOSH,2200,Municipal Patrol Truck (MPT Truck),Truck
+517,OSHKOSH,2202,"New & Reman MTT, 5TTR, M-ATV",Truck
+517,OSHKOSH,33964,NGDV,Truck
+517,OSHKOSH,2193,NK Series,Truck
+517,OSHKOSH,2192,NL Series,Truck
+517,OSHKOSH,6297,Oshkosh,Truck
+517,OSHKOSH,6295,Oshkosh Trailer,Truck
+517,OSHKOSH,2190,P Series,Truck
+517,OSHKOSH,21691,Pumper,Truck
+517,OSHKOSH,15741,Rear Mounted Engine,Truck
+517,OSHKOSH,21697,Recovery,Truck
+517,OSHKOSH,21695,Refuse,Truck
+517,OSHKOSH,21692,Rescue,Truck
+517,OSHKOSH,2186,S Series,Truck
+517,OSHKOSH,20739,Speciality Vehicle,Truck
+517,OSHKOSH,2195,T / P-19 / Striker Series,Truck
+517,OSHKOSH,8263,Tractor,Truck
+517,OSHKOSH,8264,Truck,Truck
+10094,OSPREY CUSTOM 4X4,26050,OC110,Multipurpose Passenger Vehicle (MPV)
+10094,OSPREY CUSTOM 4X4,26050,OC110,Truck
+10094,OSPREY CUSTOM 4X4,26051,OC130,Multipurpose Passenger Vehicle (MPV)
+10094,OSPREY CUSTOM 4X4,26051,OC130,Truck
+10094,OSPREY CUSTOM 4X4,26049,OC90,Multipurpose Passenger Vehicle (MPV)
+5050,OTTAWA BRIMONT CORPORATION,26899,Construction Vehicle,Truck
+5050,OTTAWA BRIMONT CORPORATION,12438,Incomplete Vehicle,Truck
+5050,OTTAWA BRIMONT CORPORATION,12437,Rapid Intervention Wildfire Vehicle,Truck
+5050,OTTAWA BRIMONT CORPORATION,26898,Utility Vehicle,Truck
+5882,OUTABOUT,15328,R.V Classics Inc,Truck
+4767,PAGANI,10444,Huayra,Passenger Car
+4767,PAGANI,36962,Utopia,Passenger Car
+4220,PANOZ,8985,Panoz Roadster,Passenger Car
+5938,PANTHER,15609,Kallista,Passenger Car
+7225,PAS,19534,AMG,Passenger Car
+7225,PAS,19533,GLD,Passenger Car
+7225,PAS,19531,GLS,Passenger Car
+7225,PAS,19532,HSE,Passenger Car
+7225,PAS,19535,LSX,Passenger Car
+2570,PATRIOT ENERGY SERVICES,6399,FF,Truck
+9699,PENSKE,24768,Elite,Truck
+495,PETERBILT,9723,200,Truck
+495,PETERBILT,2796,210,Truck
+495,PETERBILT,2802,220,Truck
+495,PETERBILT,35733,250,Truck
+495,PETERBILT,9727,310,Truck
+495,PETERBILT,2045,320,Truck
+495,PETERBILT,2795,325,Truck
+495,PETERBILT,2043,330,Truck
+495,PETERBILT,2042,335,Truck
+495,PETERBILT,2797,337,Truck
+495,PETERBILT,2789,340,Truck
+495,PETERBILT,2798,348,Truck
+495,PETERBILT,9736,349,Truck
+495,PETERBILT,9734,352,Truck
+495,PETERBILT,9735,353,Truck
+495,PETERBILT,2039,357,Truck
+495,PETERBILT,9737,359,Truck
+495,PETERBILT,2047,362,Truck
+495,PETERBILT,2800,363,Truck
+495,PETERBILT,2790,365,Truck
+495,PETERBILT,2791,367,Truck
+495,PETERBILT,9719,372,Truck
+495,PETERBILT,9717,375,Truck
+495,PETERBILT,9720,376,Truck
+495,PETERBILT,9718,377,Truck
+495,PETERBILT,2040,378,Truck
+495,PETERBILT,2046,379,Truck
+495,PETERBILT,2801,382,Truck
+495,PETERBILT,2792,384,Truck
+495,PETERBILT,2041,385,Truck
+495,PETERBILT,2049,386,Truck
+495,PETERBILT,2048,387,Truck
+495,PETERBILT,2793,388,Truck
+495,PETERBILT,2794,389,Truck
+495,PETERBILT,9738,397,Truck
+495,PETERBILT,9721,476,Truck
+495,PETERBILT,9722,477,Truck
+495,PETERBILT,13786,520,Truck
+495,PETERBILT,32284,535,Truck
+495,PETERBILT,32285,536,Truck
+495,PETERBILT,32286,537,Truck
+495,PETERBILT,32386,548,Truck
+495,PETERBILT,2788,567,Truck
+495,PETERBILT,2787,579,Truck
+495,PETERBILT,2799,587,Truck
+495,PETERBILT,30384,589,Truck
+495,PETERBILT,2044,Medium Duty COE,Truck
+5554,PEUGEOT,14340,405,Passenger Car
+5554,PEUGEOT,14625,504,Passenger Car
+5554,PEUGEOT,14339,505,Passenger Car
+5554,PEUGEOT,14624,604,Passenger Car
+13577,PHOENIX CRUISER,27488,Phoenix Cruiser,Multipurpose Passenger Vehicle (MPV)
+2745,PHOENIX MOTORCARS,6663,Phoenix Motorcars,Passenger Car
+2745,PHOENIX MOTORCARS,6663,Phoenix Motorcars,Truck
+8785,"PHOENIX SPORTS CARS, INC.",22880,"Phoenix Sports Cars, Inc.",Passenger Car
+13578,PHOENIX TRX,27489,Phoenix TRX,Multipurpose Passenger Vehicle (MPV)
+560,PIERCE MANUFACTURING,8340,Aerial,Truck
+560,PIERCE MANUFACTURING,8341,Airport,Truck
+560,PIERCE MANUFACTURING,21698,Ambulance,Truck
+560,PIERCE MANUFACTURING,2873,Arrow XT,Truck
+560,PIERCE MANUFACTURING,21699,Concrete,Truck
+560,PIERCE MANUFACTURING,2874,Custom Contender,Truck
+560,PIERCE MANUFACTURING,2876,Dash,Truck
+560,PIERCE MANUFACTURING,21707,Defense - Heavy,Truck
+560,PIERCE MANUFACTURING,21705,Defense - Light,Truck
+560,PIERCE MANUFACTURING,21706,Defense - Medium,Truck
+560,PIERCE MANUFACTURING,2875,Enforcer,Truck
+560,PIERCE MANUFACTURING,9641,Fixed Cab,Truck
+560,PIERCE MANUFACTURING,21701,H-Series,Truck
+560,PIERCE MANUFACTURING,2877,Impel,Truck
+560,PIERCE MANUFACTURING,2878,Lance,Truck
+560,PIERCE MANUFACTURING,13641,Pierce Mfg,Truck
+560,PIERCE MANUFACTURING,8338,Pumper,Truck
+560,PIERCE MANUFACTURING,2880,Quantum,Truck
+560,PIERCE MANUFACTURING,21704,Recovery,Truck
+560,PIERCE MANUFACTURING,21700,Refuse,Truck
+560,PIERCE MANUFACTURING,8339,Rescue,Truck
+560,PIERCE MANUFACTURING,2879,Saber,Truck
+560,PIERCE MANUFACTURING,9642,Tilt Cab,Truck
+560,PIERCE MANUFACTURING,21702,Tractor,Truck
+560,PIERCE MANUFACTURING,21703,Truck,Truck
+560,PIERCE MANUFACTURING,2881,Velocity,Truck
+5661,PININFARINA,14706,Azzurra,Passenger Car
+2409,PLYMOUTH,14352,Acclaim,Passenger Car
+2409,PLYMOUTH,15089,Arrow,Truck
+2409,PLYMOUTH,6496,Breeze,Passenger Car
+2409,PLYMOUTH,14408,CARAVELLE,Passenger Car
+2409,PLYMOUTH,14761,Champ,Passenger Car
+2409,PLYMOUTH,14353,Colt,Passenger Car
+2409,PLYMOUTH,14410,Conquest,Passenger Car
+2409,PLYMOUTH,14409,GRAN FURY,Passenger Car
+2409,PLYMOUTH,14862,Grand Voyager,Multipurpose Passenger Vehicle (MPV)
+2409,PLYMOUTH,14862,Grand Voyager,Truck
+2409,PLYMOUTH,14398,HORIZON,Passenger Car
+2409,PLYMOUTH,14359,Laser,Passenger Car
+2409,PLYMOUTH,6495,Neon,Passenger Car
+2409,PLYMOUTH,6673,Prowler,Passenger Car
+2409,PLYMOUTH,14407,Reliant,Passenger Car
+2409,PLYMOUTH,14716,Sapporo,Passenger Car
+2409,PLYMOUTH,15088,Scamp,Truck
+2409,PLYMOUTH,14358,Sundance,Passenger Car
+2409,PLYMOUTH,15123,Trailduster,Multipurpose Passenger Vehicle (MPV)
+2409,PLYMOUTH,14406,TURISMO,Passenger Car
+2409,PLYMOUTH,14861,Voyager,Multipurpose Passenger Vehicle (MPV)
+2409,PLYMOUTH,14861,Voyager,Truck
+10224,POLESTAR,26801,Polestar 1,Passenger Car
+10224,POLESTAR,27554,Polestar 2,Passenger Car
+10224,POLESTAR,32388,Polestar 3,Multipurpose Passenger Vehicle (MPV)
+10224,POLESTAR,34853,Polestar 4,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,14335,6000,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,14335,6000,Passenger Car
+536,PONTIAC,22114,Acadian,Passenger Car
+536,PONTIAC,8884,Aztek,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,8838,Bonneville,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,8838,Bonneville,Passenger Car
+536,PONTIAC,22061,Catalina,Passenger Car
+536,PONTIAC,14471,Fiero,Passenger Car
+536,PONTIAC,8986,Firebird,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,8986,Firebird,Passenger Car
+536,PONTIAC,14169,Firefly,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,14169,Firefly,Passenger Car
+536,PONTIAC,4265,G3,Passenger Car
+536,PONTIAC,4259,G5,Passenger Car
+536,PONTIAC,4263,G6,Passenger Car
+536,PONTIAC,4264,G8,Passenger Car
+536,PONTIAC,8840,Grand AM,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,8840,Grand AM,Passenger Car
+536,PONTIAC,22059,Grand Lemans,Passenger Car
+536,PONTIAC,4262,Grand Prix,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,4262,Grand Prix,Passenger Car
+536,PONTIAC,4993,GTO,Passenger Car
+536,PONTIAC,22075,J2000,Passenger Car
+536,PONTIAC,22168,Laurentian,Passenger Car
+536,PONTIAC,14170,Lemans,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,14170,Lemans,Passenger Car
+536,PONTIAC,6109,Matiz,Passenger Car
+536,PONTIAC,33658,Montana,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,4589,Montana SV6,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,14467,Parisienne,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,14467,Parisienne,Passenger Car
+536,PONTIAC,14549,Phoenix,Passenger Car
+536,PONTIAC,4777,Pursuit,Passenger Car
+536,PONTIAC,22106,Safari,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,22106,Safari,Passenger Car
+536,PONTIAC,4260,Solstice,Passenger Car
+536,PONTIAC,9140,Sunbird,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,9140,Sunbird,Passenger Car
+536,PONTIAC,14548,Sunbird 2000,Passenger Car
+536,PONTIAC,22116,Sunburst,Passenger Car
+536,PONTIAC,8839,Sunfire,Passenger Car
+536,PONTIAC,14482,T1000,Passenger Car
+536,PONTIAC,22107,Tempest,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,22107,Tempest,Passenger Car
+536,PONTIAC,4591,Torrent,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,11498,Trans Sport,Multipurpose Passenger Vehicle (MPV)
+536,PONTIAC,2807,Vibe,Passenger Car
+536,PONTIAC,4261,Wave,Passenger Car
+584,PORSCHE,31222,718 Boxster,Passenger Car
+584,PORSCHE,31224,718 Cayman,Passenger Car
+584,PORSCHE,31223,718 Spyder,Passenger Car
+584,PORSCHE,7832,911,Passenger Car
+584,PORSCHE,8022,918,Passenger Car
+584,PORSCHE,13848,924,Passenger Car
+584,PORSCHE,13847,928,Passenger Car
+584,PORSCHE,13846,944,Passenger Car
+584,PORSCHE,14080,968,Passenger Car
+584,PORSCHE,7847,Boxster,Passenger Car
+584,PORSCHE,7895,Cayenne,Multipurpose Passenger Vehicle (MPV)
+584,PORSCHE,7895,Cayenne,Passenger Car
+584,PORSCHE,7900,Cayman,Passenger Car
+584,PORSCHE,8031,Macan,Multipurpose Passenger Vehicle (MPV)
+584,PORSCHE,7994,Panamera,Passenger Car
+584,PORSCHE,28090,Taycan,Passenger Car
+5771,PRECEDENT,15085,Lands,Truck
+2558,PROTECTED VEHICLES,6387,Heavy Mine Protective Vehicle,Truck
+2558,PROTECTED VEHICLES,6385,Light Mine Protective Vehicle,Truck
+2558,PROTECTED VEHICLES,6386,Medium Mine Protective Vehicle,Truck
+11407,QUICKLOADZ,29533,QuickLoadz,Truck
+9961,RAGE,25748,R140RT,Multipurpose Passenger Vehicle (MPV)
+9961,RAGE,25749,R140T,Multipurpose Passenger Vehicle (MPV)
+9961,RAGE,25746,R200RT,Multipurpose Passenger Vehicle (MPV)
+9961,RAGE,25747,R200T,Multipurpose Passenger Vehicle (MPV)
+2830,RAINIER TRUCK AND CHASSIS,29684,Open Model,Truck
+2830,RAINIER TRUCK AND CHASSIS,6774,RT - 1600,Truck
+2830,RAINIER TRUCK AND CHASSIS,6773,RT - 1950,Truck
+2830,RAINIER TRUCK AND CHASSIS,6772,RT - 2600,Truck
+2830,RAINIER TRUCK AND CHASSIS,6771,RT - 3300,Truck
+6265,RALLY SPORT,17377,RS 200,Passenger Car
+6265,RALLY SPORT,17376,RS Cosworth,Passenger Car
+496,RAM,13620,1500,Multipurpose Passenger Vehicle (MPV)
+496,RAM,13620,1500,Truck
+496,RAM,13621,2500,Multipurpose Passenger Vehicle (MPV)
+496,RAM,13621,2500,Truck
+496,RAM,13622,3500,Multipurpose Passenger Vehicle (MPV)
+496,RAM,13622,3500,Truck
+496,RAM,13623,4000,Multipurpose Passenger Vehicle (MPV)
+496,RAM,13623,4000,Truck
+496,RAM,13624,4500,Multipurpose Passenger Vehicle (MPV)
+496,RAM,13624,4500,Truck
+496,RAM,13625,5500,Multipurpose Passenger Vehicle (MPV)
+496,RAM,13625,5500,Truck
+496,RAM,13907,Cargo Van,Multipurpose Passenger Vehicle (MPV)
+496,RAM,13907,Cargo Van,Truck
+496,RAM,13627,ProMaster 1500,Multipurpose Passenger Vehicle (MPV)
+496,RAM,13627,ProMaster 1500,Truck
+496,RAM,13628,ProMaster 2500,Multipurpose Passenger Vehicle (MPV)
+496,RAM,13628,ProMaster 2500,Truck
+496,RAM,13629,ProMaster 3500,Multipurpose Passenger Vehicle (MPV)
+496,RAM,13629,ProMaster 3500,Truck
+496,RAM,2050,Promaster City,Multipurpose Passenger Vehicle (MPV)
+6313,RENAISSANCE,17532,Tropica,Passenger Car
+13647,RENAULT,36428,18i,Passenger Car
+13647,RENAULT,36430,Alliance,Passenger Car
+13647,RENAULT,36434,Encore,Passenger Car
+13647,RENAULT,36429,Fuego,Passenger Car
+13647,RENAULT,36427,LeCar,Passenger Car
+4859,REVOLOGY,11160,M6466,Passenger Car
+12552,RIDE,37889,6F/6R,Truck
+12552,RIDE,37890,8R,Truck
+12552,RIDE,37887,8TT,Truck
+12552,RIDE,37888,8Y,Truck
+2818,RIG WORKS,6759,Rig Works Inc.,Truck
+11921,RIMAC,30772,Nevera,Passenger Car
+11921,RIMAC,37326,Nevera R,Passenger Car
+10887,RIVIAN,29437,EDV,Truck
+10887,RIVIAN,29173,R1S,Multipurpose Passenger Vehicle (MPV)
+10887,RIVIAN,28467,R1T,Truck
+10887,RIVIAN,37617,R2,Multipurpose Passenger Vehicle (MPV)
+10887,RIVIAN,29345,RCV,Truck
+3176,ROCKET SLED MOTORS,11513,GTM Coupe,Passenger Car
+3176,ROCKET SLED MOTORS,11512,Roadster ZR,Passenger Car
+445,ROLLS-ROYCE,14260,Camargue,Passenger Car
+445,ROLLS-ROYCE,9825,Corniche,Passenger Car
+445,ROLLS-ROYCE,25883,Cullinan,Multipurpose Passenger Vehicle (MPV)
+445,ROLLS-ROYCE,10289,Dawn,Passenger Car
+445,ROLLS-ROYCE,27698,Flying Spur,Passenger Car
+445,ROLLS-ROYCE,1690,Ghost,Passenger Car
+445,ROLLS-ROYCE,9826,Park Ward,Passenger Car
+445,ROLLS-ROYCE,1689,Phantom,Passenger Car
+445,ROLLS-ROYCE,9786,Silver Dawn,Passenger Car
+445,ROLLS-ROYCE,9830,Silver Seraph,Passenger Car
+445,ROLLS-ROYCE,9792,Silver Spirit,Passenger Car
+445,ROLLS-ROYCE,9790,Silver Spur,Passenger Car
+445,ROLLS-ROYCE,32329,Spectre,Passenger Car
+445,ROLLS-ROYCE,9795,Touring Limousine,Passenger Car
+445,ROLLS-ROYCE,1691,Wraith,Passenger Car
+11696,ROSENBAUER,30244,Panther,Truck
+11696,ROSENBAUER,30243,RT,Truck
+11696,ROSENBAUER,30245,RTX,Truck
+5299,RPM,37412,Governor,Multipurpose Passenger Vehicle (MPV)
+6263,RS SPIDER,17375,E,Passenger Car
+6263,RS SPIDER,17374,Sport Spider,Passenger Car
+12550,RUF,32844,CTR Anniversary / CTR2 / Turbo R / BTR / RCT,Passenger Car
+12550,RUF,32843,CTR1,Passenger Car
+12550,RUF,32845,CTR3 / RtR / Rt12,Passenger Car
+12550,RUF,32842,SCR / R Spyder / Speedster,Passenger Car
+9610,S.T.I,24059,Badger,Truck
+9610,S.T.I,24060,Buzzard,Truck
+9610,S.T.I,24062,Mole,Truck
+9610,S.T.I,24061,Seagull,Truck
+9610,S.T.I,24063,Seagull Rear Engine,Truck
+572,SAAB,11604,9-2X,Passenger Car
+572,SAAB,2992,9-3,Passenger Car
+572,SAAB,4094,9-4x,Multipurpose Passenger Vehicle (MPV)
+572,SAAB,2993,9-5,Passenger Car
+572,SAAB,4603,9-7X,Multipurpose Passenger Vehicle (MPV)
+572,SAAB,10049,900,Passenger Car
+572,SAAB,10050,9000,Passenger Car
+4355,SALEEN,9157,S7,Passenger Car
+13765,SANTANA,36863,"110"" WB",Multipurpose Passenger Vehicle (MPV)
+13765,SANTANA,37551,88” WB,Multipurpose Passenger Vehicle (MPV)
+13765,SANTANA,36865,"90"" WB",Multipurpose Passenger Vehicle (MPV)
+13157,SANY,34872,EV 650,Truck
+1056,SATURN,4323,Astra,Passenger Car
+1056,SATURN,4336,Aura,Passenger Car
+1056,SATURN,4781,Ion,Passenger Car
+1056,SATURN,8958,L200,Passenger Car
+1056,SATURN,8852,L300,Passenger Car
+1056,SATURN,8995,LS,Passenger Car
+1056,SATURN,10997,LS1,Passenger Car
+1056,SATURN,10998,LS2,Passenger Car
+1056,SATURN,11000,LW1,Passenger Car
+1056,SATURN,10999,LW2,Passenger Car
+1056,SATURN,13757,LW200,Passenger Car
+1056,SATURN,13758,LW300,Passenger Car
+1056,SATURN,4596,Outlook,Multipurpose Passenger Vehicle (MPV)
+1056,SATURN,4964,Relay,Multipurpose Passenger Vehicle (MPV)
+1056,SATURN,8993,SC1,Passenger Car
+1056,SATURN,8994,SC2,Passenger Car
+1056,SATURN,4335,Sky,Passenger Car
+1056,SATURN,8990,SL,Passenger Car
+1056,SATURN,8991,SL1,Passenger Car
+1056,SATURN,8992,SL2,Passenger Car
+1056,SATURN,14186,SL3,Passenger Car
+1056,SATURN,9024,SW1,Passenger Car
+1056,SATURN,9070,SW2,Passenger Car
+1056,SATURN,4595,Vue,Multipurpose Passenger Vehicle (MPV)
+9634,SAW,24201,EQ 3090 6DJ,Truck
+9634,SAW,24202,EQ1090 F 6DJ,Truck
+5899,SCAMMELL,15355,S26,Truck
+12642,SCOUT,33166,Scout1,Multipurpose Passenger Vehicle (MPV)
+12642,SCOUT,33167,Scout2,Multipurpose Passenger Vehicle (MPV)
+12642,SCOUT,33168,ScoutA,Multipurpose Passenger Vehicle (MPV)
+12642,SCOUT,33169,ScoutB,Multipurpose Passenger Vehicle (MPV)
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),25410,002CS,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),25409,002S,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),24969,003C,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),24968,003CS,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),24967,003S,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),24972,004C,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),24971,004CS,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),24970,004S,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),24975,005C,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),24974,005CS,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),24973,005S,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),24978,006C,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),24977,006CS,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),24976,006S,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),25269,007CS,Passenger Car
+9759,SCUDERIA CAMERON GLICKENHAUS (SCG),25270,008S,Passenger Car
+10927,SEAGRAVE,28611,Aerial,Truck
+10927,SEAGRAVE,28615,Chassis Only,Truck
+10927,SEAGRAVE,28603,Construction,Truck
+10927,SEAGRAVE,28605,Crane Carrier,Truck
+10927,SEAGRAVE,31894,Glider,Truck
+10927,SEAGRAVE,28601,Highway Maintenance,Truck
+10927,SEAGRAVE,31891,Ladder,Truck
+10927,SEAGRAVE,28609,Pumper,Truck
+10927,SEAGRAVE,28617,Refuse,Truck
+10927,SEAGRAVE,28613,Truck Tractor,Truck
+10927,SEAGRAVE,28607,Utility,Truck
+5901,SEBRING,38093,3000e,Passenger Car
+5901,SEBRING,38094,3000e-S,Passenger Car
+5901,SEBRING,38092,Coupe,Passenger Car
+5901,SEBRING,38096,Performance Platform,Passenger Car
+5901,SEBRING,38091,Speedster,Passenger Car
+5901,SEBRING,38095,Speedster-S,Passenger Car
+3209,SERVICE KING MANUFACTURING,7312,Drilling Rig,Truck
+3209,SERVICE KING MANUFACTURING,7313,Trailer Rig,Truck
+3209,SERVICE KING MANUFACTURING,7311,Workover Rig,Truck
+9720,SF MOTORS INC.,24881,SF5,Passenger Car
+13402,SHAOLIN BUS,35517,US01,Truck
+13018,SHAY REPRODUCTION,34291,Model A,Passenger Car
+13018,SHAY REPRODUCTION,34292,Thunderbird,Passenger Car
+11832,SHELBY,30569,Cobra,Passenger Car
+11832,SHELBY,33560,GT,Passenger Car
+7288,SIMON-DUPLEX,19620,CONSTRUCTION EQUIPMENT,Truck
+7288,SIMON-DUPLEX,19619,CRASH FIRE RESCUE,Truck
+7288,SIMON-DUPLEX,19617,FIRE/EMERGENCY SERVICE,Truck
+7288,SIMON-DUPLEX,19618,UTILITY,Truck
+13771,SLATE,36895,FN,Multipurpose Passenger Vehicle (MPV)
+13771,SLATE,36895,FN,Truck
+504,SMART,24758,EQ Fortwo,Passenger Car
+504,SMART,10424,Fortwo,Passenger Car
+504,SMART,2114,smart,Passenger Car
+8145,SMIT,21772,Aerial,Truck
+8145,SMIT,21773,Airport,Truck
+8145,SMIT,21774,Ambulance,Truck
+8145,SMIT,21775,Concrete,Truck
+8145,SMIT,21783,Defense - Heavy,Truck
+8145,SMIT,21781,Defense - Light,Truck
+8145,SMIT,21782,Defense - Medium,Truck
+8145,SMIT,21777,H-Series,Truck
+8145,SMIT,21770,Pumper,Truck
+8145,SMIT,21776,Refuse,Truck
+8145,SMIT,21771,Rescue,Truck
+8145,SMIT,21778,Tractor,Truck
+8145,SMIT,21779,Truck,Truck
+3757,SMITH ELECTRIC VEHICLES,8224,SMITH ELECTRIC VEHICLES,Truck
+9509,"SNOWBLAST-SICARD, INC.",23776,"Snowblast-Sicard, Inc.",Truck
+4410,SOLECTRIA,18416,Citivan,Truck
+4410,SOLECTRIA,18415,Flash,Multipurpose Passenger Vehicle (MPV)
+4410,SOLECTRIA,11404,Force,Passenger Car
+4410,SOLECTRIA,11403,Sunrise,Passenger Car
+13341,SOUTHFIELD CLASSICS,35368,SC31T,Truck
+10565,SPARTAN FIRE,28735,FC-94,Truck
+10565,SPARTAN FIRE,27762,Gladiator,Truck
+10565,SPARTAN FIRE,34874,Metro Star PL,Truck
+10565,SPARTAN FIRE,27769,METROSTAR,Truck
+5669,SPARTAN MOTORS,14776,Gladiator,Truck
+5669,SPARTAN MOTORS,14777,Metrostar,Truck
+580,SPRINTER (DODGE OR FREIGHTLINER),3120,Sprinter,Multipurpose Passenger Vehicle (MPV)
+580,SPRINTER (DODGE OR FREIGHTLINER),3120,Sprinter,Truck
+3108,SPV,7134,CYN,Multipurpose Passenger Vehicle (MPV)
+3108,SPV,7135,GL,Multipurpose Passenger Vehicle (MPV)
+3108,SPV,7137,GV,Multipurpose Passenger Vehicle (MPV)
+3108,SPV,7136,PV,Multipurpose Passenger Vehicle (MPV)
+3108,SPV,7138,RR,Multipurpose Passenger Vehicle (MPV)
+3766,SPYKER,8254,C12,Passenger Car
+3766,SPYKER,8252,C8,Passenger Car
+3766,SPYKER,8255,D8/D12,Passenger Car
+12771,SSC NORTH AMERICA,33627,Aggressor,Passenger Car
+12771,SSC NORTH AMERICA,33626,Striker,Passenger Car
+12771,SSC NORTH AMERICA,33625,Tuatara,Passenger Car
+6792,STANFORD CUSTOMS,18237,Classic Sedan,Passenger Car
+6792,STANFORD CUSTOMS,18236,Cordova Sedan,Passenger Car
+6792,STANFORD CUSTOMS,18235,Malibu Sedan,Passenger Car
+5555,STERLING MOTOR CAR,31892,825,Passenger Car
+5555,STERLING MOTOR CAR,14349,827,Passenger Car
+9271,STERLING TRUCK,10163,4500 Job Rated,Truck
+9271,STERLING TRUCK,10164,5500 Job Rated,Truck
+9271,STERLING TRUCK,10170,6500 Sportchassis,Truck
+9271,STERLING TRUCK,9610,A9500 series,Truck
+9271,STERLING TRUCK,9600,A9513,Truck
+9271,STERLING TRUCK,9602,A9522,Truck
+9271,STERLING TRUCK,10174,Acterra,Truck
+9271,STERLING TRUCK,10171,Atego 6500,Truck
+9271,STERLING TRUCK,10172,Atego 7500,Truck
+9271,STERLING TRUCK,10173,Atego 8500,Truck
+9271,STERLING TRUCK,10169,Condor,Truck
+9271,STERLING TRUCK,9607,L7500 series,Truck
+9271,STERLING TRUCK,9594,L7501,Truck
+9271,STERLING TRUCK,9608,L8500 series,Truck
+9271,STERLING TRUCK,9595,L8501,Truck
+9271,STERLING TRUCK,9596,L8511,Truck
+9271,STERLING TRUCK,9597,L8513,Truck
+9271,STERLING TRUCK,9609,L9500 series,Truck
+9271,STERLING TRUCK,9598,L9501,Truck
+9271,STERLING TRUCK,9599,L9511,Truck
+9271,STERLING TRUCK,9601,L9513,Truck
+9271,STERLING TRUCK,9603,L9522,Truck
+9271,STERLING TRUCK,10175,LC Series Car Hauler,Truck
+9271,STERLING TRUCK,10165,M5500 Acterra,Truck
+9271,STERLING TRUCK,10166,M6500 Acterra,Truck
+9271,STERLING TRUCK,10167,M7500 Acterra,Truck
+9271,STERLING TRUCK,10168,M8500 Acterra,Truck
+9271,STERLING TRUCK,9612,MB80,Truck
+9271,STERLING TRUCK,9604,SC6000,Truck
+9271,STERLING TRUCK,9605,SC7000,Truck
+9271,STERLING TRUCK,9606,SC8000,Truck
+9271,STERLING TRUCK,9611,ST9500 series,Truck
+9271,STERLING TRUCK,9613,T-2 Low cab Forward,Truck
+5929,STOUTBILT,15598,Sylvania,Truck
+523,SUBARU,24836,Ascent,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,2320,B9 Tribeca,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,2319,Baja,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,14245,Brat,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,14245,Brat,Passenger Car
+523,SUBARU,14245,Brat,Truck
+523,SUBARU,2238,BRZ,Passenger Car
+523,SUBARU,13580,Crosstrek,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,18054,DL,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,18054,DL,Passenger Car
+523,SUBARU,2234,Forester,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,2234,Forester,Passenger Car
+523,SUBARU,18055,GL,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,18055,GL,Passenger Car
+523,SUBARU,18056,GL-10,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,18056,GL-10,Passenger Car
+523,SUBARU,18099,GLF,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,18099,GLF,Passenger Car
+523,SUBARU,2235,Impreza,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,2235,Impreza,Passenger Car
+523,SUBARU,14213,Justy,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,14213,Justy,Passenger Car
+523,SUBARU,2232,Legacy,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,2232,Legacy,Passenger Car
+523,SUBARU,14226,Loyale,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,14226,Loyale,Passenger Car
+523,SUBARU,2233,Outback,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,2233,Outback,Passenger Car
+523,SUBARU,18059,RX,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,18059,RX,Passenger Car
+523,SUBARU,30191,Solterra,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,18081,Standard,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,18081,Standard,Passenger Car
+523,SUBARU,6093,SVX,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,6093,SVX,Passenger Car
+523,SUBARU,37354,Trailseeker,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,37418,Uncharted,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,2237,WRX,Passenger Car
+523,SUBARU,17873,XT,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,17873,XT,Passenger Car
+523,SUBARU,17874,XT6,Multipurpose Passenger Vehicle (MPV)
+523,SUBARU,17874,XT6,Passenger Car
+523,SUBARU,2236,XV CrossTrek,Multipurpose Passenger Vehicle (MPV)
+12400,SUPERCAR SYSTEM,32342,B2,Passenger Car
+5366,SUPERIOR COACHES,13762,Cadillac First Call,Truck
+5366,SUPERIOR COACHES,13761,Cadillac Funeral Car,Truck
+5366,SUPERIOR COACHES,13763,Cadillac Limousine,Truck
+5366,SUPERIOR COACHES,13764,Cadillac Ski Cruiser,Truck
+5366,SUPERIOR COACHES,13774,Mercedes First Call,Truck
+5366,SUPERIOR COACHES,13773,Mercedes Funeral Car,Truck
+5366,SUPERIOR COACHES,13776,Mercedes Limousine,Truck
+5366,SUPERIOR COACHES,13777,Mercedes Ski Cruiser,Truck
+5366,SUPERIOR COACHES,24094,Superior Coaches,Truck
+10211,SUTPHEN,26714,CUSTOM,Truck
+509,SUZUKI,3139,Aerio,Passenger Car
+509,SUZUKI,3156,Equator,Truck
+509,SUZUKI,8564,Esteem,Passenger Car
+509,SUZUKI,6106,Forenza,Passenger Car
+509,SUZUKI,14597,Forsa,Passenger Car
+509,SUZUKI,10291,Grand Vitara,Multipurpose Passenger Vehicle (MPV)
+509,SUZUKI,10292,Grand Vitara XL-7,Multipurpose Passenger Vehicle (MPV)
+509,SUZUKI,3157,Kizashi,Passenger Car
+509,SUZUKI,6107,Reno,Passenger Car
+509,SUZUKI,11605,Samurai,Multipurpose Passenger Vehicle (MPV)
+509,SUZUKI,11605,Samurai,Truck
+509,SUZUKI,8572,Sidekick,Multipurpose Passenger Vehicle (MPV)
+509,SUZUKI,8572,Sidekick,Truck
+509,SUZUKI,8574,Sidekick Sport,Multipurpose Passenger Vehicle (MPV)
+509,SUZUKI,8574,Sidekick Sport,Truck
+509,SUZUKI,6105,Swift,Passenger Car
+509,SUZUKI,3152,SX4,Passenger Car
+509,SUZUKI,10987,Verona,Passenger Car
+509,SUZUKI,8568,Vitara,Multipurpose Passenger Vehicle (MPV)
+509,SUZUKI,8575,X-90,Multipurpose Passenger Vehicle (MPV)
+509,SUZUKI,3143,XL7,Multipurpose Passenger Vehicle (MPV)
+12823,T SERIES LLC,33738,Yard Boss,Truck
+13150,TELO,34861,Mini Truck,Multipurpose Passenger Vehicle (MPV)
+13150,TELO,34861,Mini Truck,Truck
+11633,TENCO,30133,BC (BOOM CARRIER),Truck
+11633,TENCO,30132,DR (DRILL RIG),Truck
+12150,TERBERG BENSCHOP B.V.,31565,YT - Yard Tractor,Truck
+13325,TERBERG TAYLOR,35329,YT193,Truck
+13325,TERBERG TAYLOR,35330,YT223,Truck
+3335,TEREX ADVANCE MIXER,7527,Terex Advance Mixer,Truck
+13724,TERN,36666,L6e,Truck
+13724,TERN,36665,L7e,Truck
+13724,TERN,36664,RC8,Truck
+3378,TERRAFUGIA,7644,Transition,Multipurpose Passenger Vehicle (MPV)
+441,TESLA,38037,Cybercab,Passenger Car
+441,TESLA,33135,Cybertruck,Truck
+441,TESLA,17834,Model 3,Passenger Car
+441,TESLA,1685,Model S,Passenger Car
+441,TESLA,10199,Model X,Multipurpose Passenger Vehicle (MPV)
+441,TESLA,10199,Model X,Passenger Car
+441,TESLA,27027,Model Y,Multipurpose Passenger Vehicle (MPV)
+441,TESLA,27027,Model Y,Passenger Car
+441,TESLA,2071,Roadster,Passenger Car
+441,TESLA,30834,Semi,Truck
+1755,TH!NK,5180,City,Passenger Car
+1755,TH!NK,5179,Neighbor,Passenger Car
+3394,THE VEHICLE PRODUCTION GROUP,7682,MV 1,Multipurpose Passenger Vehicle (MPV)
+535,THOMAS BUILT,27156,TBB,Truck
+3382,TICO MANUFACTURING DIVISION,36291,Pro-eSpotter,Truck
+3382,TICO MANUFACTURING DIVISION,33172,Pro-Spotter,Truck
+3382,TICO MANUFACTURING DIVISION,7649,TICO Standard Terminal Tractor,Truck
+3492,TIGER TRUCK,7794,Champ,Truck
+3492,TIGER TRUCK,7796,Heavy Duty,Truck
+3492,TIGER TRUCK,7795,Medium Duty,Truck
+3492,TIGER TRUCK,7793,Star,Truck
+3492,TIGER TRUCK,22723,Tiger Truck LLC,Truck
+3706,TOTAL ELECTRIC VEHICLES,8143,Electric Stinger,Passenger Car
+3706,TOTAL ELECTRIC VEHICLES,8144,Trilectra XR,Passenger Car
+448,TOYOTA,2216,4Runner,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,2216,4Runner,Truck
+448,TOYOTA,13602,86,Passenger Car
+448,TOYOTA,2465,Avalon,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,2465,Avalon,Passenger Car
+448,TOYOTA,37150,bZ,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,37355,bZ Woodland,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,30041,bZ4X,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,17213,C-HR,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,17213,C-HR,Passenger Car
+448,TOYOTA,2469,Camry,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,2469,Camry,Passenger Car
+448,TOYOTA,2803,Camry Solara,Passenger Car
+448,TOYOTA,3660,Cargo Van,Truck
+448,TOYOTA,3645,Celica,Passenger Car
+448,TOYOTA,2208,Corolla,Passenger Car
+448,TOYOTA,29274,Corolla Cross,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,15800,Corolla iM,Passenger Car
+448,TOYOTA,2466,Corolla Matrix,Passenger Car
+448,TOYOTA,14551,Corona,Passenger Car
+448,TOYOTA,3655,Cressida,Passenger Car
+448,TOYOTA,31077,Crown,Passenger Car
+448,TOYOTA,34866,Crown Signia,Passenger Car
+448,TOYOTA,3650,Echo,Passenger Car
+448,TOYOTA,3155,FCHV-adv,Passenger Car
+448,TOYOTA,2463,FJ Cruiser,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,31079,GR Corolla,Passenger Car
+448,TOYOTA,29364,GR86,Passenger Car
+448,TOYOTA,32304,Grand Highlander,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,2213,Highlander,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,2211,Land Cruiser,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,2211,Land Cruiser,Truck
+448,TOYOTA,10198,Mirai,Passenger Car
+448,TOYOTA,3648,MR2,Passenger Car
+448,TOYOTA,3649,Paseo,Passenger Car
+448,TOYOTA,14263,Pick-Up,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,14263,Pick-Up,Passenger Car
+448,TOYOTA,14263,Pick-Up,Truck
+448,TOYOTA,9373,Previa,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,2209,Prius,Passenger Car
+448,TOYOTA,13823,Prius C,Passenger Car
+448,TOYOTA,21950,Prius Prime (PHEV),Passenger Car
+448,TOYOTA,13822,Prius V,Passenger Car
+448,TOYOTA,2217,RAV4,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,28070,RAV4 Prime (PHEV),Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,2315,Scion FR-S,Passenger Car
+448,TOYOTA,13603,Scion iA,Passenger Car
+448,TOYOTA,11501,Scion iM,Passenger Car
+448,TOYOTA,10241,Scion iQ,Passenger Car
+448,TOYOTA,2207,Scion tC,Passenger Car
+448,TOYOTA,2206,Scion xA,Passenger Car
+448,TOYOTA,2210,Scion xB,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,2933,Scion xD,Passenger Car
+448,TOYOTA,2827,Sequoia,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,2468,Sienna,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,14510,Starlet,Passenger Car
+448,TOYOTA,3647,Supra,Passenger Car
+448,TOYOTA,9374,T100,Truck
+448,TOYOTA,2223,Tacoma,Truck
+448,TOYOTA,3644,Tercel,Passenger Car
+448,TOYOTA,2467,Tundra,Truck
+448,TOYOTA,14264,Van,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,14264,Van,Truck
+448,TOYOTA,3005,Venza,Multipurpose Passenger Vehicle (MPV)
+448,TOYOTA,2464,Yaris,Passenger Car
+448,TOYOTA,24949,Yaris iA,Passenger Car
+3674,TRANSPOWER,8074,ElecTruck,Truck
+3674,TRANSPOWER,26544,ElecTruck ER,Truck
+3674,TRANSPOWER,27196,OB,Truck
+3674,TRANSPOWER,27195,OS,Truck
+3674,TRANSPOWER,27194,OT,Truck
+5953,TRIDENT MOTOR,15654,M-25,Truck
+565,TRIUMPH,14711,TR7,Passenger Car
+565,TRIUMPH,14712,TR8,Passenger Car
+7976,TRUCK EQUIPMENT CORPORATION(TEC),21350,MVE 8000,Truck
+6069,UCC,15900,32,Passenger Car
+6069,UCC,15899,427,Passenger Car
+6069,UCC,15901,53,Passenger Car
+518,UD,15413,3000HD,Truck
+518,UD,15536,CLA,Truck
+518,UD,15535,CMA,Truck
+518,UD,15408,CP,Truck
+518,UD,15537,CPB,Truck
+518,UD,15538,CPC,Truck
+518,UD,15486,UD1100,Truck
+518,UD,5414,UD1200,Truck
+518,UD,2328,UD1300,Truck
+518,UD,2329,UD1400,Truck
+518,UD,5421,UD1800,Truck
+518,UD,2330,UD1800 CS,Truck
+518,UD,2331,UD1800 HD,Truck
+518,UD,2332,UD2000,Truck
+518,UD,2333,UD2300,Truck
+518,UD,2334,UD2600,Truck
+518,UD,15411,UD2800,Truck
+518,UD,5459,UD3000,Truck
+518,UD,2335,UD3300,Truck
+518,UD,15487,UD550T,Truck
+518,UD,15414,UD600T,Truck
+3583,UKEYCHEYMA,8386,Jopi,Multipurpose Passenger Vehicle (MPV)
+3583,UKEYCHEYMA,8462,Jupiter,Truck
+3583,UKEYCHEYMA,8385,MONOM,Passenger Car
+3583,UKEYCHEYMA,8384,ONO,Passenger Car
+3583,UKEYCHEYMA,8453,U-1500 Single Rear Wheels,Truck
+3583,UKEYCHEYMA,8454,U-2500 Single Rear Wheels,Truck
+3583,UKEYCHEYMA,8457,U-3500 Dual Rear Wheels,Truck
+3583,UKEYCHEYMA,8455,U-3500 Single Rear Wheels,Truck
+3583,UKEYCHEYMA,8458,U-4500 Dual Rear Wheels,Truck
+3583,UKEYCHEYMA,8456,U-4500 Single Rear Wheels,Truck
+9776,US SPECIALTY VEHICLES LLC,25102,GP,Multipurpose Passenger Vehicle (MPV)
+9776,US SPECIALTY VEHICLES LLC,25101,GX,Multipurpose Passenger Vehicle (MPV)
+9776,US SPECIALTY VEHICLES LLC,25100,XT,Multipurpose Passenger Vehicle (MPV)
+7017,USA MOTOR CORPORATION,18648,14' model,Truck
+7017,USA MOTOR CORPORATION,18649,17' model,Truck
+12329,USA MPV CO,32128,Craggy,Multipurpose Passenger Vehicle (MPV)
+5780,UTILIMASTER MOTOR CORPORATION,15136,Aeromate,Truck
+5780,UTILIMASTER MOTOR CORPORATION,28954,Chassis Only,Truck
+9250,VECTOR AEROMOTIVE CORPORATION,23486,Vector,Passenger Car
+13393,VECTOR MIXER,35468,10420,Truck
+13393,VECTOR MIXER,35469,10421,Truck
+13393,VECTOR MIXER,35470,10422,Truck
+13393,VECTOR MIXER,35471,10423,Truck
+13393,VECTOR MIXER,35472,10424,Truck
+13393,VECTOR MIXER,35473,10425,Truck
+13393,VECTOR MIXER,35474,10457,Truck
+12740,VEOLECTRA,33547,Class 3,Multipurpose Passenger Vehicle (MPV)
+12292,"VIA MOTORS, INC.",32031,"VIA MOTORS, INC.",Truck
+11366,VINFAST,31508,VF 6,Multipurpose Passenger Vehicle (MPV)
+11366,VINFAST,31507,VF 7,Multipurpose Passenger Vehicle (MPV)
+11366,VINFAST,30336,VF 8,Multipurpose Passenger Vehicle (MPV)
+11366,VINFAST,30337,VF 9,Multipurpose Passenger Vehicle (MPV)
+5760,VINTAGE AUTO,15040,SS100,Passenger Car
+5760,VINTAGE AUTO,15039,XK120,Passenger Car
+10029,VINTAGE CRUISER,25904,LC40-R,Passenger Car
+10029,VINTAGE CRUISER,25905,LC44-R,Passenger Car
+10029,VINTAGE CRUISER,25906,LC45-R,Passenger Car
+10029,VINTAGE CRUISER,25907,LC47-R,Passenger Car
+10029,VINTAGE CRUISER,25899,LC78-R,Passenger Car
+10029,VINTAGE CRUISER,25898,LC79-R,Passenger Car
+10030,VINTAGE MICROBUS,25903,KOMBI CAMPER T2-R,Passenger Car
+10030,VINTAGE MICROBUS,25902,KOMBI TRANSPORTER T2-R,Passenger Car
+10031,VINTAGE ROVER,25900,LRD110-R,Passenger Car
+10031,VINTAGE ROVER,25901,LRD90-R,Passenger Car
+5965,VIRONEX,15669,178,Truck
+5965,VIRONEX,15671,178 Tag,Truck
+5965,VIRONEX,15670,198,Truck
+5965,VIRONEX,15666,208,Truck
+5965,VIRONEX,15672,208 Tag,Truck
+5965,VIRONEX,15667,212,Truck
+5965,VIRONEX,15674,212 Tag,Truck
+5965,VIRONEX,15668,220,Truck
+5965,VIRONEX,15673,220 Tag,Truck
+3440,VISION INDUSTRIES,11402,SZR,Passenger Car
+482,VOLKSWAGEN,25871,Arteon,Passenger Car
+482,VOLKSWAGEN,17618,Atlas,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,27124,Atlas Cross Sport,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,8119,Beetle,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,8119,Beetle,Passenger Car
+482,VOLKSWAGEN,8460,Cabrio,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,8460,Cabrio,Passenger Car
+482,VOLKSWAGEN,8460,Cabrio,Truck
+482,VOLKSWAGEN,14216,CABRIOLET,Passenger Car
+482,VOLKSWAGEN,8121,CC,Passenger Car
+482,VOLKSWAGEN,8053,Corrado,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,8053,Corrado,Passenger Car
+482,VOLKSWAGEN,8053,Corrado,Truck
+482,VOLKSWAGEN,14568,Dasher,Passenger Car
+482,VOLKSWAGEN,8118,e-Golf,Passenger Car
+482,VOLKSWAGEN,4167,Eos,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,4167,Eos,Passenger Car
+482,VOLKSWAGEN,8055,EuroVan,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,8055,EuroVan,Passenger Car
+482,VOLKSWAGEN,8055,EuroVan,Truck
+482,VOLKSWAGEN,14217,FOX,Passenger Car
+482,VOLKSWAGEN,26088,GLI,Passenger Car
+482,VOLKSWAGEN,3133,Golf,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,3133,Golf,Passenger Car
+482,VOLKSWAGEN,24230,Golf Alltrack,Passenger Car
+482,VOLKSWAGEN,13670,Golf GTI,Passenger Car
+482,VOLKSWAGEN,8051,Golf III,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,8051,Golf III,Passenger Car
+482,VOLKSWAGEN,8051,Golf III,Truck
+482,VOLKSWAGEN,13844,Golf R,Passenger Car
+482,VOLKSWAGEN,5059,Golf SportWagen,Passenger Car
+482,VOLKSWAGEN,3140,GTI,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,3140,GTI,Passenger Car
+482,VOLKSWAGEN,3140,GTI,Truck
+482,VOLKSWAGEN,35143,ID. Buzz,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,28219,ID.4,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,3137,Jetta,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,3137,Jetta,Passenger Car
+482,VOLKSWAGEN,3137,Jetta,Truck
+482,VOLKSWAGEN,29681,Jetta GLI,Passenger Car
+482,VOLKSWAGEN,8364,Jetta SportWagen,Passenger Car
+482,VOLKSWAGEN,3142,Jetta Wagon,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,3142,Jetta Wagon,Passenger Car
+482,VOLKSWAGEN,14569,KOMBI,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,3134,Passat,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,3134,Passat,Passenger Car
+482,VOLKSWAGEN,3134,Passat,Truck
+482,VOLKSWAGEN,3135,Phaeton,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,3135,Phaeton,Passenger Car
+482,VOLKSWAGEN,14261,Quantum,Passenger Car
+482,VOLKSWAGEN,3141,R32,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,3141,R32,Passenger Car
+482,VOLKSWAGEN,4084,Rabbit,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,4084,Rabbit,Passenger Car
+482,VOLKSWAGEN,4084,Rabbit,Truck
+482,VOLKSWAGEN,1951,Routan,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,1951,Routan,Truck
+482,VOLKSWAGEN,14262,Scirocco,Passenger Car
+482,VOLKSWAGEN,28652,Taos,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,8151,Tiguan,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,24247,Tiguan Limited,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,3136,Touareg,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,3136,Touareg,Passenger Car
+482,VOLKSWAGEN,14266,Vanagon,Multipurpose Passenger Vehicle (MPV)
+482,VOLKSWAGEN,14266,Vanagon,Truck
+13156,VOLTZ,34871,Macizo,Truck
+485,VOLVO,14118,240 Series,Passenger Car
+485,VOLVO,14659,260 Series,Passenger Car
+485,VOLVO,14119,740 Series,Passenger Car
+485,VOLVO,14121,760 Series,Passenger Car
+485,VOLVO,14120,780 Series,Passenger Car
+485,VOLVO,9343,850 Series,Passenger Car
+485,VOLVO,9341,940 Series,Passenger Car
+485,VOLVO,9342,960 Series,Passenger Car
+485,VOLVO,3144,C30,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,3144,C30,Passenger Car
+485,VOLVO,28818,C40,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,3129,C70,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,3129,C70,Passenger Car
+485,VOLVO,28490,C70 / C30,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,28490,C70 / C30,Passenger Car
+485,VOLVO,14135,Cab Behind Engine,Truck
+485,VOLVO,14126,Cab Over Engine HT,Truck
+485,VOLVO,14127,Cab Over Engine LT,Truck
+485,VOLVO,34313,EC40,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,34308,EX30,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,36146,EX30 CC,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,34314,EX40,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,37967,EX60,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,34309,EX90,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,14130,F12 w/F7 Cab,Truck
+485,VOLVO,14131,F6 w/F7 Cab,Truck
+485,VOLVO,3127,S40,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,3127,S40,Passenger Car
+485,VOLVO,1959,S60,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,1959,S60,Passenger Car
+485,VOLVO,10208,S60CC,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,10208,S60CC,Passenger Car
+485,VOLVO,14125,S70,Passenger Car
+485,VOLVO,1960,S80,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,1960,S80,Passenger Car
+485,VOLVO,13798,S90,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,13798,S90,Passenger Car
+485,VOLVO,14124,V40,Passenger Car
+485,VOLVO,3128,V50,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,3128,V50,Passenger Car
+485,VOLVO,1961,V60,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,1961,V60,Passenger Car
+485,VOLVO,10206,V60CC,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,10206,V60CC,Passenger Car
+485,VOLVO,3130,V70,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,3130,V70,Passenger Car
+485,VOLVO,13799,V90,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,13799,V90,Passenger Car
+485,VOLVO,13800,V90CC,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,13800,V90CC,Passenger Car
+485,VOLVO,27152,VS,Truck
+485,VOLVO,27151,VT,Truck
+485,VOLVO,23714,XC40,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,1962,XC60,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,1962,XC60,Passenger Car
+485,VOLVO,1963,XC70,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,1963,XC70,Passenger Car
+485,VOLVO,3132,XC90,Multipurpose Passenger Vehicle (MPV)
+485,VOLVO,3132,XC90,Passenger Car
+487,VOLVO TRUCK,9361,ACL,Truck
+487,VOLVO TRUCK,9365,CACL,Truck
+487,VOLVO TRUCK,14104,CNE,Truck
+487,VOLVO TRUCK,14107,CNR,Truck
+487,VOLVO TRUCK,9367,CWG,Truck
+487,VOLVO TRUCK,9366,FE,Truck
+487,VOLVO TRUCK,3110,FM10,Truck
+487,VOLVO TRUCK,9376,FML,Truck
+487,VOLVO TRUCK,14105,NE,Truck
+487,VOLVO TRUCK,9371,NE42,Truck
+487,VOLVO TRUCK,9368,NE64,Truck
+487,VOLVO TRUCK,14106,NR,Truck
+487,VOLVO TRUCK,9369,NR64,Truck
+487,VOLVO TRUCK,1968,VAH,Truck
+487,VOLVO TRUCK,1965,VHD,Truck
+487,VOLVO TRUCK,9370,VN,Truck
+487,VOLVO TRUCK,9375,VNC,Truck
+487,VOLVO TRUCK,1967,VNL,Truck
+487,VOLVO TRUCK,33584,VNL (4),Truck
+487,VOLVO TRUCK,1966,VNM,Truck
+487,VOLVO TRUCK,15808,VNR,Truck
+487,VOLVO TRUCK,35479,VNR (4),Truck
+487,VOLVO TRUCK,1969,VNX,Truck
+487,VOLVO TRUCK,38413,VNX (4),Truck
+487,VOLVO TRUCK,3108,VT,Truck
+487,VOLVO TRUCK,9360,WAH,Truck
+487,VOLVO TRUCK,9363,WCA,Truck
+487,VOLVO TRUCK,9356,WG,Truck
+487,VOLVO TRUCK,9359,WHEB,Truck
+487,VOLVO TRUCK,9354,WHL,Truck
+487,VOLVO TRUCK,9358,WHLB,Truck
+487,VOLVO TRUCK,9357,WHR,Truck
+487,VOLVO TRUCK,9364,WIA,Truck
+487,VOLVO TRUCK,9353,WX,Truck
+487,VOLVO TRUCK,9355,WXLL,Truck
+487,VOLVO TRUCK,9362,WXLM,Truck
+487,VOLVO TRUCK,9377,WXR,Truck
+3540,WARHAWK PERFORMANCE,27142,Willys Coupe,Passenger Car
+3540,WARHAWK PERFORMANCE,7878,Willys Pickup,Truck
+3616,WAUSAU EQUIPMENT COMPANY,8000,SnoDozer,Truck
+4512,WESTERN STAR,11151,3700,Truck
+4512,WESTERN STAR,11153,3800,Truck
+4512,WESTERN STAR,9574,4700,Truck
+4512,WESTERN STAR,30717,47X Chassis,Truck
+4512,WESTERN STAR,30720,47X RHD Chassis,Truck
+4512,WESTERN STAR,9575,4800,Truck
+4512,WESTERN STAR,30722,48X RHD Chassis,Truck
+4512,WESTERN STAR,9571,4900,Truck
+4512,WESTERN STAR,11152,4900E,Truck
+4512,WESTERN STAR,30718,49X Chassis,Truck
+4512,WESTERN STAR,30721,49X RHD Chassis,Truck
+4512,WESTERN STAR,9576,5700,Truck
+4512,WESTERN STAR,30719,57X Chassis,Truck
+4512,WESTERN STAR,11154,5800,Truck
+4512,WESTERN STAR,9572,5900,Truck
+4512,WESTERN STAR,9573,6900,Truck
+4512,WESTERN STAR,11155,LSVW,Truck
+4512,WESTERN STAR,25261,New 4700 Chassis,Truck
+4512,WESTERN STAR,25262,New 4800 Chassis,Truck
+4512,WESTERN STAR,25263,New 4900 Chassis,Truck
+4512,WESTERN STAR,11156,Warrior,Truck
+9376,WESTFALL MOTORS CORP.,23638,GT Model,Passenger Car
+3804,WHEATRIDGE,8298,Patriot COE,Truck
+3804,WHEATRIDGE,27141,Strip Chassis,Truck
+5396,WHITE,13933,Conventional Long,Truck
+5396,WHITE,13932,Conventional Medium,Truck
+5396,WHITE,13931,Conventional Short,Truck
+5396,WHITE,13947,Conventional Sleeper Long,Truck
+5396,WHITE,13946,Conventional Sleeper Medium,Truck
+5396,WHITE,13945,Conventional Sleeper Short,Truck
+5396,WHITE,13937,High Cab Over Long,Truck
+5396,WHITE,13936,High Cab Over Medium,Truck
+5396,WHITE,13935,High Cab Over Short,Truck
+5396,WHITE,13934,Low Cab Over,Truck
+5426,WHITEGMC,14072,ACL,Truck
+5426,WHITEGMC,14071,ACM,Truck
+5426,WHITEGMC,14073,AT,Truck
+5426,WHITEGMC,14096,CACL,Truck
+5426,WHITEGMC,14101,CNR,Truck
+5426,WHITEGMC,14098,CWG,Truck
+5426,WHITEGMC,14074,DK,Truck
+5426,WHITEGMC,14070,DS,Truck
+5426,WHITEGMC,14097,FE,Truck
+5426,WHITEGMC,14099,NE,Truck
+5426,WHITEGMC,14100,NR,Truck
+5426,WHITEGMC,14069,WB,Truck
+5426,WHITEGMC,14075,WCA,Truck
+5426,WHITEGMC,14063,WCL,Truck
+5426,WHITEGMC,14062,WCM,Truck
+5426,WHITEGMC,14061,WCS,Truck
+5426,WHITEGMC,14102,WHEB,Truck
+5426,WHITEGMC,14068,WHL,Truck
+5426,WHITEGMC,14095,WHLB,Truck
+5426,WHITEGMC,14066,WHM,Truck
+5426,WHITEGMC,14094,WHR,Truck
+5426,WHITEGMC,14065,WHS,Truck
+5426,WHITEGMC,14076,WIA,Truck
+5426,WHITEGMC,14079,WIL,Truck
+5426,WHITEGMC,14078,WIM,Truck
+5426,WHITEGMC,14077,WIS,Truck
+13151,WINDROSE TECHNOLOGY,34862,Tractor,Truck
+4543,WINNEBAGO,12800,200,Multipurpose Passenger Vehicle (MPV)
+4543,WINNEBAGO,18767,All-Purpose Van,Multipurpose Passenger Vehicle (MPV)
+4543,WINNEBAGO,9644,Class C,Multipurpose Passenger Vehicle (MPV)
+4543,WINNEBAGO,18768,Incomplete,Multipurpose Passenger Vehicle (MPV)
+4543,WINNEBAGO,24090,R00,Multipurpose Passenger Vehicle (MPV)
+4543,WINNEBAGO,28981,Recreational Trailer,Multipurpose Passenger Vehicle (MPV)
+4543,WINNEBAGO,18766,Walk-in Van,Multipurpose Passenger Vehicle (MPV)
+525,WORKHORSE,2750,1 Ton Nominal,Truck
+525,WORKHORSE,2749,3/4 Ton Nominal,Truck
+525,WORKHORSE,16313,E-100 All Electric,Truck
+525,WORKHORSE,16312,E-GEN Plug In Hybrid,Truck
+525,WORKHORSE,31095,Electric Drive Chassis,Truck
+525,WORKHORSE,2757,FE20,Truck
+525,WORKHORSE,2747,LF72,Truck
+525,WORKHORSE,2752,P32,Truck
+525,WORKHORSE,2751,P42,Truck
+525,WORKHORSE,2755,R20,Truck
+525,WORKHORSE,2758,R26,Truck
+525,WORKHORSE,2756,RE21,Truck
+525,WORKHORSE,2745,W18,Truck
+525,WORKHORSE,2748,W22,Truck
+525,WORKHORSE,2743,W24,Truck
+525,WORKHORSE,31091,W3,Truck
+525,WORKHORSE,31092,W4,Truck
+525,WORKHORSE,2744,W42,Truck
+525,WORKHORSE,31093,W5,Truck
+525,WORKHORSE,2753,W52,Truck
+525,WORKHORSE,32543,W56,Truck
+525,WORKHORSE,32544,W56HD,Truck
+525,WORKHORSE,31094,W6,Truck
+525,WORKHORSE,2746,W62,Truck
+525,WORKHORSE,2754,W82,Truck
+525,WORKHORSE,2642,WA002,Truck
+525,WORKHORSE,2641,WA005,Truck
+525,WORKHORSE,2945,WA012,Truck
+4442,WORLD TRANSPORT AUTHORITY,9278,World Transport Authority,Multipurpose Passenger Vehicle (MPV)
+10266,XOS,30781,CC,Truck
+10266,XOS,30783,HDXT,Truck
+10266,XOS,30782,MDXT,Truck
+10266,XOS,31495,SA,Truck
+10266,XOS,30780,SA01,Truck
+10266,XOS,31494,SV,Truck
+10266,XOS,27075,SV01,Truck
+10266,XOS,30778,SV05,Truck
+10266,XOS,30779,SV06,Truck
+4451,YESTER YEAR AUTO,27131,Bucket,Passenger Car
+4451,YESTER YEAR AUTO,27127,Cabriolet,Passenger Car
+4451,YESTER YEAR AUTO,27130,Club Pickup,Passenger Car
+4451,YESTER YEAR AUTO,27125,Cobra,Passenger Car
+4451,YESTER YEAR AUTO,27128,Coupe,Passenger Car
+4451,YESTER YEAR AUTO,27129,Delivery,Passenger Car
+4451,YESTER YEAR AUTO,9309,Vicky,Passenger Car
+4451,YESTER YEAR AUTO,27126,Willys,Passenger Car
+5553,YUGO,24189,"102, GV",Passenger Car
+5553,YUGO,14333,Yugo 45,Passenger Car
+5553,YUGO,15158,Yugo 55,Passenger Car
+5553,YUGO,14334,Yugo 65,Passenger Car
+13271,ZEEKR,35222,RT,Passenger Car
+5327,ZELIGSON,13794,Zeligson,Truck
+13392,ZM TRUCKS,36525,ZM15,Truck
+13392,ZM TRUCKS,35748,ZM37,Truck
+13392,ZM TRUCKS,35466,ZM4,Truck
+13392,ZM TRUCKS,35467,ZM8,Truck
+11938,ZOOX,30837,Zoox,Passenger Car
+11713,ZZKNOWN,30289,KN,Truck
