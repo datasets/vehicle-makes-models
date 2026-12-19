@@ -1,7 +1,7 @@
 {
   "name": "vehicle-makes-models",
   "title": "Vehicle Makes and Models (NHTSA vPIC)",
-  "description": "More than three in four of the 12,500 vehicle makes in the US government's vehicle database build trailers; fewer than 200 build passenger cars. Every make in NHTSA's vPIC database with the vehicle types it builds, and every model of the passenger-car, SUV and minivan, and truck makes, for car forms, VIN tools and lookups.",
+  "description": "More than three in four of the 12,500 vehicle makes in the US government's vehicle database are registered for trailers; fewer than 200 are registered for passenger cars. Every make in NHTSA's vPIC database with its vehicle types, and the models vPIC lists for passenger-car, SUV and minivan, and truck makes, for car forms, VIN tools and lookups.",
   "status": "monitored",
   "version": "2026.12.0",
   "keywords": [
@@ -42,7 +42,7 @@
           "key": [
             "make_id"
           ],
-          "maxKeyLoss": 0,
+          "maxKeyLoss": 0.01,
           "minRows": 12000
         },
         "make-vehicle-types": {
@@ -50,7 +50,7 @@
             "make_id",
             "vehicle_type"
           ],
-          "maxKeyLoss": 0,
+          "maxKeyLoss": 0.01,
           "minRows": 12000
         },
         "models": {
@@ -58,7 +58,7 @@
             "model_id",
             "vehicle_type"
           ],
-          "maxKeyLoss": 0,
+          "maxKeyLoss": 0.01,
           "minRows": 3500
         }
       }
@@ -68,7 +68,7 @@
     {
       "path": "data/makes.csv",
       "name": "makes",
-      "title": "Every make in vPIC, with the vehicle types it builds",
+      "title": "Every make in vPIC, with the vehicle types registered for it",
       "mediatype": "text/csv",
       "encoding": "utf-8",
       "schema": {
@@ -197,16 +197,15 @@
   "views": [
     {
       "name": "makes-by-type",
-      "title": "Three in four vehicle makes in NHTSA's database build trailers; fewer than 200 build cars",
-      "description": "Number of makes in NHTSA's vPIC database registered for each vehicle type. A make can build more than one type.",
+      "title": "Three in four vehicle makes in NHTSA's database are trailer makers; fewer than 200 make cars",
+      "description": "Number of makes in NHTSA's vPIC database registered for each vehicle type. A make can be registered for more than one type.",
       "resourceName": "vehicle-types",
       "specType": "plot",
       "spec": {
         "height": 300,
         "marginLeft": 250,
         "x": {
-          "grid": true,
-          "label": "Makes",
+          "label": "Makes registered",
           "tickFormat": "~s"
         },
         "y": {

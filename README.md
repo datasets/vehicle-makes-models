@@ -1,22 +1,22 @@
-More than three in four of the 12,500 vehicle makes in the US government's vehicle database build trailers; fewer than 200 build passenger cars. This dataset has every make in the National Highway Traffic Safety Administration's vPIC database with the vehicle types it builds, and every model of the passenger-car, multipurpose (SUV and minivan) and truck makes: a ready-made list for car forms, VIN tools and lookups.
+More than three in four of the 12,500 vehicle makes in the US government's vehicle database are registered for trailers; fewer than 200 are registered for passenger cars. This dataset has every make in the National Highway Traffic Safety Administration's vPIC database with its vehicle types, and the models vPIC lists for passenger-car, multipurpose (SUV and minivan) and truck makes: a ready-made list for car forms, VIN tools and lookups.
 
 ## What stands out
 
-- **Mostly trailers.** 9,657 of the 12,491 makes are registered for trailers, and 9,585 build nothing else. Motorcycles come next, with 1,722 makes.
+- **Mostly trailers.** 9,657 of the 12,491 makes are registered for trailers, and 9,585 are registered for nothing else. Motorcycles come next, with 1,722 makes.
 - **Few carmakers.** 195 makes are registered for passenger cars, 111 for SUVs and minivans (multipurpose passenger vehicles) and 208 for trucks.
 
 ## Data
 
 - `data/makes.csv`: every make in vPIC, with the vehicle types registered for it.
 - `data/make-vehicle-types.csv`: one row per make and vehicle type.
-- `data/models.csv`: every model of the passenger-car, multipurpose-vehicle and truck makes, by vehicle type.
+- `data/models.csv`: the models vPIC lists for passenger-car, multipurpose-vehicle and truck makes, by vehicle type (a few makes list none).
 - `data/vehicle-types.csv`: the number of makes for each vehicle type.
 
 ## Caveats
 
 - **Models are as manufacturers name them.** Some list trims or engine versions as separate models (BMW lists 142 passenger-car models), so model counts do not compare across makes.
 - **Trucks include heavy trucks.** vPIC's Truck type covers pickups as well as tractor units (Freightliner, Peterbilt).
-- **124 makes have no vehicle type** in vPIC.
+- **Registered, not necessarily active.** vPIC lists makes registered for vehicle identification numbers, including defunct ones (Datsun, DeLorean), one-offs and near-duplicates; 124 makes have no vehicle type.
 
 ## Source and licence
 

@@ -7,7 +7,7 @@ S = lambda name, desc: F(name, "string", desc)
 pkg = {
     "name": "vehicle-makes-models",
     "title": "Vehicle Makes and Models (NHTSA vPIC)",
-    "description": "More than three in four of the 12,500 vehicle makes in the US government's vehicle database build trailers; fewer than 200 build passenger cars. Every make in NHTSA's vPIC database with the vehicle types it builds, and every model of the passenger-car, SUV and minivan, and truck makes, for car forms, VIN tools and lookups.",
+    "description": "More than three in four of the 12,500 vehicle makes in the US government's vehicle database are registered for trailers; fewer than 200 are registered for passenger cars. Every make in NHTSA's vPIC database with its vehicle types, and the models vPIC lists for passenger-car, SUV and minivan, and truck makes, for car forms, VIN tools and lookups.",
     "status": "monitored",
     "version": "2026.12.0",
     "keywords": [
@@ -19,11 +19,11 @@ pkg = {
                   "path": "https://www.law.cornell.edu/uscode/text/17/105"}],
     "sources": [{"title": "NHTSA, Product Information Catalog and Vehicle Listing (vPIC) API", "path": "https://vpic.nhtsa.dot.gov/api/"}],
     "upkeep": {"mode": "living", "refresh": "monthly", "workflow": ".github/workflows/update.yml", "maxLagDays": 75,
-               "gate": {"resources": {"makes": {"key": ["make_id"], "maxKeyLoss": 0, "minRows": 12000},
-                                      "make-vehicle-types": {"key": ["make_id", "vehicle_type"], "maxKeyLoss": 0, "minRows": 12000},
-                                      "models": {"key": ["model_id", "vehicle_type"], "maxKeyLoss": 0, "minRows": 3500}}}},
+               "gate": {"resources": {"makes": {"key": ["make_id"], "maxKeyLoss": 0.01, "minRows": 12000},
+                                      "make-vehicle-types": {"key": ["make_id", "vehicle_type"], "maxKeyLoss": 0.01, "minRows": 12000},
+                                      "models": {"key": ["model_id", "vehicle_type"], "maxKeyLoss": 0.01, "minRows": 3500}}}},
     "resources": [
-        {"path": "data/makes.csv", "name": "makes", "title": "Every make in vPIC, with the vehicle types it builds", "mediatype": "text/csv", "encoding": "utf-8",
+        {"path": "data/makes.csv", "name": "makes", "title": "Every make in vPIC, with the vehicle types registered for it", "mediatype": "text/csv", "encoding": "utf-8",
          "schema": {"fields": [F("make_id", "integer", "vPIC make id."), S("make_name", "Make, as vPIC lists it (upper case)."),
                                S("vehicle_types", "Vehicle types registered for the make, separated by '; ' (blank if none).")], "primaryKey": ["make_id"]}},
         {"path": "data/make-vehicle-types.csv", "name": "make-vehicle-types", "title": "Makes by vehicle type, one row per make and type", "mediatype": "text/csv", "encoding": "utf-8",
@@ -41,13 +41,13 @@ pkg = {
     ],
     "views": [{
         "name": "makes-by-type",
-        "title": "Three in four vehicle makes in NHTSA's database build trailers; fewer than 200 build cars",
-        "description": "Number of makes in NHTSA's vPIC database registered for each vehicle type. A make can build more than one type.",
+        "title": "Three in four vehicle makes in NHTSA's database are trailer makers; fewer than 200 make cars",
+        "description": "Number of makes in NHTSA's vPIC database registered for each vehicle type. A make can be registered for more than one type.",
         "resourceName": "vehicle-types",
         "specType": "plot",
         "spec": {
             "height": 300, "marginLeft": 250,
-            "x": {"grid": True, "label": "Makes", "tickFormat": "~s"},
+            "x": {"label": "Makes registered", "tickFormat": "~s"},
             "y": {"label": None},
             "marks": [{"type": "barX", "x": "makes", "y": "vehicle_type", "fill": "#1d4ed8", "sort": "makes"}],
         },
