@@ -199,37 +199,84 @@
       "name": "makes-by-type",
       "title": "Three in four vehicle makes in NHTSA's database are trailer makers; fewer than 200 make cars",
       "description": "Number of makes in NHTSA's vPIC database registered for each vehicle type. A make can be registered for more than one type.",
-      "resourceName": "vehicle-types",
-      "specType": "plot",
+      "specType": "vega-lite",
       "spec": {
+        "width": "container",
         "height": 300,
-        "marginLeft": 250,
-        "x": {
-          "axis": null
-        },
-        "y": {
-          "label": null
-        },
-        "marks": [
+        "transform": [
           {
-            "type": "barX",
-            "x": "makes",
-            "y": "vehicle_type",
-            "fill": "#111827",
-            "sort": "makes"
-          },
-          {
-            "type": "text",
-            "x": "makes",
-            "y": "vehicle_type",
-            "text": "makes",
-            "dx": 4,
-            "textAnchor": "start",
-            "fill": "#111827"
+            "calculate": "toNumber(datum.makes)",
+            "as": "n"
           }
         ],
-        "marginRight": 50
-      }
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "color": "#111827"
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "fontSize": 10
+            },
+            "encoding": {
+              "text": {
+                "field": "n",
+                "type": "quantitative",
+                "format": ","
+              }
+            }
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "vehicle_type",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "n",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "labelLimit": 220
+            }
+          },
+          "x": {
+            "field": "n",
+            "type": "quantitative",
+            "title": "Makes registered",
+            "scale": {
+              "domain": [
+                0,
+                11000
+              ]
+            },
+            "axis": {
+              "format": ",",
+              "tickCount": 6
+            }
+          },
+          "tooltip": [
+            {
+              "field": "vehicle_type",
+              "title": "Vehicle type"
+            },
+            {
+              "field": "n",
+              "title": "Makes",
+              "format": ","
+            }
+          ]
+        }
+      },
+      "resources": [
+        "vehicle-types"
+      ]
     }
   ]
 }
