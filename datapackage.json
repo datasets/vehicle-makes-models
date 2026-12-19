@@ -206,7 +206,8 @@
         "marginLeft": 250,
         "x": {
           "label": "Makes registered",
-          "tickFormat": "~s"
+          "grid": true,
+          "tickFormat": ","
         },
         "y": {
           "label": null
@@ -218,8 +219,18 @@
             "y": "vehicle_type",
             "fill": "#111827",
             "sort": "makes"
+          },
+          {
+            "type": "text",
+            "x": "makes",
+            "y": "vehicle_type",
+            "text": "makes",
+            "dx": 4,
+            "textAnchor": "start",
+            "fill": "#111827"
           }
-        ]
+        ],
+        "marginRight": 50
       }
     }
   ]
