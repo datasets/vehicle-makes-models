@@ -216,7 +216,7 @@
             "type": "barX",
             "x": "makes",
             "y": "vehicle_type",
-            "fill": "#1d4ed8",
+            "fill": "#111827",
             "sort": "makes"
           }
         ]
