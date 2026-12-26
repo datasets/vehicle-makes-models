@@ -2,8 +2,8 @@ More than three in four of the 12,500 vehicle makes in the US government's vehic
 
 ## What stands out
 
-- **Mostly trailers.** 9,657 of the 12,491 makes are registered for trailers, and 9,585 are registered for nothing else. Motorcycles come next, with 1,722 makes.
-- **Few carmakers.** 195 makes are registered for passenger cars, 111 for SUVs and minivans (multipurpose passenger vehicles) and 208 for trucks.
+- **Mostly trailers.** About 9,700 of the 12,500 makes are registered for trailers, nearly all of them for nothing else. Motorcycles come next, with about 1,700 makes.
+- **Few carmakers.** Just under 200 makes are registered for passenger cars, about 110 for SUVs and minivans (multipurpose passenger vehicles) and about 210 for trucks.
 
 ## Data
 
@@ -14,9 +14,9 @@ More than three in four of the 12,500 vehicle makes in the US government's vehic
 
 ## Caveats
 
-- **Models are as manufacturers name them.** Some list trims or engine versions as separate models (BMW lists 142 passenger-car models), so model counts do not compare across makes.
+- **Models are as manufacturers name them.** Some list trims or engine versions as separate models (BMW lists more than 140 passenger-car models), so model counts do not compare across makes.
 - **Trucks include heavy trucks.** vPIC's Truck type covers pickups as well as tractor units (Freightliner, Peterbilt).
-- **Registered, not necessarily active.** vPIC lists makes registered for vehicle identification numbers, including defunct ones (Datsun, DeLorean), one-offs and near-duplicates; 124 makes have no vehicle type.
+- **Registered, not necessarily active.** vPIC lists makes registered for vehicle identification numbers, including defunct ones (Datsun, DeLorean), one-offs and near-duplicates; about 120 makes have no vehicle type.
 
 ## Source and licence
 
